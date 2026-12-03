@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Propuesta web · Guardería Náutica Tigre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0C3A42;--deep:#072A30;--aqua:#2FB5B0;--sand:#F6EFE3;--coral:#FF7352;--ink:#0B2226;--mute:#5B7377;--f:"Sora",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--f);background:var(--sand);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.w{max-width:1200px;margin:0 auto;padding:0 26px}
+.demo{background:var(--coral);color:#fff;font-size:13px;font-weight:600;text-align:center;padding:8px 14px}
+.demo span{font-weight:400;opacity:.9}
+header{position:absolute;left:0;right:0;z-index:30;color:#fff}
+header .w{display:flex;align-items:center;justify-content:space-between;height:84px;gap:16px}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.logo svg{width:34px;height:34px}
+nav{display:flex;gap:28px;font-size:14px;font-weight:600}
+nav a{opacity:.85}nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--coral);color:#fff;font-weight:700;font-size:14.5px;padding:14px 24px;border-radius:14px;border:0;cursor:pointer;font-family:var(--f);transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 26px -12px rgba(255,115,82,.9)}
+.btn.g{background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.35)}
+.ph{background:linear-gradient(150deg,#1B5560,#0C3A42);overflow:hidden;position:relative}
+.hero{position:relative;min-height:96vh;color:#fff;display:flex;align-items:flex-end;padding:0;background:var(--deep)}
+.hero .bg{position:absolute;inset:0}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,42,48,.72) 0%,rgba(7,42,48,.35) 40%,rgba(7,42,48,.95) 100%)}
+.hero .w{position:relative;width:100%;padding-top:150px;padding-bottom:120px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:end}
+.eye{font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--aqua)}
+h1{font-weight:800;font-size:clamp(44px,6.6vw,98px);line-height:.98;letter-spacing:-.04em;margin:18px 0 22px}
+h1 span{color:var(--aqua)}
+.hero p{font-size:18.5px;font-weight:300;max-width:46ch;color:#DCEBEC;margin-bottom:30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.glass{background:rgba(255,255,255,.1);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.28);border-radius:24px;padding:28px}
+.glass .r{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.2);gap:14px}
+.glass .r:last-child{border:0;padding-bottom:0}.glass .r:first-child{padding-top:0}
+.glass small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.glass b{font-weight:700;font-size:19px;text-align:right}
+.wave{display:block;width:100%;height:70px;margin-top:-69px;position:relative;z-index:2}
+section{padding:104px 0}
+h2{font-weight:800;font-size:clamp(34px,4.8vw,64px);line-height:1.02;letter-spacing:-.035em;margin-top:12px}
+h2 span{color:var(--coral)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.intro p{color:var(--mute);font-size:17.5px;margin-top:20px;max-width:48ch}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;height:520px}
+.duo .ph{border-radius:28px}
+.duo .ph:first-child{margin-top:46px}.duo .ph:last-child{margin-bottom:46px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips span{background:#fff;border:1px solid #E5DAC7;border-radius:999px;padding:10px 18px;font-weight:600;font-size:14.5px}
+.sv{background:var(--teal);color:#fff;border-radius:48px 48px 0 0}
+.sv h2 span{color:var(--aqua)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.cd{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:26px;overflow:hidden;transition:.25s}
+.cd:hover{transform:translateY(-6px);border-color:var(--aqua)}
+.cd .ph{height:230px}
+.cd div.t{padding:26px}
+.cd h3{font-weight:700;font-size:23px;letter-spacing:-.02em;margin-bottom:8px}
+.cd p{font-weight:300;color:#CFE2E3;font-size:15.5px}
+.day{background:var(--teal);color:#fff;padding-top:0}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(255,255,255,.22)}
+.tl div{padding:30px 22px 0 0;position:relative}
+.tl div::before{content:"";position:absolute;top:-7px;left:0;width:13px;height:13px;border-radius:50%;background:var(--coral)}
+.tl b{font-weight:800;font-size:15px;letter-spacing:.14em;color:var(--aqua)}
+.tl h3{font-weight:700;font-size:21px;margin:8px 0 6px}
+.tl p{font-weight:300;color:#CFE2E3;font-size:15px}
+.rev{text-align:center}
+.rev .n{font-weight:800;font-size:clamp(110px,15vw,210px);line-height:.9;letter-spacing:-.06em;color:var(--teal)}
+.rev .n i{font-style:normal;color:var(--coral);font-size:.4em;vertical-align:top}
+.rev p{font-weight:600;color:var(--mute)}
+.rev blockquote{font-weight:700;font-size:clamp(24px,3vw,38px);letter-spacing:-.02em;max-width:22ch;margin:34px auto 10px;line-height:1.15}
+.ct{background:var(--deep);color:#fff;border-radius:48px 48px 0 0}
+.ct .w{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.ct h2 span{color:var(--aqua)}
+.ct ul{list-style:none;margin-top:34px}
+.ct li{padding:18px 0;border-top:1px solid rgba(255,255,255,.16)}
+.ct li small{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:700}
+.ct li b{font-weight:700;font-size:24px;letter-spacing:-.02em}
+form{background:var(--sand);color:var(--ink);border-radius:28px;padding:40px}
+form h3{font-weight:800;font-size:28px;letter-spacing:-.03em;margin-bottom:20px}
+label{display:block;font-weight:600;font-size:13.5px;margin-bottom:14px}
+input,select{width:100%;margin-top:6px;padding:14px 16px;border:1px solid #E0D5C2;border-radius:14px;background:#fff;font:400 15px var(--f);color:var(--ink)}
+input:focus,select:focus{outline:2px solid var(--aqua);border-color:var(--aqua)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;justify-content:center}
+.ok{display:none;margin-top:14px;padding:14px 16px;background:#fff;border-radius:14px;font-size:14.5px}.ok.s{display:block}
+.mapa{padding:0!important;position:relative;line-height:0;background:var(--deep)}
+.mapa iframe{width:100%;height:430px;border:0;display:block}
+.mapa a{position:absolute;left:24px;bottom:24px;line-height:1.2}
+footer{background:#041C20;color:#7FA0A4;font-size:13px;padding:24px 0}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:700;font-size:15px;padding:13px 18px 13px 14px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55)}
+.wa svg{width:26px;height:26px;fill:#fff}
+.rv{opacity:0;transform:translateY(22px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+@media (max-width:900px){section{padding:72px 0}nav{display:none}.hero .w{grid-template-columns:1fr;gap:30px;padding-top:120px;padding-bottom:100px}.intro,.ct .w{grid-template-columns:1fr;gap:36px}.duo{height:340px}.cards{grid-template-columns:1fr}.tl{grid-template-columns:1fr 1fr;row-gap:34px}.sv,.ct{border-radius:28px 28px 0 0}.r2{grid-template-columns:1fr}form{padding:28px 20px}.wa span{display:none}.wa{padding:14px}.mapa iframe{height:320px}header .btn{padding:11px 14px;font-size:13px}.logo{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="demo">Propuesta de página web para Guardería Náutica Tigre <span>· muestra no oficial preparada por Felipe Costa Webs</span></div>
+<header><div class="w">
+<a href="#top" class="logo"><svg viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="16" stroke="#2FB5B0" stroke-width="2"/><path d="M6 20c3 0 3-3 6-3s3 3 6 3 3-3 6-3 3 3 4 3M9 25c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M17 6v8l6-2z" fill="#FF7352"/></svg>Guardería Náutica Tigre</a>
+<nav><a href="#guarderia">La guardería</a><a href="#servicios">Servicios</a><a href="#opiniones">Opiniones</a><a href="#contacto">Contacto</a></nav>
+<a href="#contacto" class="btn">Consultar lugar</a>
+</div></header>
+
+<section class="hero" id="top">
+<div class="bg ph"><img data-p="int" alt="Interior del galpón con lanchas y motos de agua guardadas"></div>
+<div class="w">
+<div><span class="eye">Tigre · Delta</span>
+<h1>Llegás, subís <span>y navegás.</span></h1>
+<p>Guardería náutica para lanchas y motos de agua, con galpón cubierto y bajada directa al río.</p>
+<div class="cta"><a href="#contacto" class="btn">Consultar disponibilidad</a><a href="tel:+541157939723" class="btn g">011 5793-9723</a></div></div>
+<div class="glass"><div class="r"><small>Opiniones en Google</small><b>4,2 ★ · 65</b></div><div class="r"><small>Horario</small><b>Desde las 9 h</b></div><div class="r"><small>Dirección</small><b>Pampa 1025, Tigre</b></div></div>
+</div></section>
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="#F6EFE3" d="M0 40c160 30 320 30 480 5s320-40 480-15 320 45 480 20v20H0z"/></svg>
+
+<section id="guarderia"><div class="w intro">
+<div class="rv"><span class="eye" style="color:var(--coral)">La guardería</span><h2>Tu embarcación, <span>bajo techo</span> y lista.</h2>
+<p>Guardamos tu lancha o tu moto de agua en nuestro galpón y la bajamos al agua cuando venís. Vos te ocupás de disfrutar el Delta.</p>
+<div class="chips"><span>Lanchas</span><span>Motos de agua</span><span>Galpón cubierto</span><span>Bajada al río</span><span>Taller</span></div></div>
+<div class="duo rv"><div class="ph"><img data-p="fr" loading="lazy" alt="Frente del galpón de la guardería"></div><div class="ph"><img data-p="ba" loading="lazy" alt="Bajada al río"></div></div>
+</div></section>
+
+<section id="servicios" class="sv"><div class="w">
+<span class="eye rv">Servicios</span><h2 class="rv">Todo para que <span>solo navegues.</span></h2>
+<div class="cards">
+<div class="cd rv"><div class="ph"><img data-p="el" loading="lazy" alt="Lancha en el elevador"></div><div class="t"><h3>Guardería y bajada</h3><p>Tu embarcación en el galpón y al agua cuando la necesitás.</p></div></div>
+<div class="cd rv"><div class="ph"><img data-p="mo" loading="lazy" alt="Moto de agua en la guardería"></div><div class="t"><h3>Motos de agua</h3><p>Lugar para tu moto de agua, a metros del río.</p></div></div>
+<div class="cd rv"><div class="ph"><img data-p="de" loading="lazy" alt="Deck sobre el río"></div><div class="t"><h3>Taller y deck</h3><p>Arreglos en el lugar y un deck sobre el río para quedarte un rato más.</p></div></div>
+</div></div></section>
+
+<section class="day"><div class="w">
+<div class="tl">
+<div class="rv"><b>01</b><h3>Nos avisás</h3><p>Nos escribís que venís a navegar.</p></div>
+<div class="rv"><b>02</b><h3>La bajamos</h3><p>Tu embarcación te espera en el agua.</p></div>
+<div class="rv"><b>03</b><h3>Navegás</h3><p>Salís directo al río.</p></div>
+<div class="rv"><b>04</b><h3>La guardamos</h3><p>Al volver, la subimos y queda bajo techo.</p></div>
+</div></div></section>
+
+<section id="opiniones" class="rev"><div class="w rv">
+<div class="n">4,2<i>★</i></div><p>Promedio de 65 opiniones en Google</p>
+<blockquote>“Excelente ubicación.”</blockquote><p>Opinión en Google</p>
+</div></section>
+
+<section id="contacto" class="ct"><div class="w">
+<div class="rv"><span class="eye">Contacto</span><h2>¿Buscás lugar <span>para la tuya?</span></h2>
+<ul><li><small>Teléfono y WhatsApp</small><b><a href="https://wa.me/5491157939723" target="_blank" rel="noopener">011 5793-9723</a></b></li><li><small>Dirección</small><b>Pampa 1025, Tigre</b></li><li><small>Horario</small><b>Desde las 9 h</b></li></ul></div>
+<form id="f" class="rv" novalidate><h3>Consultá disponibilidad</h3>
+<div class="r2"><label>Nombre<input name="n" autocomplete="name"></label><label>Teléfono<input name="t" type="tel" autocomplete="tel"></label></div>
+<div class="r2"><label>Embarcación<select><option>Lancha</option><option>Moto de agua</option><option>Semirrígido</option><option>Otra</option></select></label><label>Eslora aproximada<select><option>Hasta 5 m</option><option>De 5 a 6,5 m</option><option>De 6,5 a 8 m</option><option>Más de 8 m</option></select></label></div>
+<button class="btn" type="submit">Enviar consulta</button><div class="ok" id="ok" role="status"></div></form>
+</div></section>
+<section class="mapa" aria-label="Ubicación"><iframe title="Ubicación en Google Maps" loading="lazy" src="https://www.google.com/maps?q=Guarder%C3%ADa%20N%C3%A1utica%20Tigre%2C%20Pampa%201025%2C%20Tigre&output=embed&hl=es"></iframe><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Guarder%C3%ADa%20N%C3%A1utica%20Tigre%2C%20Pampa%201025%2C%20Tigre" target="_blank" rel="noopener">Cómo llegar →</a></section>
+<footer><div class="w"><span>Guardería Náutica Tigre · Pampa 1025, Tigre</span><span>Felipe Costa Webs</span></div></footer>
+<a class="wa" href="https://wa.me/5491157939723?text=Hola%2C%20quiero%20consultar%20por%20lugar%20en%20la%20guarder%C3%ADa." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6 2 11c0 1.9.6 3.6 1.7 5L2 22l6.3-1.6c1.1.4 2.4.6 3.7.6 5.5 0 10-4 10-9s-4.5-9-10-9z"/></svg><span>WhatsApp</span></a>
+<script>
+const B='https://lh3.googleusercontent.com/gps-cs-s/',P={
+int:'ANWiy9RNrbKUmLaUxgOsWD6dZgwFO7u2PqxAuloazfp0adCjpXN9jZpntd8xnO7qqjkFJNn0GongMVg4zUZK7W4tJI9yAgA8JPXg_Yd8qvQjMLOIaPfYwt8Y7f-9RUimJXurm7mLEYmL',
+fr:'ANWiy9RE9Gt1UPfdtgZtn5vcOXHE2Qyzq5sHvfZXTM1baJJSjqtMZzf1zPzcmv91ymh-0okqYuMwIiOOqBKA-hrXtASo0eJ6mgTQhFwA4CQZt15WrTpiZZ0nTM9N1qfllGvyAagwBQcw',
+ba:'ANWiy9R0jxvwEQ6QLR6UqvGAsVRzer5Y3_n38d7wsvkY6kqYgtROYRiQ_j2NueTRypMXALE3WcUUnXpx0NKcZrYZOA9LksHbA8FqiJTTh3thN12wMULtRwV7U5UInSx6gIiU7cJCwyG3',
+el:'ANWiy9QA86jgdYDUeSfSCOz4JJYFFYCVdkleNDuzqWpG8jpFCxzhyTIxbGiC2IAaDVSuoGzTyq4bBkIcY-P8KgASVqd9grYXdxtH4smg19xzLnWVIzT_B4fw6iRYARSSFJNeduQ_EyQ',
+de:'ANWiy9TeNyVxNJc9yuHHqjIlUjR0l-u_rxHblJJokjsgEcClnWki8hqSJs1mHCT8r9YVRTwCqXEMkUHEAC456LzPdGLazva_6QZVe597MlSWmFRClmgoInOURzpj0AjXBkK_C8wpROF2',
+mo:'ANWiy9SwWwQol9tHvHJWwMn-wTgT1BL87rxHuebaRykEY6FxblHC0w6VoYLfn2UmccVHKHEgzzuRUqvtTMlel-EjfZMXYnLAp0UkHKp_Q9S8tAe0mqd5dln0Q1p2801eDMhzgCOm6c9UzA'};
+document.querySelectorAll('img[data-p]').forEach(i=>{i.onerror=()=>i.remove();i.src=B+P[i.dataset.p]+'=w1400'});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target),o=document.getElementById('ok');o.textContent=(d.get('n')||'').trim()&&(d.get('t')||'').trim()?'Gracias, '+d.get('n').trim()+'. Esta es una página de muestra: en la versión publicada, la consulta llega directo a la guardería.':'Completá tu nombre y tu teléfono para que podamos contactarte.';o.classList.add('s')});
+</script>
+</body>
+</html>
