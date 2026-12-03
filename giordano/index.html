@@ -95,6 +95,13 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .rv{opacity:0;transform:translateY(24px);transition:.9s}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 @media (max-width:900px){section{padding:76px 0}header .w{grid-template-columns:auto 1fr}nav{display:none}.logo{text-align:left}.hero{padding-top:56px}.arches{grid-template-columns:1fr 1fr;gap:12px}.arches .ph{height:260px}.arches .ph:nth-child(2){height:260px}.arches .ph:nth-child(3){display:none}.facts .w{grid-template-columns:1fr}.facts div{border-left:0;border-top:1px solid rgba(255,255,255,.18);padding:26px}.zz{grid-template-columns:1fr;gap:26px;margin-bottom:64px}.zz:nth-child(even) .ph{order:0}.zz .ph{height:300px}.contact .w{grid-template-columns:1fr;gap:40px}.r2{grid-template-columns:1fr}form{padding:28px 20px}.track .ph{height:280px}.btn{padding:12px 18px;font-size:13.5px}}
+
+.mapa{padding:0!important;position:relative;line-height:0}
+.mapa iframe{width:100%;height:440px;border:0;display:block}
+.mapa a{position:absolute;left:24px;bottom:24px;line-height:1.2;background:#111;color:#fff;font-weight:700;font-size:14px;padding:14px 20px;border-radius:8px;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff!important;font-weight:700;font-size:15px;padding:13px 18px 13px 14px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);font-family:system-ui,sans-serif;text-transform:none;letter-spacing:0}
+.wa svg{width:26px;height:26px;fill:#fff}
+@media (max-width:900px){.mapa iframe{height:340px}.wa span{display:none}.wa{padding:14px}}
 </style>
 </head>
 <body>
@@ -140,13 +147,15 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section id="contacto" class="contact"><div class="w">
 <div class="rv"><p class="eye" style="color:#F1D9A6">Contacto</p><h2>¿Buscás lugar para <i>tu embarcación?</i></h2>
-<div class="d"><div><span>Teléfono</span><a href="tel:+541177108311">011 7710-8311</a></div><div><span>Dirección</span><p>Tucán 1501, Rincón de Milberg</p></div><div><span>Horario</span><p>De 8 a 20 h</p></div></div></div>
+<div class="d"><div><span>Teléfono</span><a href="tel:+541177108311">011 7710-8311</a></div><div><span>WhatsApp</span><a href="https://wa.me/5491177108311" target="_blank" rel="noopener">Escribinos</a></div><div><span>Dirección</span><p>Tucán 1501, Rincón de Milberg</p></div><div><span>Horario</span><p>De 8 a 20 h</p></div></div></div>
 <form id="f" class="rv" novalidate><h3>Consultá disponibilidad</h3>
 <div class="r2"><label>Nombre<input name="n" autocomplete="name"></label><label>Teléfono<input name="t" type="tel" autocomplete="tel"></label></div>
 <div class="r2"><label>Embarcación<select><option>Lancha</option><option>Crucero</option><option>Semirrígido</option><option>Moto de agua</option><option>Velero</option></select></label><label>Qué buscás<select><option>Guardería en galpón</option><option>Amarra</option><option>No estoy seguro</option></select></label></div>
 <button class="btn" type="submit" style="background:var(--gold);border-color:var(--gold)">Enviar consulta</button><div class="ok" id="ok" role="status"></div></form>
 </div></section>
+<section class="mapa" aria-label="Ubicación"><iframe title="Ubicación en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Guarder%C3%ADa%20N%C3%A1utica%20Giordano%20Hnos%2C%20Tuc%C3%A1n%201501%2C%20Rinc%C3%B3n%20de%20Milberg%2C%20Buenos%20Aires&output=embed&hl=es"></iframe><a href="https://www.google.com/maps/dir/?api=1&destination=Guarder%C3%ADa%20N%C3%A1utica%20Giordano%20Hnos%2C%20Tuc%C3%A1n%201501%2C%20Rinc%C3%B3n%20de%20Milberg%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar →</a></section>
 <footer><div class="w"><span>Guardería Náutica Giordano Hnos. S.A. · Tucán 1501, Rincón de Milberg, Tigre</span><span>Felipe Costa Webs</span></div></footer>
+<a class="wa" href="https://wa.me/5491177108311?text=Hola%2C%20quiero%20consultar%20por%20lugar%20en%20la%20guarder%C3%ADa." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6 2 11c0 1.9.6 3.6 1.7 5L2 22l6.3-1.6c1.1.4 2.4.6 3.7.6 5.5 0 10-4 10-9s-4.5-9-10-9z"/></svg><span>WhatsApp</span></a>
 <script>
 const B='https://lh3.googleusercontent.com/gps-cs-s/',P={
 m:'ANWiy9Qb5QmqIOXIFICNRouK3RqXTTGIKlzTZtpgPA7HwkVlY27bUt0_lt6kQX1gO_lbr0btsZkLGmVGofZRbZ3NQetNdvQ5DBw4LKvHk95pA-xp11bUuqbYGLi25C1ZvvHtusRvtQ8',

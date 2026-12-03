@@ -87,6 +87,13 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .rv{opacity:0;transform:translateY(22px);transition:.8s}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 @media (max-width:900px){section{padding:72px 0}nav{display:none}.hero{grid-template-columns:1fr;min-height:0}.hc{padding:56px 28px 44px}.hp{min-height:320px}.hp::after{background:linear-gradient(180deg,var(--bg) 0%,transparent 30%)}.bar{grid-template-columns:1fr 1fr}.bar div:nth-child(2){border-right:0}.bar div:nth-child(-n+2){border-bottom:1px solid var(--line)}.tr{grid-template-columns:1fr;gap:8px}.tr a{justify-self:start}.s3{grid-template-columns:1fr}.gg{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}.gg .ph:first-child{grid-row:auto;grid-column:span 2}.rv2 .w,.contact .w{grid-template-columns:1fr;gap:34px}.r2{grid-template-columns:1fr}form{padding:26px 20px}header .btn{padding:11px 14px;font-size:12px}}
+
+.mapa{padding:0!important;position:relative;line-height:0}
+.mapa iframe{width:100%;height:440px;border:0;display:block}
+.mapa a{position:absolute;left:24px;bottom:24px;line-height:1.2;background:#111;color:#fff;font-weight:700;font-size:14px;padding:14px 20px;border-radius:8px;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff!important;font-weight:700;font-size:15px;padding:13px 18px 13px 14px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);font-family:system-ui,sans-serif;text-transform:none;letter-spacing:0}
+.wa svg{width:26px;height:26px;fill:#fff}
+@media (max-width:900px){.mapa iframe{height:340px}.wa span{display:none}.wa{padding:14px}}
 </style>
 </head>
 <body>
@@ -154,6 +161,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <label><span class="mono">Tu embarcación</span><textarea placeholder="Marca, eslora y qué le está pasando"></textarea></label>
 <button class="btn" type="submit">Enviar →</button><div class="ok" id="ok" role="status"></div></form>
 </div></section>
+<section class="mapa" aria-label="Ubicación"><iframe title="Ubicación en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=N%C3%A1utica%20Serie%201%2C%20Giachino%205279%2C%20Victoria%2C%20Buenos%20Aires&output=embed&hl=es"></iframe><a href="https://www.google.com/maps/dir/?api=1&destination=N%C3%A1utica%20Serie%201%2C%20Giachino%205279%2C%20Victoria%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar →</a></section>
 <footer><div class="w mono"><span>Náutica Serie 1 · Giachino 5279, Victoria, Buenos Aires</span><span>Felipe Costa Webs</span></div></footer>
 <script>
 const B='https://lh3.googleusercontent.com/gps-cs-s/',P={

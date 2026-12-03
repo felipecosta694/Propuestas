@@ -86,7 +86,7 @@ h2 em{font-style:normal;color:var(--orange)}
 
 .rev{background:var(--sand)}
 .rev .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
-.big{font-family:var(--d);font-weight:900;font-size:clamp(140px,19vw,280px);line-height:.8;color:var(--navy)}
+.big{font-family:var(--d);font-weight:900;font-size:clamp(140px,19vw,280px);line-height:1;color:var(--navy);margin:-10px 0 14px}
 .big sup{font-size:.3em;color:var(--orange);vertical-align:top}
 blockquote{font-family:var(--d);font-weight:800;text-transform:uppercase;font-size:clamp(28px,3.4vw,46px);line-height:1;padding:26px 0;border-top:2px solid var(--navy)}
 blockquote cite{display:block;font-family:var(--b);font-style:normal;font-weight:600;font-size:12.5px;letter-spacing:.16em;color:#55697A;margin-top:12px}
@@ -110,6 +110,13 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .rv{opacity:0;transform:translateY(26px);transition:.8s}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.ticker div{animation:none}}
 @media (max-width:900px){section{padding:72px 0}nav{display:none}.hero{min-height:80vh}.split,.rev .w,.contact .w{grid-template-columns:1fr;gap:40px}.stack{height:420px}.stamp{left:8px;top:-30px;width:100px;height:100px;font-size:16px}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.it{padding:26px 16px 28px}.it h3{font-size:24px}.it b{font-size:48px}.it{border-bottom:1px solid rgba(244,238,223,.25)}.it:nth-child(2){border-right:0}.mos{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.mos .ph:nth-child(n){grid-column:span 1;grid-row:span 1}.mos .ph:nth-child(1){grid-column:span 2;grid-row:span 2}.r2{grid-template-columns:1fr}form{padding:28px 20px}header .btn{padding:11px 14px;font-size:12px}.score b{font-size:56px}}
+
+.mapa{padding:0!important;position:relative;line-height:0}
+.mapa iframe{width:100%;height:440px;border:0;display:block}
+.mapa a{position:absolute;left:24px;bottom:24px;line-height:1.2;background:#111;color:#fff;font-weight:700;font-size:14px;padding:14px 20px;border-radius:8px;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff!important;font-weight:700;font-size:15px;padding:13px 18px 13px 14px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);font-family:system-ui,sans-serif;text-transform:none;letter-spacing:0}
+.wa svg{width:26px;height:26px;fill:#fff}
+@media (max-width:900px){.mapa iframe{height:340px}.wa span{display:none}.wa{padding:14px}}
 </style>
 </head>
 <body>
@@ -170,13 +177,15 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section id="contacto" class="contact"><div class="w">
 <div class="rv"><p class="kick">Contacto</p><h2>¿Hay lugar para <em>la tuya?</em></h2>
-<dl><dt>Teléfono</dt><dd><a href="tel:+541165171874">011 6517-1874</a></dd><dt>Dirección</dt><dd>Chubut 2067<br>Rincón de Milberg</dd></dl></div>
+<dl><dt>Teléfono</dt><dd><a href="tel:+541165171874">011 6517-1874</a></dd><dt>WhatsApp</dt><dd><a href="https://wa.me/5491165171874" target="_blank" rel="noopener">Escribinos</a></dd><dt>Dirección</dt><dd>Chubut 2067<br>Rincón de Milberg</dd></dl></div>
 <form id="f" class="rv" novalidate><h3>Consultá disponibilidad</h3>
 <div class="r2"><label>Nombre<input name="n" autocomplete="name"></label><label>Teléfono<input name="t" type="tel" autocomplete="tel"></label></div>
 <div class="r2"><label>Tipo de embarcación<select><option>Lancha</option><option>Semirrígido</option><option>Moto de agua</option><option>Otra</option></select></label><label>Eslora aproximada<select><option>Hasta 5 m</option><option>De 5 a 6,5 m</option><option>De 6,5 a 8 m</option><option>Más de 8 m</option></select></label></div>
 <button class="btn" type="submit">Enviar consulta</button><div class="ok" id="ok" role="status"></div></form>
 </div></section>
+<section class="mapa" aria-label="Ubicación"><iframe title="Ubicación en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Guarderia%20Nautica%20Anahi%2C%20Chubut%202067%2C%20Rinc%C3%B3n%20de%20Milberg%2C%20Buenos%20Aires&output=embed&hl=es"></iframe><a href="https://www.google.com/maps/dir/?api=1&destination=Guarderia%20Nautica%20Anahi%2C%20Chubut%202067%2C%20Rinc%C3%B3n%20de%20Milberg%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar →</a></section>
 <footer><div class="w"><span>Guardería Náutica Anahí · Chubut 2067, Rincón de Milberg, Tigre</span><span>Felipe Costa Webs</span></div></footer>
+<a class="wa" href="https://wa.me/5491165171874?text=Hola%2C%20quiero%20consultar%20por%20lugar%20en%20la%20guarder%C3%ADa." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6 2 11c0 1.9.6 3.6 1.7 5L2 22l6.3-1.6c1.1.4 2.4.6 3.7.6 5.5 0 10-4 10-9s-4.5-9-10-9z"/></svg><span>WhatsApp</span></a>
 <script>
 const B='https://lh3.googleusercontent.com/gps-cs-s/',P={
 aer:'ANWiy9SOJ3gRau4-YVd_Yl3lAGmqic8CFc2ya5-5b3dad6E2vBCe1AHEzmkHpEUZwBxTbs9yEqqw3Vspu1fg_HVl37xdOPEzEq7Dyy3R9ZPjxKCEKEjqyw045spaOcQI6BZMylCvMlXX',

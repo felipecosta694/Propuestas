@@ -204,6 +204,13 @@ footer .mark{font-size:11px;opacity:.7}
   .top .wrap span:last-child{display:none}
   header .btn{padding:12px 16px;font-size:13px}
 }
+
+.mapa{padding:0!important;position:relative;line-height:0}
+.mapa iframe{width:100%;height:440px;border:0;display:block}
+.mapa a{position:absolute;left:24px;bottom:24px;line-height:1.2;background:#111;color:#fff;font-weight:700;font-size:14px;padding:14px 20px;border-radius:8px;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff!important;font-weight:700;font-size:15px;padding:13px 18px 13px 14px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);font-family:system-ui,sans-serif;text-transform:none;letter-spacing:0}
+.wa svg{width:26px;height:26px;fill:#fff}
+@media (max-width:900px){.mapa iframe{height:340px}.wa span{display:none}.wa{padding:14px}}
 </style>
 </head>
 <body>
@@ -360,6 +367,7 @@ footer .mark{font-size:11px;opacity:.7}
 
 </main>
 
+<section class="mapa" aria-label="Ubicación"><iframe title="Ubicación en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Housing%20Construcciones%2C%20Boulevard%20del%20Mirador%20110%2C%20Nordelta%2C%20Tigre&output=embed&hl=es"></iframe><a href="https://www.google.com/maps/dir/?api=1&destination=Housing%20Construcciones%2C%20Boulevard%20del%20Mirador%20110%2C%20Nordelta%2C%20Tigre" target="_blank" rel="noopener">Cómo llegar →</a></section>
 <footer><div class="wrap">
   <span class="brand">HOUSING<small>CONSTRUCCIONES</small></span>
   <span>Vista Bahía Office PB, Boulevard del Mirador 110, Nordelta · info@housingconstrucciones.com</span>
