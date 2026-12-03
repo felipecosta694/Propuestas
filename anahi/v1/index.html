@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Propuesta web · Guardería Náutica Anahí</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1F33;--deep:#06131F;--cream:#F4EEDF;--sand:#E6DCC6;--orange:#FF5A1F;--foam:#9FC3D6;--d:"Big Shoulders Display",Impact,sans-serif;--b:"Instrument Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--b);background:var(--cream);color:var(--navy);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.w{max-width:1240px;margin:0 auto;padding:0 28px}
+.demo{background:var(--orange);color:#fff;font-size:13px;font-weight:600;text-align:center;padding:8px 14px}
+.demo span{font-weight:400;opacity:.9}
+header{position:sticky;top:0;z-index:40;background:var(--navy);color:var(--cream)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:18px}
+.logo{font-family:var(--d);font-weight:900;font-size:30px;letter-spacing:.04em;line-height:.85;text-transform:uppercase}
+.logo small{display:block;font-family:var(--b);font-weight:600;font-size:9.5px;letter-spacing:.34em;color:var(--foam);margin-bottom:5px}
+nav{display:flex;gap:28px;font-size:14px;font-weight:600}
+nav a:hover{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--orange);color:#fff;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase;padding:15px 24px;border:2px solid var(--orange);cursor:pointer;font-family:var(--b);transition:.2s}
+.btn:hover{background:transparent;color:var(--orange)}
+.btn.o{background:transparent;border-color:var(--cream);color:var(--cream)}
+.btn.o:hover{background:var(--cream);color:var(--navy)}
+.ph{background:linear-gradient(140deg,#123754,#0B1F33);position:relative;overflow:hidden}
+.ph img{filter:saturate(.9) contrast(1.06)}
+
+.hero{position:relative;min-height:88vh;color:var(--cream);display:flex;align-items:flex-end;background:var(--deep)}
+.hero .bg{position:absolute;inset:0}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,19,31,.55) 0%,rgba(6,19,31,.25) 35%,rgba(6,19,31,.92) 100%)}
+.hero .w{position:relative;width:100%;padding-bottom:70px;padding-top:120px}
+.tag{display:inline-flex;gap:10px;align-items:center;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--foam)}
+.tag i{width:28px;height:2px;background:var(--orange)}
+h1{font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(64px,11.5vw,188px);line-height:.84;letter-spacing:-.005em;margin:18px 0 26px}
+h1 em{font-style:normal;color:var(--orange)}
+.hero p.l{font-size:clamp(17px,1.6vw,21px);max-width:44ch;color:#DCE6EC}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.score{border-left:2px solid var(--orange);padding-left:20px}
+.score b{font-family:var(--d);font-weight:800;font-size:76px;line-height:.9;display:block}
+.score span{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--foam);font-weight:600}
+
+.ticker{background:var(--orange);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font-family:var(--d);font-weight:800;font-size:26px;letter-spacing:.06em;text-transform:uppercase}
+.ticker div{display:inline-block;animation:mv 32s linear infinite}
+.ticker span{margin:0 26px}
+.ticker span::after{content:"✦";margin-left:52px;opacity:.7}
+@keyframes mv{to{transform:translateX(-50%)}}
+
+section{padding:110px 0}
+h2{font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(46px,7vw,104px);line-height:.88}
+h2 em{font-style:normal;color:var(--orange)}
+.kick{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
+.split p{font-size:18px;color:#3C4F60;margin-top:22px;max-width:52ch}
+.stack{position:relative;height:580px}
+.stack .ph{position:absolute}
+.stack .a{inset:0 22% 14% 0}
+.stack .b{width:52%;height:46%;right:0;bottom:0;border:10px solid var(--cream)}
+.stamp{position:absolute;left:-22px;top:-22px;width:124px;height:124px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--d);font-weight:800;font-size:19px;line-height:1;text-transform:uppercase;transform:rotate(-12deg);z-index:3}
+
+.inc{background:var(--navy);color:var(--cream)}
+.inc h2{margin-bottom:56px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(244,238,223,.25)}
+.it{padding:34px 26px 38px;border-right:1px solid rgba(244,238,223,.25);transition:.25s}
+.it:last-child{border-right:0}
+.it:hover{background:var(--orange)}
+.it b{font-family:var(--d);font-weight:800;font-size:64px;line-height:1;color:var(--orange);display:block;transition:.25s}
+.it:hover b{color:#fff}
+.it h3{font-family:var(--d);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1;margin:16px 0 10px}
+.it p{font-size:15px;color:#C4D2DC}
+.it:hover p{color:#fff}
+
+.mos{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:230px;gap:12px;margin-top:50px}
+.mos .ph:nth-child(1){grid-column:span 4;grid-row:span 2}
+.mos .ph:nth-child(2),.mos .ph:nth-child(3){grid-column:span 2}
+.mos .ph:nth-child(4),.mos .ph:nth-child(5){grid-column:span 3;grid-row:span 1}
+.mos .ph img{transition:transform .8s}.mos .ph:hover img{transform:scale(1.05)}
+.cap{position:absolute;left:14px;bottom:12px;z-index:2;background:var(--navy);color:var(--cream);font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px}
+
+.rev{background:var(--sand)}
+.rev .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.big{font-family:var(--d);font-weight:900;font-size:clamp(140px,19vw,280px);line-height:1;color:var(--navy);margin:-10px 0 14px}
+.big sup{font-size:.3em;color:var(--orange);vertical-align:top}
+blockquote{font-family:var(--d);font-weight:800;text-transform:uppercase;font-size:clamp(28px,3.4vw,46px);line-height:1;padding:26px 0;border-top:2px solid var(--navy)}
+blockquote cite{display:block;font-family:var(--b);font-style:normal;font-weight:600;font-size:12.5px;letter-spacing:.16em;color:#55697A;margin-top:12px}
+
+.contact{background:var(--deep);color:var(--cream)}
+.contact .w{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.contact dl{margin-top:36px}
+.contact dt{font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--foam);margin-top:22px}
+.contact dd{font-family:var(--d);font-weight:800;font-size:34px;line-height:1.05;text-transform:uppercase}
+form{background:var(--cream);color:var(--navy);padding:40px}
+form h3{font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:40px;line-height:.9;margin-bottom:22px}
+label{display:block;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+input,select{width:100%;margin-top:6px;padding:14px;border:2px solid var(--navy);background:#fff;font:500 15px var(--b);color:var(--navy);border-radius:0}
+input:focus,select:focus{outline:3px solid var(--orange);outline-offset:0}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;justify-content:center}
+.ok{display:none;margin-top:16px;padding:14px 16px;background:var(--sand);border-left:4px solid var(--orange);font-size:14.5px}
+.ok.s{display:block}
+footer{background:#030B12;color:#6F8597;font-size:13px;padding:26px 0}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(26px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.ticker div{animation:none}}
+@media (max-width:900px){section{padding:72px 0}nav{display:none}.hero{min-height:80vh}.split,.rev .w,.contact .w{grid-template-columns:1fr;gap:40px}.stack{height:420px}.stamp{left:8px;top:-30px;width:100px;height:100px;font-size:16px}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.it{padding:26px 16px 28px}.it h3{font-size:24px}.it b{font-size:48px}.it{border-bottom:1px solid rgba(244,238,223,.25)}.it:nth-child(2){border-right:0}.mos{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.mos .ph:nth-child(n){grid-column:span 1;grid-row:span 1}.mos .ph:nth-child(1){grid-column:span 2;grid-row:span 2}.r2{grid-template-columns:1fr}form{padding:28px 20px}header .btn{padding:11px 14px;font-size:12px}.score b{font-size:56px}}
+
+.mapa{padding:0!important;position:relative;line-height:0}
+.mapa iframe{width:100%;height:440px;border:0;display:block}
+.mapa a{position:absolute;left:24px;bottom:24px;line-height:1.2;background:#111;color:#fff;font-weight:700;font-size:14px;padding:14px 20px;border-radius:8px;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff!important;font-weight:700;font-size:15px;padding:13px 18px 13px 14px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);font-family:system-ui,sans-serif;text-transform:none;letter-spacing:0}
+.wa svg{width:26px;height:26px;fill:#fff}
+@media (max-width:900px){.mapa iframe{height:340px}.wa span{display:none}.wa{padding:14px}}
+</style>
+</head>
+<body>
+<div class="demo">Propuesta de página web para Guardería Náutica Anahí <span>· muestra no oficial preparada por Felipe Costa Webs</span></div>
+<header><div class="w">
+<a href="#top" class="logo"><small>GUARDERÍA NÁUTICA</small>Anahí</a>
+<nav><a href="#guarderia">La guardería</a><a href="#incluye">Qué incluye</a><a href="#fotos">Fotos</a><a href="#opiniones">Opiniones</a></nav>
+<a href="#contacto" class="btn">Pedir lugar</a>
+</div></header>
+
+<section class="hero" id="top" style="padding:0">
+<div class="bg ph"><img data-p="aer" alt="Vista aérea de la zona de Rincón de Milberg y el río"></div>
+<div class="w">
+<span class="tag"><i></i>Rincón de Milberg · Tigre</span>
+<h1>Tu lancha,<br>lista cuando <em>llegás.</em></h1>
+<div class="row">
+<div><p class="l">Guardería bajo techo con bajada al río, limpieza y mecánica en el mismo lugar. Vos solo te ocupás de salir a navegar.</p>
+<div class="cta"><a href="#contacto" class="btn">Consultar disponibilidad</a><a href="tel:+541165171874" class="btn o">Llamar 011 6517-1874</a></div></div>
+<div class="score"><b>4,5</b><span>146 opiniones en Google</span></div>
+</div></div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div><span>Guardería bajo techo</span><span>Bajada al río</span><span>Limpieza</span><span>Mecánica</span><span>Estacionamiento privado</span><span>Comedor</span><span>Guardería bajo techo</span><span>Bajada al río</span><span>Limpieza</span><span>Mecánica</span><span>Estacionamiento privado</span><span>Comedor</span></div></div>
+
+<section id="guarderia"><div class="w split">
+<div class="rv"><p class="kick">La guardería</p><h2>Bajo techo y <em>a metros</em> del río.</h2>
+<p>Tu embarcación queda guardada en nuestro galpón, en su cama, y la bajamos al agua con nuestro equipo cuando venís a navegar.</p>
+<p>Estamos en Chubut 2067, Rincón de Milberg, con estacionamiento privado para que dejes el auto adentro.</p>
+<div class="cta"><a href="#contacto" class="btn">Quiero guardar mi lancha</a></div></div>
+<div class="stack rv"><div class="stamp">Estaciona-<br>miento<br>privado</div><div class="ph a"><img data-p="galpon" loading="lazy" alt="Galpón de la guardería con embarcaciones en camas"></div><div class="ph b"><img data-p="grua" loading="lazy" alt="Equipo de movimiento de embarcaciones"></div></div>
+</div></section>
+
+<section id="incluye" class="inc"><div class="w">
+<p class="kick rv">Qué incluye</p><h2 class="rv">Todo en <em>un solo lugar.</em></h2>
+<div class="grid4">
+<div class="it rv"><b>01</b><h3>Guardería</h3><p>Tu lancha bajo techo, en su cama.</p></div>
+<div class="it rv"><b>02</b><h3>Limpieza</h3><p>Servicio de limpieza para encontrarla impecable.</p></div>
+<div class="it rv"><b>03</b><h3>Mecánica</h3><p>Atención mecánica y consejos para cuidar tu embarcación.</p></div>
+<div class="it rv"><b>04</b><h3>Comedor</h3><p>Platos caseros para comer antes o después de navegar.</p></div>
+</div></div></section>
+
+<section id="fotos"><div class="w">
+<p class="kick rv">Fotos</p><h2 class="rv">Así se ve <em>un día acá.</em></h2>
+<div class="mos">
+<figure class="ph rv"><img data-p="negra" loading="lazy" alt="Lancha en el agua frente a la guardería"><span class="cap">En el agua</span></figure>
+<figure class="ph rv"><img data-p="blanca" loading="lazy" alt="Lancha blanca amarrada"><span class="cap">Bajada</span></figure>
+<figure class="ph rv"><img data-p="estela" loading="lazy" alt="Estela de una lancha saliendo a navegar"><span class="cap">A navegar</span></figure>
+<figure class="ph rv"><img data-p="galpon" loading="lazy" alt="Interior del galpón"><span class="cap">El galpón</span></figure>
+<figure class="ph rv"><img data-p="aer2" loading="lazy" alt="Vista aérea de la zona"><span class="cap">Desde arriba</span></figure>
+</div></div></section>
+
+<section id="opiniones" class="rev"><div class="w">
+<div class="rv"><p class="kick">Opiniones</p><div class="big">4,5<sup>★</sup></div><p style="font-weight:600;margin-top:10px">Promedio de 146 opiniones en Google.</p></div>
+<div class="rv">
+<blockquote>“Una guardería de 5 estrellas, yo le pongo 6.”<cite>Opinión en Google</cite></blockquote>
+<blockquote>“El personal siempre dispuesto a ofrecer su ayuda y recomendaciones.”<cite>Opinión en Google</cite></blockquote>
+</div></div></section>
+
+<section id="contacto" class="contact"><div class="w">
+<div class="rv"><p class="kick">Contacto</p><h2>¿Hay lugar para <em>la tuya?</em></h2>
+<dl><dt>Teléfono</dt><dd><a href="tel:+541165171874">011 6517-1874</a></dd><dt>WhatsApp</dt><dd><a href="https://wa.me/5491165171874" target="_blank" rel="noopener">Escribinos</a></dd><dt>Dirección</dt><dd>Chubut 2067<br>Rincón de Milberg</dd></dl></div>
+<form id="f" class="rv" novalidate><h3>Consultá disponibilidad</h3>
+<div class="r2"><label>Nombre<input name="n" autocomplete="name"></label><label>Teléfono<input name="t" type="tel" autocomplete="tel"></label></div>
+<div class="r2"><label>Tipo de embarcación<select><option>Lancha</option><option>Semirrígido</option><option>Moto de agua</option><option>Otra</option></select></label><label>Eslora aproximada<select><option>Hasta 5 m</option><option>De 5 a 6,5 m</option><option>De 6,5 a 8 m</option><option>Más de 8 m</option></select></label></div>
+<button class="btn" type="submit">Enviar consulta</button><div class="ok" id="ok" role="status"></div></form>
+</div></section>
+<section class="mapa" aria-label="Ubicación"><iframe title="Ubicación en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Guarderia%20Nautica%20Anahi%2C%20Chubut%202067%2C%20Rinc%C3%B3n%20de%20Milberg%2C%20Buenos%20Aires&output=embed&hl=es"></iframe><a href="https://www.google.com/maps/dir/?api=1&destination=Guarderia%20Nautica%20Anahi%2C%20Chubut%202067%2C%20Rinc%C3%B3n%20de%20Milberg%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar →</a></section>
+<footer><div class="w"><span>Guardería Náutica Anahí · Chubut 2067, Rincón de Milberg, Tigre</span><span>Felipe Costa Webs</span></div></footer>
+<a class="wa" href="https://wa.me/5491165171874?text=Hola%2C%20quiero%20consultar%20por%20lugar%20en%20la%20guarder%C3%ADa." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6 2 11c0 1.9.6 3.6 1.7 5L2 22l6.3-1.6c1.1.4 2.4.6 3.7.6 5.5 0 10-4 10-9s-4.5-9-10-9z"/></svg><span>WhatsApp</span></a>
+<script>
+const B='https://lh3.googleusercontent.com/gps-cs-s/',P={
+aer:'ANWiy9SOJ3gRau4-YVd_Yl3lAGmqic8CFc2ya5-5b3dad6E2vBCe1AHEzmkHpEUZwBxTbs9yEqqw3Vspu1fg_HVl37xdOPEzEq7Dyy3R9ZPjxKCEKEjqyw045spaOcQI6BZMylCvMlXX',
+aer2:'ANWiy9RkUQ2RqVHdyrEU1D8-uKB1uglF1jnetRSp4bgRe89mH08rZHJ0LQ5foO5IpdApO0fzbzny8aXtLsdrQM69Fa635BY_SbMca8QKL5DKGNwSaRWFKXNmGEa-weorCdRt-M9Dbrh6Fg',
+galpon:'ANWiy9SDzeknNKMldS9fakNpmUJW4FhnG9fLxHDNSQ03cBDV6peL_nEc4VmD4HkhNtivf7a01WBpW1jrUBvI_gSMTtyq6whdwRg1C9uRQ6T2T2CxmtFU0dIvkl7meIToVGarFU_2yIlZ',
+grua:'ANWiy9S0MtfJe_CU0eE-O6iMAjEk3sboPh2G8RhhK-1gUfuuFZ-IyvzmQtLwSe0zbauDRy1oAcMjFP4JFI-2G6n4mAfGI6OTK9vm8KUa5f5VDHlskyDBQ2xdLvW00oHGOMPU6dOaqYGpNw',
+negra:'ANWiy9SZKr9lmOfw6HSmTXh8bDRSJKf9E7q9kuLsY9odkDbLTLvFs-3daB_JBFqGyoHyCuj_NUDpVvOplXc6julWHnbv2cO1D9IYyDjnUgT_PdgKj3sYL-ymy7to4Wj89EPVd8wqwolkfQ',
+blanca:'ANWiy9QcFLtWtqU4SeTGKtJnYV-ftJGxjfEqCGtXoLQpqpmy63wBsz8W9zSldmgwUte3FPTDN-SchTDvZCVcVUz9JPWSYVu9JjiLaxJ19RTee12oUs956DSQhKky38fIgjshRyhXpC03',
+estela:'ANWiy9TQ1Ty7OmVYXbEJSPq0uGh0GGy_q2sabBbPpMjQXMgd1EL5whaZ0yFnNaHP0CUT1dyM31q8hin7_roUtj9u4z5nW1ZwgtdlELIWGBf_gjWzz3MWmuuIMFXBqix3ikv8h-sp4DtZ'};
+document.querySelectorAll('img[data-p]').forEach(i=>{i.onerror=()=>i.remove();i.src=B+P[i.dataset.p]+'=w1500'});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target),o=document.getElementById('ok');o.textContent=(d.get('n')||'').trim()&&(d.get('t')||'').trim()?'Gracias, '+d.get('n').trim()+'. Esta es una página de muestra: en la versión publicada, la consulta llega directo a la guardería.':'Completá tu nombre y tu teléfono para que podamos contactarte.';o.classList.add('s')});
+</script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Propuesta web · Náutica Serie 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0C0E10;--bg2:#14181B;--line:#262C31;--fg:#EEF1EC;--mute:#8C979C;--lime:#C8FF3E;--a:"Archivo",system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--a);background:var(--bg);color:var(--fg);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.w{max-width:1260px;margin:0 auto;padding:0 28px}
+.demo{background:var(--lime);color:#0C0E10;font-size:13px;font-weight:700;text-align:center;padding:8px 14px}
+.demo span{font-weight:500}
+.mono{font-family:var(--m);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.mono b{color:var(--lime);font-weight:600}
+header{position:sticky;top:0;z-index:40;background:rgba(12,14,16,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:18px}
+.logo{font-stretch:125%;font-weight:900;font-size:21px;letter-spacing:.02em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.logo i{font-style:normal;background:var(--lime);color:#0C0E10;padding:2px 9px;border-radius:4px}
+nav{display:flex;gap:26px}nav a:hover{color:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:#0C0E10;font-weight:800;font-stretch:110%;font-size:14px;text-transform:uppercase;letter-spacing:.03em;padding:15px 22px;border-radius:6px;border:1.5px solid var(--lime);cursor:pointer;font-family:var(--a);transition:.2s}
+.btn:hover{background:transparent;color:var(--lime)}
+.btn.g{background:transparent;color:var(--fg);border-color:var(--line)}.btn.g:hover{border-color:var(--lime);color:var(--lime)}
+.ph{background:linear-gradient(140deg,#1B2227,#0F1316);overflow:hidden;position:relative}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:86vh;border-bottom:1px solid var(--line)}
+.hc{padding:80px 56px 60px max(28px,calc((100vw - 1260px)/2 + 28px));display:flex;flex-direction:column;justify-content:center;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;background-position:-1px -1px}
+h1{font-stretch:118%;font-weight:900;text-transform:uppercase;font-size:clamp(44px,6.4vw,104px);line-height:.92;letter-spacing:-.02em;margin:22px 0 24px}
+h1 em{font-style:normal;color:var(--lime)}
+.hc p.l{font-size:18.5px;color:#C2CACD;max-width:46ch;margin-bottom:30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hp{position:relative;min-height:440px}
+.hp::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,transparent 28%)}
+.chip{position:absolute;z-index:2;right:22px;bottom:22px;background:rgba(12,14,16,.82);border:1px solid var(--line);border-radius:8px;padding:14px 18px;backdrop-filter:blur(6px)}
+.chip strong{font-stretch:120%;font-weight:900;font-size:38px;line-height:1;color:var(--lime);display:block}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.bar div{padding:26px 28px;border-right:1px solid var(--line)}
+.bar div:last-child{border-right:0}
+.bar strong{display:block;font-stretch:112%;font-weight:800;font-size:22px;margin-top:6px}
+section{padding:108px 0}
+h2{font-stretch:116%;font-weight:900;text-transform:uppercase;font-size:clamp(34px,4.8vw,70px);line-height:.95;letter-spacing:-.015em;margin-top:14px}
+h2 em{font-style:normal;color:var(--lime)}
+.tbl{margin-top:56px;border-top:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:90px 1fr 1.3fr 150px;gap:26px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);transition:.2s}
+.tr:hover{background:var(--bg2);padding-left:18px;padding-right:18px}
+.tr h3{font-stretch:112%;font-weight:800;font-size:28px;text-transform:uppercase;line-height:1}
+.tr p{color:#B3BDC1;font-size:16px}
+.tr a{justify-self:end;font-family:var(--m);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--lime);border-bottom:1px solid var(--lime);padding-bottom:2px}
+.steps{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.s3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.st{border:1px solid var(--line);border-radius:10px;padding:30px;background:var(--bg);position:relative}
+.st b{font-stretch:125%;font-weight:900;font-size:86px;line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--lime);display:block;margin-bottom:22px}
+.st h3{font-stretch:112%;font-weight:800;font-size:24px;text-transform:uppercase;margin-bottom:8px}
+.st p{color:#B3BDC1}
+.gg{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px;margin-top:54px}
+.gg .ph{border-radius:10px;border:1px solid var(--line)}
+.gg .ph:first-child{grid-row:span 2}
+.gg .ph img{transition:transform .8s}.gg .ph:hover img{transform:scale(1.05)}
+.gg .mono{position:absolute;left:12px;top:12px;z-index:2;background:rgba(12,14,16,.8);padding:5px 9px;border-radius:4px;color:var(--fg)}
+.rv2 .w{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:center}
+.num{font-stretch:125%;font-weight:900;font-size:clamp(120px,17vw,250px);line-height:.8;color:var(--lime)}
+blockquote{font-stretch:108%;font-weight:700;font-size:clamp(24px,3vw,40px);line-height:1.12}
+blockquote+.mono{margin-top:16px;display:block}
+.contact{border-top:1px solid var(--line);background:var(--bg2)}
+.contact .w{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.kv{margin-top:36px;border-top:1px solid var(--line)}
+.kv div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.kv strong{font-stretch:110%;font-weight:800;font-size:22px}
+form{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:36px}
+form h3{font-stretch:114%;font-weight:900;text-transform:uppercase;font-size:28px;margin-bottom:22px}
+label{display:block;margin-bottom:14px}
+input,select,textarea{width:100%;margin-top:7px;padding:14px;background:var(--bg2);border:1px solid var(--line);border-radius:6px;color:var(--fg);font:500 15px var(--a)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--lime);border-color:var(--lime)}
+textarea{min-height:84px;resize:vertical}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;justify-content:center}
+.ok{display:none;margin-top:14px;padding:14px;border:1px solid var(--lime);border-radius:6px;font-size:14.5px}.ok.s{display:block}
+footer{border-top:1px solid var(--line);padding:24px 0}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(22px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+@media (max-width:900px){section{padding:72px 0}nav{display:none}.hero{grid-template-columns:1fr;min-height:0}.hc{padding:56px 28px 44px}.hp{min-height:320px}.hp::after{background:linear-gradient(180deg,var(--bg) 0%,transparent 30%)}.bar{grid-template-columns:1fr 1fr}.bar div:nth-child(2){border-right:0}.bar div:nth-child(-n+2){border-bottom:1px solid var(--line)}.tr{grid-template-columns:1fr;gap:8px}.tr a{justify-self:start}.s3{grid-template-columns:1fr}.gg{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}.gg .ph:first-child{grid-row:auto;grid-column:span 2}.rv2 .w,.contact .w{grid-template-columns:1fr;gap:34px}.r2{grid-template-columns:1fr}form{padding:26px 20px}header .btn{padding:11px 14px;font-size:12px}}
+
+.mapa{padding:0!important;position:relative;line-height:0}
+.mapa iframe{width:100%;height:440px;border:0;display:block}
+.mapa a{position:absolute;left:24px;bottom:24px;line-height:1.2;background:#111;color:#fff;font-weight:700;font-size:14px;padding:14px 20px;border-radius:8px;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff!important;font-weight:700;font-size:15px;padding:13px 18px 13px 14px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);font-family:system-ui,sans-serif;text-transform:none;letter-spacing:0}
+.wa svg{width:26px;height:26px;fill:#fff}
+@media (max-width:900px){.mapa iframe{height:340px}.wa span{display:none}.wa{padding:14px}}
+</style>
+</head>
+<body>
+<div class="demo">Propuesta de página web para Náutica Serie 1 <span>· muestra no oficial preparada por Felipe Costa Webs</span></div>
+<header><div class="w">
+<a href="#top" class="logo">Náutica <i>Serie 1</i></a>
+<nav class="mono"><a href="#servicios">Servicios</a><a href="#como">Cómo trabajamos</a><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a></nav>
+<a href="#contacto" class="btn">Pedir presupuesto</a>
+</div></header>
+
+<section class="hero" id="top" style="padding:0">
+<div class="hc">
+<span class="mono"><b>●</b> Taller náutico · Victoria, San Fernando</span>
+<h1>Tu semirrígido, <em>como nuevo.</em></h1>
+<p class="l">Reparamos y renovamos embarcaciones neumáticas y semirrígidas. Cambio de tubos, arreglos y botes auxiliares, con el trabajo entregado en tiempo y forma.</p>
+<div class="cta"><a href="#contacto" class="btn">Pedir presupuesto →</a><a href="tel:+541147146567" class="btn g">Llamar 4714-6567</a></div>
+</div>
+<div class="hp ph"><img data-p="h" alt="Semirrígido en el río al atardecer"><div class="chip"><strong>4,7★</strong><span class="mono">52 opiniones en Google</span></div></div>
+</section>
+
+<div class="bar">
+<div><span class="mono">Especialidad</span><strong>Semirrígidos</strong></div>
+<div><span class="mono">Horario</span><strong>Lun a sáb, 8 a 20 h</strong></div>
+<div><span class="mono">Taller</span><strong>Giachino 5279, Victoria</strong></div>
+<div><span class="mono">Teléfono</span><strong>4714-6567</strong></div>
+</div>
+
+<section id="servicios"><div class="w">
+<span class="mono rv"><b>01</b> / Servicios</span><h2 class="rv">Lo que hacemos <em>en el taller.</em></h2>
+<div class="tbl">
+<div class="tr rv"><span class="mono"><b>A</b></span><h3>Cambio de tubos</h3><p>Renovamos los tubos de tu semirrígido para que vuelva al agua como el primer día.</p><a href="#contacto">Consultar</a></div>
+<div class="tr rv"><span class="mono"><b>B</b></span><h3>Reparaciones</h3><p>Arreglos en embarcaciones neumáticas y semirrígidas, con atención a los detalles.</p><a href="#contacto">Consultar</a></div>
+<div class="tr rv"><span class="mono"><b>C</b></span><h3>Botes auxiliares</h3><p>Venta de botes auxiliares para veleros y cruceros.</p><a href="#contacto">Consultar</a></div>
+</div></div></section>
+
+<section id="como" class="steps"><div class="w">
+<span class="mono rv"><b>02</b> / Cómo trabajamos</span><h2 class="rv">Simple, <em>de punta a punta.</em></h2>
+<div class="s3">
+<div class="st rv"><b>1</b><h3>Nos contás</h3><p>Nos decís qué embarcación tenés y qué necesita. Te pasamos el presupuesto.</p></div>
+<div class="st rv"><b>2</b><h3>Entra al taller</h3><p>Traela a Victoria o consultanos por el retiro en tu guardería.</p></div>
+<div class="st rv"><b>3</b><h3>Vuelve al agua</h3><p>Te la entregamos lista, en el plazo acordado.</p></div>
+</div></div></section>
+
+<section id="trabajos"><div class="w">
+<span class="mono rv"><b>03</b> / Trabajos</span><h2 class="rv">Del taller <em>al río.</em></h2>
+<div class="gg">
+<div class="ph rv"><span class="mono">En el agua</span><img data-p="s" loading="lazy" alt="Semirrígido navegando al atardecer"></div>
+<div class="ph rv"><span class="mono">Tubos nuevos</span><img data-p="t" loading="lazy" alt="Semirrígido blanco con tubos nuevos"></div>
+<div class="ph rv"><span class="mono">Neumáticos</span><img data-p="n" loading="lazy" alt="Bote neumático gris en el taller"></div>
+<div class="ph rv"><span class="mono">Listo para salir</span><img data-p="r" loading="lazy" alt="Semirrígido sobre tráiler"></div>
+<div class="ph rv"><span class="mono">Motores</span><img data-p="m" loading="lazy" alt="Semirrígido con motor fuera de borda"></div>
+</div></div></section>
+
+<section class="rv2" style="padding-top:0"><div class="w">
+<div class="num rv">4,7</div>
+<div class="rv"><blockquote>“Fueron a buscar el semi a la guardería y lo volvieron a llevar.”</blockquote><span class="mono">Opinión en Google · promedio sobre 52 opiniones</span></div>
+</div></section>
+
+<section id="contacto" class="contact"><div class="w">
+<div class="rv"><span class="mono"><b>04</b> / Contacto</span><h2>Pedí tu <em>presupuesto.</em></h2>
+<div class="kv"><div><span class="mono">Teléfono</span><strong><a href="tel:+541147146567">4714-6567</a></strong></div><div><span class="mono">Taller</span><strong>Giachino 5279, Victoria</strong></div><div><span class="mono">Horario</span><strong>Lunes a sábado, 8 a 20 h</strong></div></div></div>
+<form id="f" class="rv" novalidate><h3>Contanos qué necesitás</h3>
+<div class="r2"><label><span class="mono">Nombre</span><input name="n" autocomplete="name"></label><label><span class="mono">Teléfono</span><input name="t" type="tel" autocomplete="tel"></label></div>
+<label><span class="mono">Trabajo</span><select><option>Cambio de tubos</option><option>Reparación</option><option>Bote auxiliar</option><option>Otro</option></select></label>
+<label><span class="mono">Tu embarcación</span><textarea placeholder="Marca, eslora y qué le está pasando"></textarea></label>
+<button class="btn" type="submit">Enviar →</button><div class="ok" id="ok" role="status"></div></form>
+</div></section>
+<section class="mapa" aria-label="Ubicación"><iframe title="Ubicación en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=N%C3%A1utica%20Serie%201%2C%20Giachino%205279%2C%20Victoria%2C%20Buenos%20Aires&output=embed&hl=es"></iframe><a href="https://www.google.com/maps/dir/?api=1&destination=N%C3%A1utica%20Serie%201%2C%20Giachino%205279%2C%20Victoria%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar →</a></section>
+<footer><div class="w mono"><span>Náutica Serie 1 · Giachino 5279, Victoria, Buenos Aires</span><span>Felipe Costa Webs</span></div></footer>
+<script>
+const B='https://lh3.googleusercontent.com/gps-cs-s/',P={
+h:'ANWiy9QrkGauKd4B6OW4l1QdRnWgJsuxunBk-OG4zCAegKjBgIBtSz57XQqVv6TtXksoP78eZvfOR-5OhpRCdnY0Aje49xAsgj8BfrRIuxni6edXOPPlF43iLHEMMF77jB3Ijzv81piY6zzVD1Y',
+s:'ANWiy9TZjBDyimkxrtUGhQUh3ClhCjzrp1Om5aZjq3kWZmgCdHLhuZd0pFMMEsYWfPJ1EO4FQp3tfg_nbt71wqI8DokSww9e3vzjRieA1tolv-f36AO4521UUb-JvCPjHZoKw_v1l20CEyDh4Q_C',
+n:'ANWiy9SJKp972G7T_EQi1sr-LuVGVmr-CZ0yC1eKxOUfu4s_jDzjYxt9fyWqA86oT0kgnv0wjGOp94fGPuo2IIPPb8OOIe8YY7TtcUpX8hyH6pn-hlQRkSKI0pIpqYsQvmEvfoiEyWnRhQ',
+r:'ANWiy9RY4_vE8n6Hz7qxOQFmjHsTgNYB6pzMVayHx3v84p66PVEySMGmD840xd2ymi6NhvG0nAN2m5dBsT_RSn5MVvqKXUWkGeDrwHoC9TGi_Z-8WMhC4xL9xXMJ5JbkXlqJ0BrGNNUOsg',
+t:'ANWiy9Tk-yxbAoFYcoOjxMEbVAwA-DDz2LKUlFvJvIfh-NVM6fiZoNmdbvWsLdfCWPXNtdj9P_knZVjcku6Rn-ygV2euVHv-o-0_AUf4rpdxKgD23yQD82ntCqlPeSOpSYnb_fJbzekp',
+m:'ANWiy9Rf7DYJp71WIRqpsR0ECaZNi080H6wFGXcQ7vGqhWDDmhT3hqe0mMrauxHKnVbLwwvapL5v6o5DAyxCZOwK4UDFjeTIISpE6VQn_iOoSbvAzoqlmqxbqQhw5zs1WovXxgYgmh2F'};
+document.querySelectorAll('img[data-p]').forEach(i=>{i.onerror=()=>i.remove();i.src=B+P[i.dataset.p]+'=w1400'});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target),o=document.getElementById('ok');o.textContent=(d.get('n')||'').trim()&&(d.get('t')||'').trim()?'Gracias, '+d.get('n').trim()+'. Esta es una página de muestra: en la versión publicada, la consulta llega directo al taller.':'Completá tu nombre y tu teléfono para que podamos contactarte.';o.classList.add('s')});
+</script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Propuesta web · Germán Álvarez Construcciones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF6EE;--card:#fff;--ink:#231F1C;--mute:#6E655E;--line:#E9DFD1;--clay:#C4502E;--clay2:#A53F21;--leaf:#2F5D4A;--sun:#F3C969;--h:"Bricolage Grotesque",system-ui,sans-serif;--b:"Figtree",system-ui,sans-serif;--r:26px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font-family:var(--b);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.w{max-width:1220px;margin:0 auto;padding:0 24px}
+.demo{background:var(--ink);color:#fff;font-size:13px;font-weight:600;text-align:center;padding:8px 14px}
+.demo span{font-weight:400;opacity:.8}
+header{position:sticky;top:12px;z-index:40;margin:12px auto 0;max-width:1220px;padding:0 24px}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;padding:10px 10px 10px 24px;box-shadow:0 10px 30px -18px rgba(35,31,28,.4)}
+.logo{font-family:var(--h);font-weight:800;font-size:20px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--clay);display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px}
+nav{display:flex;gap:26px;font-size:14.5px;font-weight:600;color:var(--mute)}
+nav a:hover{color:var(--clay)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--clay);color:#fff;font-weight:700;font-size:15px;padding:14px 24px;border-radius:999px;border:0;cursor:pointer;font-family:var(--b);transition:.2s}
+.btn:hover{background:var(--clay2);transform:translateY(-2px)}
+.btn.d{background:var(--ink)}.btn.d:hover{background:#000}
+.btn.l{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.ph{background:linear-gradient(150deg,#E7D9C5,#C9B69C);border-radius:var(--r);overflow:hidden;position:relative}
+h1,h2,h3{font-family:var(--h);font-weight:800;letter-spacing:-.035em;line-height:1}
+.hero{padding:44px 0 0}
+.bento{display:grid;grid-template-columns:1.25fr .75fr .75fr;grid-template-rows:auto 250px;gap:16px}
+.b1{grid-row:span 2;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:52px 48px;display:flex;flex-direction:column;justify-content:center}
+.pill{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:#F4E7D8;color:var(--clay2);font-weight:700;font-size:13px;padding:8px 14px;border-radius:999px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--clay)}
+h1{font-size:clamp(42px,5.6vw,84px);margin:22px 0 20px}
+h1 em{font-style:normal;color:var(--clay)}
+.b1 p{font-size:18.5px;color:var(--mute);max-width:44ch;margin-bottom:28px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.b2{grid-column:span 2;min-height:330px}
+.b3{background:var(--leaf);color:#fff;border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+.b3 b{font-family:var(--h);font-weight:800;font-size:76px;line-height:.9;letter-spacing:-.04em}
+.b3 span{font-size:14.5px;opacity:.9}
+.stars{color:var(--sun);letter-spacing:3px;font-size:18px}
+section{padding:104px 0}
+.tt{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+h2{font-size:clamp(34px,4.6vw,62px)}
+h2 em{font-style:normal;color:var(--clay)}
+.tt p{color:var(--mute);font-size:17.5px;max-width:42ch}
+.sv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;transition:.25s}
+.c:hover{transform:translateY(-6px);box-shadow:0 24px 40px -26px rgba(35,31,28,.45);border-color:var(--clay)}
+.c .ic{width:52px;height:52px;border-radius:16px;background:#F4E7D8;display:grid;place-items:center;font-size:24px;margin-bottom:22px}
+.c h3{font-size:25px;margin-bottom:8px}
+.c p{color:var(--mute);font-size:15.5px}
+.work{background:var(--ink);color:#fff;border-radius:44px;margin:0 12px;padding:96px 0}
+.work h2 em{color:var(--sun)}
+.work .tt p{color:#C9BFB6}
+.wg{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:300px;gap:14px}
+.wg .ph:first-child{grid-column:span 2;grid-row:span 2}
+.wg .ph:nth-child(4){grid-column:span 2}
+.lab{position:absolute;left:14px;bottom:14px;z-index:2;background:#fff;color:var(--ink);font-weight:700;font-size:13px;padding:8px 14px;border-radius:999px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.q{background:var(--clay);color:#fff;border-radius:var(--r);padding:48px;display:flex;flex-direction:column;justify-content:space-between;min-height:360px}
+.q blockquote{font-family:var(--h);font-weight:800;font-size:clamp(30px,3.6vw,50px);line-height:1.02;letter-spacing:-.03em}
+.q cite{font-style:normal;font-weight:600;opacity:.9}
+.li{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 34px}
+.li div{display:flex;gap:18px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.li div:last-child{border:0}
+.li b{font-family:var(--h);font-weight:800;font-size:24px;color:var(--clay);min-width:44px}
+.li span{font-weight:600;font-size:17.5px}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ci{background:var(--leaf);color:#fff;border-radius:var(--r);padding:48px}
+.ci h2 em{color:var(--sun)}
+.ci dl{margin-top:30px}
+.ci dt{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;font-weight:700;margin-top:20px}
+.ci dd{font-family:var(--h);font-weight:800;font-size:27px;letter-spacing:-.02em}
+form{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:44px}
+form h3{font-size:30px;margin-bottom:20px}
+label{display:block;font-size:13.5px;font-weight:700;margin-bottom:14px}
+input,select,textarea{width:100%;margin-top:6px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--bg);font:500 15px var(--b);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--clay);border-color:var(--clay)}
+textarea{min-height:88px;resize:vertical}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;justify-content:center}
+.ok{display:none;margin-top:14px;padding:14px 16px;background:#F4E7D8;border-radius:14px;font-size:14.5px}.ok.s{display:block}
+.mapa{padding:0!important;margin:0 24px;border-radius:var(--r);overflow:hidden;position:relative;line-height:0;max-width:1172px;margin-inline:auto}
+.mapa iframe{width:100%;height:420px;border:0;display:block}
+.mapa a{position:absolute;left:20px;bottom:20px;line-height:1.2;background:var(--ink);color:#fff;font-weight:700;font-size:14px;padding:13px 20px;border-radius:999px}
+footer{padding:40px 0;color:var(--mute);font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:700;font-size:15px;padding:13px 18px 13px 14px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55)}
+.wa svg{width:26px;height:26px;fill:#fff}
+.rv{opacity:0;transform:translateY(22px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+@media (max-width:900px){section{padding:70px 0}nav{display:none}.bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}.b1{grid-column:span 2;grid-row:auto;padding:34px 26px}.b2{min-height:240px}.b3 b{font-size:56px}.b4{display:none}.sv,.why,.ct{grid-template-columns:1fr}.wg{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.wg .ph:nth-child(4){grid-column:span 1}.work{border-radius:28px;margin:0;padding:70px 0}.q,.ci,form{padding:30px 24px}.q{min-height:260px}.r2{grid-template-columns:1fr}.wa span{display:none}.wa{padding:14px}.mapa{margin:0 24px}.mapa iframe{height:320px}header .btn{padding:11px 16px;font-size:13.5px}.logo{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="demo">Propuesta de página web para Germán Álvarez <span>· muestra no oficial preparada por Felipe Costa Webs</span></div>
+<header><div class="in">
+<a href="#top" class="logo"><i>GA</i>Germán Álvarez</a>
+<nav><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#opiniones">Opiniones</a><a href="#contacto">Contacto</a></nav>
+<a href="#contacto" class="btn">Pedir presupuesto</a>
+</div></header>
+
+<section class="hero" id="top"><div class="w bento">
+<div class="b1"><span class="pill">Nordelta y alrededores</span>
+<h1>Obras y arreglos <em>bien hechos,</em> a tiempo.</h1>
+<p>Construcción, mantenimiento y reformas para tu casa, con un equipo prolijo y puntual que cumple lo que acuerda.</p>
+<div class="cta"><a href="#contacto" class="btn">Pedir presupuesto</a><a href="tel:+541132892254" class="btn l">011 3289-2254</a></div></div>
+<div class="ph b2"><img data-p="pile" alt="Pileta y jardín de una casa"></div>
+<div class="b3"><div class="stars">★★★★★</div><div><b>5,0</b><br><span>61 opiniones en Google</span></div></div>
+<div class="ph b4"><img data-p="casa" alt="Frente de una casa con jardín"></div>
+</div></section>
+
+<section id="servicios"><div class="w">
+<div class="tt rv"><h2>Un solo equipo para <em>toda tu casa.</em></h2><p>Nos ocupamos de la obra y también del mantenimiento, para que tengas un solo contacto.</p></div>
+<div class="sv">
+<div class="c rv"><div class="ic">🧱</div><h3>Construcción y reformas</h3><p>Albañilería, ampliaciones y arreglos generales.</p></div>
+<div class="c rv"><div class="ic">💧</div><h3>Impermeabilización</h3><p>Techos y terrazas con membrana, para terminar con las filtraciones.</p></div>
+<div class="c rv"><div class="ic">🎨</div><h3>Pintura</h3><p>Interiores y exteriores, con terminaciones prolijas.</p></div>
+<div class="c rv"><div class="ic">❄️</div><h3>Climatización</h3><p>Instalación y servicio de equipos de aire acondicionado.</p></div>
+<div class="c rv"><div class="ic">🌿</div><h3>Pérgolas y exteriores</h3><p>Pérgolas, galerías y espacios para disfrutar el jardín.</p></div>
+<div class="c rv"><div class="ic">🪨</div><h3>Pisos y adoquines</h3><p>Entradas, veredas y solados exteriores.</p></div>
+</div></div></section>
+
+<section id="trabajos" class="work"><div class="w">
+<div class="tt rv"><h2>Trabajos <em>terminados.</em></h2><p>Algunas obras y arreglos que hicimos en casas de la zona.</p></div>
+<div class="wg">
+<div class="ph rv"><img data-p="perg" loading="lazy" alt="Pérgola en un jardín"><span class="lab">Pérgolas</span></div>
+<div class="ph rv"><img data-p="techo" loading="lazy" alt="Terraza impermeabilizada"><span class="lab">Impermeabilización</span></div>
+<div class="ph rv"><img data-p="ado" loading="lazy" alt="Piso de adoquines"><span class="lab">Adoquines</span></div>
+<div class="ph rv"><img data-p="pile" loading="lazy" alt="Pileta"><span class="lab">Exteriores</span></div>
+<div class="ph rv"><img data-p="aire" loading="lazy" alt="Equipos de aire acondicionado instalados"><span class="lab">Climatización</span></div>
+</div></div></section>
+
+<section id="opiniones"><div class="w why">
+<div class="q rv"><blockquote>“Súper profesionales, puntuales y prolijos.”</blockquote><cite>Opinión en Google · 5,0 sobre 61 opiniones</cite></div>
+<div class="li rv">
+<div><b>01</b><span>Te asesoramos con honestidad sobre la mejor opción.</span></div>
+<div><b>02</b><span>Presupuesto claro antes de empezar.</span></div>
+<div><b>03</b><span>Cumplimos los plazos que acordamos.</span></div>
+<div><b>04</b><span>Trabajo prolijo y equipo respetuoso en tu casa.</span></div>
+</div></div></section>
+
+<section id="contacto" style="padding-top:0"><div class="w ct">
+<div class="ci rv"><h2>Contanos qué <em>necesitás.</em></h2>
+<dl><dt>Teléfono y WhatsApp</dt><dd><a href="https://wa.me/5491132892254" target="_blank" rel="noopener">011 3289-2254</a></dd><dt>Zona</dt><dd>El Palmar, Nordelta, Tigre</dd><dt>Horario</dt><dd>Lunes a viernes, 9 a 17 h</dd></dl></div>
+<form id="f" class="rv" novalidate><h3>Pedí tu presupuesto</h3>
+<div class="r2"><label>Nombre<input name="n" autocomplete="name"></label><label>Teléfono<input name="t" type="tel" autocomplete="tel"></label></div>
+<label>Trabajo<select><option>Construcción o reforma</option><option>Impermeabilización</option><option>Pintura</option><option>Climatización</option><option>Pérgola o exterior</option><option>Pisos y adoquines</option></select></label>
+<label>Contanos un poco más<textarea placeholder="Barrio y qué necesitás resolver"></textarea></label>
+<button class="btn d" type="submit">Enviar consulta</button><div class="ok" id="ok" role="status"></div></form>
+</div></section>
+
+<section class="mapa" aria-label="Ubicación"><iframe title="Ubicación en Google Maps" loading="lazy" src="https://www.google.com/maps?q=German%20Alvarez%2C%20Av.%20de%20los%20Lagos%203100%2C%20Nordelta%2C%20Tigre&output=embed&hl=es"></iframe><a href="https://www.google.com/maps/dir/?api=1&destination=German%20Alvarez%2C%20Av.%20de%20los%20Lagos%203100%2C%20Nordelta%2C%20Tigre" target="_blank" rel="noopener">Cómo llegar →</a></section>
+<footer><div class="w"><span>Germán Álvarez · Av. de los Lagos 3100, El Palmar, Nordelta</span><span>Felipe Costa Webs</span></div></footer>
+<a class="wa" href="https://wa.me/5491132892254?text=Hola%2C%20quiero%20pedir%20un%20presupuesto." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6 2 11c0 1.9.6 3.6 1.7 5L2 22l6.3-1.6c1.1.4 2.4.6 3.7.6 5.5 0 10-4 10-9s-4.5-9-10-9z"/></svg><span>WhatsApp</span></a>
+<script>
+const B='https://lh3.googleusercontent.com/gps-cs-s/',P={
+pile:'ANWiy9QvmkMrKLGfI_IuYyikJxkszVVipCTQB1Djahmx-P7SpO0yCBRzluneGEy-OSJT0CS_cCSWeVkMSnyqWuMlP9_7P6w12vvvOxFebR1EtguUFKEfpjWXXl_yTNdIERcTBl8IQZzApgUUE_RC',
+casa:'ANWiy9StI5dWfXdxD_k4GNIxJ4MD-j3Aocfxe1n_ipBSQG7fj1GV871xJViGT5EeidDfjbYYQnJHdZHYUmujDjtlPX33wnz34FSVtOxnjjoF6sXJ8bUtBf9GNTsyrGcsGZjiPE1ocLMkzSEMf28',
+perg:'ANWiy9TuVDGynq0O0pukwan6Z_6tw0m_-1Lm98JWqc2k-vFrJOvE5SpGvzjA44MEXtbhXzf3PxLanyFJMRKlyMjx8uqV6Bv5_yK6f7thAqgArmgK9QGPItFr-o-n-mTXs6G_BPEmTSxzvMJ8hje6',
+techo:'ANWiy9Q77HoV59vjv0YSqDDj91FTwM5WbI7aE4vGT33FtE6eCQJr8hjtBs2zIzzyOk349jr1iBX6svAnr8qJ6zgm2vzbkdUFMx36ZPjXYUqcc6IZ68mMNoNnfb5RiMzH2gZlp--JvY_EgVfdiHI',
+ado:'ANWiy9TgBcyQHi3a9NSW9e8Ov_L8tF3tXI05jKXc95w5sZvyk2-Yayz4Ih2ZUYFgQgHl6L00FhEgtj6imHZC-w6y-g8Mdr51-QucN4gI6WMWyU7XFfxlinjoZkSKTF6MSH3_P8d-2MhJ1w',
+aire:'ANWiy9RY9YgkoiencZm2uIxxUqh6ttcpPAofFGM_RhUr6VF7vyBiLsl1C-nn-Cnyb7i8zixcPRDVfQacf9kjimOk2yo9lA4gm-s-VqzeaqxsJW59Xhr2ekxPs_RGOAmBAEQdXD6B3yLG0YZ6EJY'};
+document.querySelectorAll('img[data-p]').forEach(i=>{i.onerror=()=>i.remove();i.src=B+P[i.dataset.p]+'=w1400'});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target),o=document.getElementById('ok');o.textContent=(d.get('n')||'').trim()&&(d.get('t')||'').trim()?'Gracias, '+d.get('n').trim()+'. Esta es una página de muestra: en la versión publicada, la consulta llega directo a Germán.':'Completá tu nombre y tu teléfono para que podamos contactarte.';o.classList.add('s')});
+</script>
+</body>
+</html>
