@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Propuesta web · North Delta Construcciones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--d:#0A2540;--d2:#11406B;--ac:#1B9AD6;--aci:#fff;--ink:#0F1B2A;--soft:#F1F7FB;--mute:#566575;--line:#DCE8F1;--rgb:10,37,64;--fh:"Outfit",Georgia,serif;--f:"Plus Jakarta Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{font-family:var(--f);background:#fff;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:64px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.w{max-width:1200px;margin:0 auto;padding:0 28px}
+.demo{background:#111;color:#fff;font-size:12px;font-weight:600;text-align:center;padding:6px 14px}.demo span{font-weight:400;opacity:.7}
+.top{background:var(--d);color:rgba(255,255,255,.82);font-size:13px;font-weight:500}
+.top .w{display:flex;justify-content:space-between;gap:16px;height:38px;align-items:center}
+.top b{color:#fff;font-weight:700}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:78px;gap:18px}
+.logo{display:flex;align-items:center;gap:12px;min-width:0}
+.logo .lt{font-family:var(--fh);font-size:22px;font-weight:700;line-height:1.05;letter-spacing:-.01em;color:var(--d)}
+.logo small{display:block;font-family:var(--f);font-size:10.5px;font-weight:700;letter-spacing:.2em;color:var(--mute);text-transform:uppercase;margin-top:3px}
+.lg{display:flex;align-items:flex-end;gap:3px;height:40px;flex:0 0 auto}.lg i{display:block;width:8px;border-radius:2px 2px 0 0}.lg i:nth-child(1){height:22px;background:#2FA84F}.lg i:nth-child(2){height:40px;background:linear-gradient(#1B9AD6,#11406B)}.lg i:nth-child(3){height:30px;background:#1B9AD6}.logo .lt{font-weight:800;letter-spacing:-.02em}
+nav{display:flex;gap:26px;font-size:14.5px;font-weight:600;color:#3A3F45}
+nav a{position:relative;padding:6px 0}nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ac);transform:scaleX(0);transition:.25s}nav a:hover::after,nav a.on::after{transform:none}nav a.on{color:var(--ac)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--ac);color:var(--aci);font-weight:700;font-size:15px;padding:15px 28px;border-radius:999px;border:2px solid var(--ac);cursor:pointer;font-family:var(--f);transition:.2s;white-space:nowrap}
+.btn:hover{filter:brightness(1.07);transform:translateY(-2px);box-shadow:0 14px 28px -14px var(--ac)}
+.btn.o{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.5);color:#fff;backdrop-filter:blur(4px)}
+.btn.o:hover{background:#fff;color:var(--d);border-color:#fff;box-shadow:none}
+.btn.sm{padding:12px 22px;font-size:14px}
+.ph{background:linear-gradient(140deg,var(--d2),var(--d));overflow:hidden;position:relative}
+.hero{position:relative;color:#fff;background:var(--d);min-height:min(820px,calc(100vh - 116px));display:flex;align-items:center}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{animation:kz 18s ease-out both}@keyframes kz{from{transform:scale(1.08)}to{transform:none}}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(var(--rgb),.93) 0%,rgba(var(--rgb),.72) 45%,rgba(var(--rgb),.2) 100%),linear-gradient(0deg,rgba(var(--rgb),.55),transparent 45%)}
+.hero .w{position:relative;width:100%;padding-top:90px;padding-bottom:90px}
+.pill{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;border-radius:999px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ac)}
+h1{font-family:var(--fh);font-weight:700;font-size:clamp(40px,5.4vw,74px);line-height:1.04;letter-spacing:-.02em;max-width:16ch;margin:24px 0 22px}
+h1 em{font-style:normal;color:var(--ac)}
+.hero p.l{font-size:clamp(17px,1.5vw,20px);color:rgba(255,255,255,.84);max-width:54ch;margin-bottom:34px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:0;flex-wrap:wrap;margin-top:40px;font-size:14px;font-weight:600;color:rgba(255,255,255,.9)}
+.trust span{display:flex;align-items:center;gap:8px;padding:0 18px;border-left:1px solid rgba(255,255,255,.28)}.trust span:first-child{padding-left:0;border:0}
+.trust b{color:#FFC83D;letter-spacing:2px}
+section{padding:108px 0}
+.soft{background:var(--soft)}
+.eye{font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--ac)}
+h2{font-family:var(--fh);font-weight:700;font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-.02em;margin-top:12px;max-width:20ch;color:var(--d)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:52px;flex-wrap:wrap}
+.head p{color:var(--mute);font-size:17.5px;max-width:44ch}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sv{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.sv:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(var(--rgb),.5)}
+.svi{height:240px;overflow:hidden;background:var(--d)}.svi img{transition:transform .9s}.sv:hover .svi img{transform:scale(1.06)}
+.svb{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+.svb h3{font-family:var(--fh);font-weight:700;font-size:23px;letter-spacing:-.01em;color:var(--d);margin-bottom:14px}
+.svb ul{list-style:none;display:grid;gap:8px;margin-bottom:22px;color:var(--mute);font-size:15px}
+.svb li{display:flex;gap:10px}.svb li::before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--ac);margin-top:10px}
+.more{margin-top:auto;font-weight:700;font-size:14.5px;color:var(--ac)}
+.chips{margin-top:26px;border:1px solid var(--line);border-radius:18px;padding:20px 26px;display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:space-between;background:#fff}
+.chips span{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px;color:#3A3F45}
+.chips i{width:30px;height:30px;border-radius:9px;background:color-mix(in srgb,var(--ac) 14%,#fff);display:grid;place-items:center}
+.chips i::after{content:"";width:9px;height:9px;border-radius:2px;background:var(--ac)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:16px}
+.gal .ph{border-radius:18px}
+.gal .ph:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal .ph:nth-child(6){grid-column:span 2}
+.gal .ph img{transition:transform .8s}.gal .ph:hover img{transform:scale(1.06)}
+.gal .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(var(--rgb),.78),transparent 50%)}
+.lab{position:absolute;left:20px;bottom:16px;right:20px;z-index:2;color:#fff;font-weight:700;font-size:16px;line-height:1.3}
+.lab small{display:block;font-weight:500;font-size:13px;opacity:.8}
+.ctr{text-align:center;margin-top:40px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.stp{position:relative;padding:30px 26px 28px;border-radius:20px;background:#fff;border:1px solid var(--line);counter-increment:s}
+.stp::before{content:"0" counter(s);font-family:var(--fh);font-weight:700;font-size:44px;line-height:1;color:var(--ac)}
+.stp h3{font-weight:800;font-size:19px;margin:16px 0 6px;letter-spacing:-.01em;color:var(--d)}
+.stp p{color:var(--mute);font-size:15px}
+.rvg{display:grid;grid-template-columns:.75fr 1.25fr;gap:22px}
+.score{background:var(--d);color:#fff;border-radius:24px;padding:42px;display:flex;flex-direction:column;justify-content:space-between;min-height:340px}
+.score .big{font-family:var(--fh);font-weight:700;font-size:110px;line-height:.9}
+.score .st5{color:#FFC83D;font-size:22px;letter-spacing:4px;margin:12px 0}
+.score p{color:rgba(255,255,255,.75);font-weight:500}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.q{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.q:first-child{grid-column:1/-1}.q:first-child blockquote{font-size:clamp(21px,2.2vw,27px)}
+.q .st5{color:#FFC83D;letter-spacing:3px}
+.q blockquote{font-family:var(--fh);font-weight:600;font-size:18px;line-height:1.4;color:var(--d)}
+.q cite{font-style:normal;font-size:13.5px;color:var(--mute);font-weight:600}
+.ab{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.ab .ph{border-radius:24px;height:520px}
+.ab .badge{position:absolute;right:20px;bottom:20px;z-index:2;background:#fff;color:var(--d);border-radius:16px;padding:16px 20px;font-weight:700;font-size:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.ab .badge b{display:block;font-family:var(--fh);font-size:34px;line-height:1;color:var(--ac)}
+.ab p{color:var(--mute);font-size:17.5px;margin-top:20px;max-width:52ch}
+.ticks{list-style:none;margin-top:26px;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;font-weight:600;align-items:flex-start}
+.ticks li::before{content:"✓";flex:0 0 26px;height:26px;border-radius:50%;background:var(--ac);color:var(--aci);display:grid;place-items:center;font-size:13px;margin-top:1px}
+.faq{max-width:860px;margin:0 auto}
+.faq h2{margin:12px auto 44px;text-align:center}.faq .eye{display:block;text-align:center}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 26px;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-weight:700;font-size:17.5px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:0 0 30px;height:30px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:600;color:var(--ac)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 24px;max-width:66ch}
+.ct{background:var(--d);color:#fff}
+.ct .w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.ct h2{color:#fff}
+.ct .w>div>p{color:rgba(255,255,255,.75);margin-top:18px;font-size:17.5px;max-width:44ch}
+.inf{margin-top:34px}
+.inf div{padding:18px 0;border-top:1px solid rgba(255,255,255,.14)}
+.inf small{display:block;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55);font-weight:700;margin-bottom:2px}
+.inf a,.inf span{font-weight:700;font-size:19px}.inf a:hover{color:var(--ac)}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:40px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+form h3{font-family:var(--fh);font-weight:700;font-size:28px;color:var(--d);margin-bottom:6px}
+form>p{color:var(--mute);font-size:14.5px;margin-bottom:22px}
+label{display:block;font-size:13px;font-weight:700;margin-bottom:14px}
+input,select,textarea{width:100%;margin-top:6px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;font:500 15px var(--f);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);border-color:var(--ac)}
+textarea{min-height:84px;resize:vertical}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%}
+.ok{display:none;margin-top:14px;padding:14px 16px;background:var(--soft);border-radius:12px;font-size:14.5px}.ok.s{display:block}
+.mapa{padding:0!important;position:relative;line-height:0}
+.mapa iframe{width:100%;height:440px;border:0;display:block}
+.mapa a{position:absolute;left:28px;bottom:28px;line-height:1.2}
+footer{background:#0B0B0C;color:rgba(255,255,255,.6);font-size:13.5px;padding:30px 0}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}footer b{color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--d);color:#fff;box-shadow:0 -10px 30px -12px rgba(0,0,0,.45)}
+.bar .w{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.bar .t{font-size:14.5px;font-weight:500;color:rgba(255,255,255,.85)}.bar .t b{color:var(--ac);font-weight:700}
+.bar .r{display:flex;align-items:center;gap:18px}
+.bar .tel{font-weight:700;font-size:15px}
+.bar .wab{background:#25D366;border-color:#25D366;color:#fff}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero .bg img{animation:none}}
+@media (max-width:940px){section{padding:72px 0}nav,.top .hide{display:none}.hero{min-height:0}.hero .w{padding-top:64px;padding-bottom:64px}.hero .bg::after{background:linear-gradient(0deg,rgba(var(--rgb),.95),rgba(var(--rgb),.7))}.g3,.rvg,.ab,.ct .w,.qs{grid-template-columns:1fr}.ab{gap:32px}.ab .ph{height:320px}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.gal .ph:nth-child(6){grid-column:span 1}.steps{grid-template-columns:1fr 1fr}.score{min-height:0;gap:20px}.score .big{font-size:84px}.r2{grid-template-columns:1fr}form{padding:28px 22px}.head{margin-bottom:36px}.mapa iframe{height:320px}header .btn{padding:9px 14px;font-size:12.5px}header .w{padding:0 16px;gap:10px;height:68px}.logo .lt{font-size:18px}.logo small{display:none}.trust span{padding:4px 12px 4px 0;border:0}.chips{justify-content:flex-start}.bar .t,.bar .tel{display:none}.bar .r{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}.bar .r a{padding:12px;font-size:14px}}
+</style></head><body>
+<div class="demo">Propuesta de página web para North Delta Construcciones <span>· muestra no oficial preparada por Felipe Costa Webs</span></div>
+<div class="top"><div class="w"><span>Av. del Libertador 2200, San Fernando · Piscinas llave en mano</span><span class="hide">Presupuesto sin cargo · <b>011 5758-0715</b></span></div></div>
+<header><div class="w"><a href="#top" class="logo"><span class="lg"><i></i><i></i><i></i></span><span class="lt">North Delta<small>Construcciones · Piscinas</small></span></a>
+<nav><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#proceso">Proceso</a><a href="#opiniones">Opiniones</a><a href="#nosotros">Nosotros</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+<a href="#contacto" class="btn sm">Pedir presupuesto</a></div></header>
+<section class="hero" id="top" style="padding:0"><div class="bg ph"><img data-p="h" alt="North Delta Construcciones"></div><div class="w">
+<span class="pill">San Fernando · Zona Norte</span><h1>Tu pileta lista para este verano, <em>llave en mano.</em></h1><p class="l">Diseñamos y construimos piscinas, cascadas e hidromasajes con terminaciones de primera. Presupuesto sin cargo, financiación y planes de pago, y entrega en 10 días.</p>
+<div class="cta"><a href="#contacto" class="btn">Pedí tu presupuesto sin cargo</a><a href="tel:+541157580715" class="btn o">Llamar 011 5758-0715</a></div>
+<div class="trust"><span><b>★★★★★</b> 4,8 en Google</span><span>Presupuesto sin cargo</span><span>Entrega en 10 días</span><span>Financiación y planes de pago</span></div></div></section>
+<section id="servicios"><div class="w"><div class="head rv"><div><span class="eye">Lo que hacemos</span><h2>Todo para disfrutar tu jardín, con un solo equipo.</h2></div><p>Desde la excavación hasta el césped alrededor de la pileta. Vos elegís el diseño, nosotros nos ocupamos del resto.</p></div><div class="g3"><article class="sv rv"><div class="svi"><img data-p="s1" loading="lazy" alt="Piscinas llave en mano"></div><div class="svb"><h3>Piscinas llave en mano</h3><ul><li>Diseños de vanguardia a medida</li><li>Construcción en napas altas</li><li>Solarium seco y húmedo</li></ul><a href="#trabajos" class="more">Ver trabajos →</a></div></article><article class="sv rv"><div class="svi"><img data-p="s2" loading="lazy" alt="Cascadas e hidromasajes"></div><div class="svb"><h3>Cascadas e hidromasajes</h3><ul><li>Cascadas en piedra o acero</li><li>Hidromasajes y jacuzzis</li><li>Guarda y revestimiento veneciano</li></ul><a href="#trabajos" class="more">Ver trabajos →</a></div></article><article class="sv rv"><div class="svi"><img data-p="s3" loading="lazy" alt="Iluminación y climatización"></div><div class="svb"><h3>Iluminación y climatización</h3><ul><li>Luminaria LED blanca y color</li><li>Climatización de la pileta</li><li>Pileta lista para usar de noche</li></ul><a href="#trabajos" class="more">Ver trabajos →</a></div></article></div><div class="chips rv"><span><i></i>Revestimiento veneciano</span><span><i></i>Napas altas</span><span><i></i>Césped y riego</span><span><i></i>Revestimiento acrílico texturado</span><span><i></i>Obras de refacción</span></div></div></section>
+<section id="trabajos" class="soft"><div class="w"><div class="head rv"><div><span class="eye">Trabajos</span><h2>Piletas terminadas en casas de la zona.</h2></div><p>Algunas de las obras que entregamos en Zona Norte.</p></div><div class="gal"><figure class="ph rv"><img data-p="g1" loading="lazy" alt="Hidromasaje cubierto"><figcaption class="lab">Hidromasaje cubierto<small>Revestimiento veneciano e iluminación</small></figcaption></figure><figure class="ph rv"><img data-p="g2" loading="lazy" alt="Cascada sobre deck"><figcaption class="lab">Cascada sobre deck<small>Acero y madera</small></figcaption></figure><figure class="ph rv"><img data-p="g3" loading="lazy" alt="Pileta con LED"><figcaption class="lab">Pileta con LED<small>Lista para usar de noche</small></figcaption></figure><figure class="ph rv"><img data-p="g4" loading="lazy" alt="Cascada con faroles"><figcaption class="lab">Cascada con faroles<small>Solarium húmedo</small></figcaption></figure><figure class="ph rv"><img data-p="g5" loading="lazy" alt="Cascada en piedra"><figcaption class="lab">Cascada en piedra<small>Revestimiento natural</small></figcaption></figure><figure class="ph rv"><img data-p="g6" loading="lazy" alt="Pileta con césped"><figcaption class="lab">Pileta con césped<small>Llave en mano, con riego</small></figcaption></figure><figure class="ph rv"><img data-p="g7" loading="lazy" alt="Escalera de ingreso"><figcaption class="lab">Escalera de ingreso<small>Revestimiento veneciano</small></figcaption></figure><figure class="ph rv"><img data-p="g8" loading="lazy" alt="Pileta iluminada"><figcaption class="lab">Pileta iluminada<small>Borde atérmico</small></figcaption></figure></div><div class="ctr rv"><a href="#contacto" class="btn">Quiero mi pileta →</a></div></div></section>
+<section id="proceso"><div class="w"><div class="head rv"><div><span class="eye">Proceso</span><h2>Así construimos tu pileta.</h2></div></div><div class="steps"><div class="stp rv"><h3>Nos contás tu idea</h3><p>Medidas, estilo y lo que te imaginás para tu jardín.</p></div><div class="stp rv"><h3>Presupuesto sin cargo</h3><p>Te asesoramos en cada detalle y te pasamos un presupuesto con opciones de financiación.</p></div><div class="stp rv"><h3>Construimos</h3><p>Un equipo responsable y prolijo, que cuida tu casa durante toda la obra.</p></div><div class="stp rv"><h3>Te la entregamos lista</h3><p>Llave en mano, en 10 días, para que la disfrutes.</p></div></div></div></section>
+<section id="opiniones" class="soft"><div class="w"><div class="head rv"><div><span class="eye">Opiniones</span><h2>Lo que dicen quienes ya nos eligieron.</h2></div></div>
+<div class="rvg"><div class="score rv"><div><div class="big">4,8</div><div class="st5">★★★★★</div></div><p>Promedio de 6 opiniones en Google.</p></div><div class="qs"><div class="q rv"><div class="st5">★★★★★</div><blockquote>“Gente responsable y de confianza. Estuvimos de obra 40 días, yo les dejaba las llaves de casa y todo siempre impecable.”</blockquote><cite>Adán · Google</cite></div><div class="q rv"><div class="st5">★★★★★</div><blockquote>“Hace más de 5 años realizaron en mi casa un recubrimiento acrílico texturado y al día de hoy se mantiene en perfectas condiciones.”</blockquote><cite>Javier · Google</cite></div><div class="q rv"><div class="st5">★★★★★</div><blockquote>“Más allá del resultado final, que fue excelente, quiero destacar al equipo: claros, atentos y detallistas.”</blockquote><cite>Opinión en Google · Google</cite></div></div></div></div></section>
+<section id="nosotros"><div class="w ab"><div class="ph rv"><img data-p="ab" loading="lazy" alt="North Delta Construcciones"><div class="badge"><b>10 días</b>Entrega llave en mano</div></div>
+<div class="rv"><span class="eye">Nosotros</span><h2>Un equipo de confianza para tu casa.</h2><p>En North Delta Construcciones diseñamos y construimos piscinas, cascadas e hidromasajes en Zona Norte, y hacemos los trabajos de jardín y revestimientos que las rodean. Quienes nos eligen destacan la prolijidad, la confianza y la atención a cada detalle durante la obra.</p><ul class="ticks"><li>Presupuesto sin cargo</li><li>Financiación y planes de pago</li><li>Construimos en todo el país</li></ul></div></div></section>
+<section id="preguntas" class="soft"><div class="w faq"><span class="eye">Preguntas frecuentes</span><h2>Lo que más nos preguntan.</h2><details open><summary>¿Cuánto tarda la construcción de una pileta?</summary><p>Entregamos la pileta llave en mano en 10 días. Te confirmamos el plazo exacto con el presupuesto.</p></details><details><summary>¿Se puede construir si el terreno tiene napas altas?</summary><p>Sí, construimos en terrenos con napas altas.</p></details><details><summary>¿Tienen financiación?</summary><p>Sí, tenemos financiación y planes de pago. Te los detallamos junto con el presupuesto.</p></details><details><summary>¿El presupuesto tiene costo?</summary><p>No, el presupuesto es sin cargo. Escribinos por WhatsApp o completá el formulario.</p></details></div></section>
+<section id="contacto" class="ct"><div class="w"><div class="rv"><span class="eye">Contacto</span><h2>Contanos cómo imaginás tu pileta.</h2><p>Te respondemos con un presupuesto sin cargo y las opciones de financiación.</p><div class="inf"><div><small>Teléfono</small><a href="tel:+541157580715">011 5758-0715</a></div><div><small>WhatsApp</small><a href="https://wa.me/5491157580715?text=Hola%2C%20quiero%20pedir%20un%20presupuesto." target="_blank" rel="noopener">Escribinos por WhatsApp</a></div><div><small>Dirección</small><span>Av. del Libertador 2200, San Fernando</span></div><div><small>Horario</small><span>Lunes a viernes, 9 a 17 h</span></div></div></div>
+<form id="f" class="rv" novalidate><h3>Pedí tu presupuesto sin cargo</h3><p>Completá estos datos y te contactamos.</p>
+<div class="r2"><label>Nombre<input name="n" autocomplete="name"></label><label>Teléfono<input name="t" type="tel" autocomplete="tel"></label></div>
+<label>Proyecto<select><option>Pileta nueva</option><option>Cascada o hidromasaje</option><option>Iluminación o climatización</option><option>Césped y riego</option><option>Otro</option></select></label><label>Mensaje<textarea placeholder="Barrio, medidas aproximadas del jardín y qué te imaginás"></textarea></label>
+<button class="btn" type="submit">Enviar consulta</button><div class="ok" id="ok" role="status"></div></form></div></section>
+<section class="mapa" aria-label="Ubicación"><iframe title="Ubicación en Google Maps" loading="lazy" src="https://www.google.com/maps?q=North%20Delta%20Construcciones%2C%20Av.%20del%20Libertador%202200%2C%20San%20Fernando&output=embed&hl=es"></iframe><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=North%20Delta%20Construcciones%2C%20Av.%20del%20Libertador%202200%2C%20San%20Fernando" target="_blank" rel="noopener">Cómo llegar →</a></section>
+<footer><div class="w"><span><b>North Delta Construcciones</b> · Av. del Libertador 2200, San Fernando</span><span>Felipe Costa Webs</span></div></footer>
+<div class="bar"><div class="w"><span class="t"><b>Presupuesto sin cargo</b> en Zona Norte · Entrega en 10 días</span><span class="r"><a class="tel" href="tel:+541157580715">011 5758-0715</a><a class="btn sm wab" href="https://wa.me/5491157580715?text=Hola%2C%20quiero%20pedir%20un%20presupuesto." target="_blank" rel="noopener">WhatsApp</a><a class="btn sm" href="#contacto">Pedir presupuesto</a></span></div></div>
+<script>
+const B='https://lh3.googleusercontent.com/',P={"h": "gps-cs-s/ANWiy9Rdd8-SHsQyAFK6y3ihvRMLjlpgp1f_IOTzupouPVNfNSuy8CKb9ZL2p49_Bps9KstM4QzDpDUb5pkTeWigwe_mQM8hJreWyGBjdeR03xmrToFl7WA2TFMPv127yyQ2syc1G015", "s1": "gps-cs-s/ANWiy9S5ybKTyWSAkAjJSAWATS6j9-unH2s7Gdt2ZvqIYfrLd8y-t3bCZTipGBZb5O3_6alwSWVFd8VemGcxPV7WyvQkaFMaER9gM2v4GbRNeTZ0BIuOk3sbW746MoVHeKdYSg6YdzzKGQ", "s2": "gps-cs-s/ANWiy9Tb0rDsgNfeajE4rgM7ewn9yt6_NnUvlRfRPVj03KXpEoj0bJd0a-3uD5HsQMmew4VHyVFEjwIy0yzp1Xbdcjqkyp63tWnGzH1jPvU3D2G8Km75JDW-T-dFokUDkqXW-XG4NEmf", "s3": "gps-cs-s/ANWiy9RiAVSYUHPAs1c1oRM4H7VjbVpItpz-MlCkub8jWlEoQR6dzAV7u609MUauvMJ8zXC34F3z8ZWoQgcUdBV21IeNq3e7VZRLHtFWpF3xJYJB8bvmadQgqTNdcSe9P4BcaGDc6ukg", "g1": "gps-cs-s/ANWiy9Q0Sog0SSc4kBtn8qoCV4c-kP4L7JT7-1YfK6I-3gOTbpideEEHytZEpkc8TPtoI1JEEZMnncOmpdRylJ3mc3ViD9sKEHtSJjZto8W8jp7INe5FJbUwJz6-X2A3OG8v957fYI3SKQ", "g2": "gps-cs-s/ANWiy9RJ_2mvduhZ1G56zpXzQ4RLnJbRwO6D1P53sK9bx7AU6Qx6T345L18-Fb85R0kdZLc1mcBwM65r7TfpNuB-iQ7GbYzy71Vqqm4UIXPupMCs72P5pv_0cMkc3H6_e5bmKYMZNDw", "g3": "gps-cs-s/ANWiy9TQ-GIDFuMmpf6jkKAXTj8rT-6qoiS_Iq1rHGPf6kpOrULejdkTXjQZD94vvumF73ZFoe868VgKZ4QBmaE5pisiIzgpQwh5c4JoctgKRgBdMSPn3zWvRMLAfDKD8aFFLYazX4A_Tw", "g4": "gps-cs-s/ANWiy9QLrJRh1Wvmt5oQ6Ui_EXwg60k2sqHx5xQ5skwD8hbKRp23qZ76qe2hKCghVRt0CemLc6mb5HYGYbzGK9H8bywFvx7TOvF7frnKymvN2M7WDXcdQVFdw_quk0qNCFjYRNAhOins", "g5": "gps-cs-s/ANWiy9TMUTp1rtg3byaaVCkWT4M1ssw0Wwn5TN5s4HBVLpmYdvn_Gl0cDNktvLP9dF8Wan1czdJ9f1bR6CMfGbAh9D63pmzJ2_h0ZIA478TNFD2kAJy9xiHxa0IHiZ3I9xSKgcNsXisn", "g6": "gps-cs-s/ANWiy9TTqOeI07YkUr9Y6e_QgZRoYQt5ob2_cidyDIT9osLEoBZEfdi0KZ_jCOlGV8AUxnHDTv0Y-d-P5D9iCCb-YZT7kr0Rgu8vTiIFXhT8r7B3kal4UxxNqHFkD5JpzHosEZfc7fbE", "g7": "gps-cs-s/ANWiy9T6XokGMeCCgBk5HCR1Ww9NbvK-gyq8hixZLyanAGQe3_uxyoEmw2ItQymPI9zft3RJ3-HlRjaYQAH3AsguGEJW4lX-AxHs8d_Cwe09OSZXIBq5junlOvkXAhYAEMwPkVNToAqZjw", "g8": "gps-cs-s/ANWiy9QEosJmAk25gMYIxw_DrUEGOS_FC093eWfs4jvQtCaEqxlvzMazUFFFHromNuyF43g7LJBudcM8e4gvrW1sffOPJ4SAiXtgs0uOIyOZqUh4M0dh8AK984sNn0KQuDMqDrWfaKEB", "ab": "gps-cs-s/ANWiy9SGR5n90Ycjmc0LLk3XFHJJCPUFQE9Imb7cnVx6YX1oC6Wy2lsRMPm74YWbOYke6syLbWOoJ-IRZ3L5ef3kLk1dIdueAUvfgYWhugUdStCzTD9CfbtW7bQA4lG-lHYZ05Bs7PmUnA"};
+document.querySelectorAll('img[data-p]').forEach(i=>{i.onerror=()=>i.remove();i.src=B+P[i.dataset.p]+'=w1600'});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const L=[...document.querySelectorAll('nav a')],S=L.map(a=>document.querySelector(a.getAttribute('href')));
+const spy=()=>{let k=-1;S.forEach((x,i)=>{if(x&&x.getBoundingClientRect().top<140)k=i});L.forEach((a,i)=>a.classList.toggle('on',i===k))};addEventListener('scroll',spy,{passive:true});spy();
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target),o=document.getElementById('ok');o.textContent=(d.get('n')||'').trim()&&(d.get('t')||'').trim()?'Gracias, '+d.get('n').trim()+'. Esta es una página de muestra: en la versión publicada, la consulta llega directo al negocio.':'Completá tu nombre y tu teléfono para que podamos contactarte.';o.classList.add('s')});
+</script></body></html>
