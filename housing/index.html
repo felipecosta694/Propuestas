@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta de rediseño · Housing Construcciones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F3EFE7; --paper-2:#EAE4D8; --ink:#15181A; --ink-2:#4A4F52; --line:#D5CCBC;
+  --bronze:#9A5B34; --bronze-2:#B9794E; --night:#101314; --white:#FFFDF9;
+  --serif:"Fraunces",Georgia,serif; --sans:"Manrope",system-ui,-apple-system,sans-serif;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--bronze)}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;letter-spacing:-.015em}
+h2{font-size:clamp(34px,4.6vw,58px);margin-top:14px}
+h2 em,h1 em{font-style:italic;color:var(--bronze)}
+.lead{font-size:18px;color:var(--ink-2);max-width:60ch}
+section{padding:110px 0}
+
+/* aviso de muestra */
+.demo{background:var(--bronze);color:#fff;font-size:13px;text-align:center;padding:8px 16px;font-weight:600;letter-spacing:.02em}
+.demo span{opacity:.85;font-weight:500}
+
+/* barra superior + header */
+.top{background:var(--night);color:#CFC8BB;font-size:13px}
+.top .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.top b{color:#fff;font-weight:600}
+header{position:sticky;top:0;z-index:50;background:rgba(243,239,231,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{font-family:var(--serif);font-size:25px;letter-spacing:.2em;font-weight:400}
+.brand small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.42em;color:var(--ink-2);font-weight:600;margin-top:-2px}
+nav{display:flex;gap:30px;font-size:14px;font-weight:600}
+nav a{position:relative;padding:6px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--bronze);transition:width .25s}
+nav a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;padding:15px 26px;font-weight:700;font-size:14px;letter-spacing:.03em;border:1px solid var(--ink);cursor:pointer;transition:.2s;font-family:var(--sans)}
+.btn:hover{background:var(--bronze);border-color:var(--bronze)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn.light:hover{background:var(--bronze);color:#fff;border-color:var(--bronze)}
+.btn svg{width:16px;height:16px}
+
+/* hero */
+.hero{padding:0;position:relative;min-height:calc(100vh - 150px);display:grid;grid-template-columns:1.05fr 1fr}
+.hero-copy{padding:90px 60px 80px max(28px,calc((100vw - var(--wrap))/2 + 28px));display:flex;flex-direction:column;justify-content:center}
+h1{font-size:clamp(44px,5.6vw,82px);margin:20px 0 26px}
+.hero .lead{margin-bottom:36px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-note{margin-top:28px;font-size:13.5px;color:var(--ink-2);display:flex;gap:10px;align-items:center}
+.hero-note i{width:8px;height:8px;border-radius:50%;background:var(--bronze);display:inline-block}
+.ph{position:relative;background:linear-gradient(135deg,#2B2F31,#5A4A3C 60%,#8B6B4F);overflow:hidden}
+.ph::after{content:"";position:absolute;left:18px;bottom:16px;color:rgba(255,255,255,.75);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;z-index:0}
+.ph img{position:relative;z-index:1}
+.hero-img{min-height:520px}
+.badge{position:absolute;z-index:3;left:28px;bottom:48px;background:var(--white);padding:22px 26px;box-shadow:0 30px 60px -20px rgba(0,0,0,.35);max-width:250px}
+.badge strong{font-family:var(--serif);font-size:42px;font-weight:300;display:block;line-height:1}
+.badge span{font-size:13px;color:var(--ink-2)}
+
+/* números */
+.stats{background:var(--night);color:#fff;padding:0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:46px 26px;border-left:1px solid rgba(255,255,255,.12)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat strong{font-family:var(--serif);font-weight:300;font-size:clamp(38px,4.4vw,60px);display:block;line-height:1}
+.stat span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#B9B2A5;font-weight:600;display:block;margin-top:10px}
+
+/* servicios */
+.head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:60px}
+.services{border-top:1px solid var(--ink)}
+.svc{display:grid;grid-template-columns:90px 1fr 1.4fr 40px;gap:30px;align-items:center;padding:32px 0;border-bottom:1px solid var(--line);transition:.25s}
+.svc:hover{padding-left:16px;background:var(--paper-2)}
+.svc .n{font-family:var(--serif);font-size:20px;color:var(--bronze)}
+.svc h3{font-size:30px}
+.svc p{color:var(--ink-2);font-size:15.5px}
+.svc .arr{font-size:22px;color:var(--bronze)}
+
+/* proceso */
+.process{background:var(--paper-2)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:60px;counter-reset:s}
+.step{padding:30px 24px 0 0;border-top:1px solid var(--ink);position:relative;counter-increment:s}
+.step::before{content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;border-radius:50%;background:var(--bronze)}
+.step b{font-family:var(--serif);font-weight:300;font-size:44px;color:var(--bronze);display:block;line-height:1;margin-bottom:14px}
+.step b::before{content:"0" counter(s)}
+.step h3{font-size:22px;margin-bottom:8px}
+.step p{font-size:14.5px;color:var(--ink-2)}
+
+/* obras */
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font-family:var(--sans);font-weight:700;font-size:13px;letter-spacing:.06em;padding:11px 20px;border:1px solid var(--ink);background:transparent;cursor:pointer;color:var(--ink)}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.work{position:relative;height:420px;overflow:hidden;grid-column:span 4}
+.work.w{grid-column:span 8}
+.work.hide{display:none}
+.work img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.work:hover img{transform:scale(1.05)}
+.work .cap{position:absolute;z-index:2;inset:auto 0 0 0;padding:60px 24px 22px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;display:flex;justify-content:space-between;align-items:end}
+.work .cap h3{font-size:28px}
+.work .cap span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;opacity:.85}
+.work.ph::after{display:none}
+
+/* destacado */
+.feature{background:var(--night);color:#fff}
+.feature .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.feature .ph{height:560px}
+.feature p{color:#C9C2B6;margin:22px 0 30px;font-size:17px}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.18);margin-bottom:34px}
+.specs div{padding:20px 0}
+.specs strong{font-family:var(--serif);font-weight:300;font-size:34px;display:block}
+.specs span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#A9A295;font-weight:600}
+.feature .eyebrow{color:var(--bronze-2)}
+.feature h2 em{color:var(--bronze-2)}
+
+/* equipo */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:56px}
+.person .ph{aspect-ratio:4/5;margin-bottom:14px;background:linear-gradient(160deg,#CFC6B6,#A99C88)}
+.person .ph::after{display:none}
+.person h3{font-family:var(--sans);font-weight:700;font-size:16px;letter-spacing:0}
+.person p{font-size:13.5px;color:var(--ink-2)}
+
+/* confianza */
+.trust{background:var(--paper-2)}
+.trust .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--white);padding:38px 32px;border:1px solid var(--line)}
+.card .big{font-family:var(--serif);font-weight:300;font-size:54px;line-height:1;color:var(--bronze)}
+.card h3{font-size:24px;margin:16px 0 10px}
+.card p{font-size:15px;color:var(--ink-2)}
+
+/* faq */
+.faq{max-width:860px}
+details{border-bottom:1px solid var(--line);padding:24px 0}
+details:first-of-type{border-top:1px solid var(--ink)}
+summary{font-family:var(--serif);font-size:24px;font-weight:400;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--bronze);font-family:var(--sans);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{margin-top:14px;color:var(--ink-2);max-width:70ch}
+
+/* contacto */
+.contact{background:var(--night);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:70px}
+.contact h2 em{color:var(--bronze-2)}
+.contact .eyebrow{color:var(--bronze-2)}
+.info{margin-top:40px;display:grid;gap:22px}
+.info div{border-top:1px solid rgba(255,255,255,.16);padding-top:16px}
+.info span{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#A9A295;font-weight:700;display:block;margin-bottom:4px}
+.info a,.info p{font-size:18px;color:#fff}
+form{background:var(--white);color:var(--ink);padding:44px}
+form h3{font-size:30px;margin-bottom:6px}
+form>p{color:var(--ink-2);font-size:14.5px;margin-bottom:26px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 16px}
+input,select,textarea{width:100%;margin-top:7px;padding:14px;border:1px solid var(--line);background:#fff;font:500 15px var(--sans);color:var(--ink);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--bronze);outline-offset:0;border-color:var(--bronze)}
+textarea{min-height:96px;resize:vertical}
+form .btn{width:100%;justify-content:center;margin-top:6px}
+.ok{display:none;background:var(--paper-2);border-left:3px solid var(--bronze);padding:18px 20px;margin-top:18px;font-size:14.5px}
+.ok.show{display:block}
+
+footer{background:#0A0C0D;color:#8F897E;font-size:13px;padding:34px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .brand{color:#fff;font-size:20px}
+footer .mark{font-size:11px;opacity:.7}
+
+.float{position:fixed;right:22px;bottom:22px;z-index:60;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .3s}
+.float.on{opacity:1;pointer-events:auto}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:980px){
+  section{padding:76px 0}
+  nav{display:none}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-copy{padding:64px 28px 50px}
+  .hero-img{min-height:380px}
+  .badge{left:20px;bottom:20px;padding:16px 20px}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat{border-left:0;padding:30px 0;border-top:1px solid rgba(255,255,255,.12)}
+  .head,.feature .wrap,.contact .wrap{grid-template-columns:1fr;gap:30px}
+  .svc{grid-template-columns:44px 1fr;gap:6px 14px}
+  .svc p{grid-column:2}.svc .arr{display:none}
+  .steps{grid-template-columns:1fr 1fr;gap:34px 20px}
+  .work,.work.w{grid-column:span 12;height:300px}
+  .feature .ph{height:340px}
+  .team{grid-template-columns:1fr 1fr}
+  .trust .wrap{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+  form{padding:30px 22px}
+  .top .wrap span:last-child{display:none}
+  header .btn{padding:12px 16px;font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<div class="demo">Propuesta de rediseño para Housing Construcciones <span>· muestra no oficial preparada por Felipe Costa Webs</span></div>
+
+<div class="top"><div class="wrap">
+  <span>Bahía Grande, Nordelta · <b>Lunes a viernes de 8:30 a 17:30</b></span>
+  <span>Llamanos: <b>+54 9 11 4873-6372</b></span>
+</div></div>
+
+<header><div class="wrap">
+  <a href="#inicio" class="brand">HOUSING<small>CONSTRUCCIONES</small></a>
+  <nav aria-label="Principal">
+    <a href="#servicios">Servicios</a><a href="#proceso">Cómo trabajamos</a><a href="#obras">Obras</a><a href="#estudio">El estudio</a><a href="#contacto">Contacto</a>
+  </nav>
+  <a href="#contacto" class="btn">Pedir una reunión</a>
+</div></header>
+
+<main id="inicio">
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Arquitectura · Construcción · Dirección de obra</p>
+    <h1>Tu casa en Nordelta, <em>del primer boceto</em> a la obra terminada.</h1>
+    <p class="lead">Diseñamos, construimos y dirigimos tu obra con un solo equipo. Desde 2010 llevamos más de 220 proyectos finalizados y 80.000 m² construidos.</p>
+    <div class="cta">
+      <a href="#contacto" class="btn">Contanos tu proyecto
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#obras" class="btn ghost">Ver obras</a>
+    </div>
+    <p class="hero-note"><i></i>Primera reunión en nuestra oficina de Vista Bahía Office, Nordelta.</p>
+  </div>
+  <div class="ph hero-img" data-label="Foto: fachada">
+    <img src="https://housingconstrucciones.com/wp-content/uploads/2025/04/Fachadas_Housing-12-min-e1744726614937.jpg" alt="Fachada de una casa construida por Housing Construcciones" onerror="this.remove()">
+    <div class="badge"><strong>+220</strong><span>proyectos finalizados desde 2010</span></div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Números del estudio"><div class="wrap">
+  <div class="stat"><strong>2010</strong><span>Año de inicio</span></div>
+  <div class="stat"><strong>+220</strong><span>Proyectos finalizados</span></div>
+  <div class="stat"><strong>+80.000</strong><span>m² construidos</span></div>
+  <div class="stat"><strong>8</strong><span>Profesionales en el equipo</span></div>
+</div></section>
+
+<section id="servicios"><div class="wrap">
+  <div class="head rv">
+    <div><p class="eyebrow">Servicios</p><h2>Un solo equipo para <em>toda la obra</em>.</h2></div>
+    <p class="lead">Construimos tu casa a medida, desde la planificación hasta la entrega final. Podés contratarnos el proceso completo o la etapa que necesites.</p>
+  </div>
+  <div class="services">
+    <a href="#contacto" class="svc rv"><span class="n">01</span><h3>Diseño y proyecto</h3><p>Desarrollamos tu proyecto y gestionamos toda la documentación técnica: planos y trámites ante los organismos competentes.</p><span class="arr">→</span></a>
+    <a href="#contacto" class="svc rv"><span class="n">02</span><h3>Construcción</h3><p>Construimos con precisión y calidad, cuidando que cada detalle cumpla con los más altos estándares.</p><span class="arr">→</span></a>
+    <a href="#contacto" class="svc rv"><span class="n">03</span><h3>Dirección y administración de obra</h3><p>Supervisamos cada etapa, con una administración transparente y un equipo altamente calificado.</p><span class="arr">→</span></a>
+    <a href="#contacto" class="svc rv"><span class="n">04</span><h3>Interiorismo</h3><p>Interiores funcionales y con estilo, con materiales y diseños seleccionados para cada espacio.</p><span class="arr">→</span></a>
+    <a href="#contacto" class="svc rv"><span class="n">05</span><h3>Paisajismo</h3><p>Exteriores que integran arquitectura y naturaleza: galerías y jardines pensados junto con la casa.</p><span class="arr">→</span></a>
+  </div>
+</div></section>
+
+<section id="proceso" class="process"><div class="wrap">
+  <div class="rv"><p class="eyebrow">Cómo trabajamos</p><h2>Sabés en qué etapa estás, <em>siempre</em>.</h2></div>
+  <div class="steps">
+    <div class="step rv"><b></b><h3>Anteproyecto</h3><p>Partimos de tus lineamientos y diseñamos la primera propuesta de tu casa.</p></div>
+    <div class="step rv"><b></b><h3>Proyecto final</h3><p>Con el anteproyecto aprobado, definimos el proyecto y preparamos la documentación.</p></div>
+    <div class="step rv"><b></b><h3>Planos municipales</h3><p>Presentamos los planos y gestionamos la autorización de inicio de obra.</p></div>
+    <div class="step rv"><b></b><h3>Construcción</h3><p>Construimos y dirigimos la obra, con supervisión en cada etapa.</p></div>
+    <div class="step rv"><b></b><h3>Entrega</h3><p>Te acompañamos hasta la obra terminada, con interiores y exteriores resueltos.</p></div>
+  </div>
+</div></section>
+
+<section id="obras"><div class="wrap">
+  <div class="head rv">
+    <div><p class="eyebrow">Obras</p><h2>Casas que <em>ya se viven</em>.</h2></div>
+    <div class="filters" role="group" aria-label="Filtrar obras">
+      <button aria-pressed="true" data-f="all">Todas</button>
+      <button aria-pressed="false" data-f="ext">Exteriores</button>
+      <button aria-pressed="false" data-f="int">Interiores</button>
+    </div>
+  </div>
+  <div class="grid">
+    <figure class="work w ph rv" data-c="ext"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/04/Fachadas_Housing-12-min-e1744726614937.jpg" alt="Fachadas" onerror="this.remove()"><figcaption class="cap"><h3>Fachadas</h3><span>Exteriores</span></figcaption></figure>
+    <figure class="work ph rv" data-c="ext"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/04/Jardines_Housing-7-min-1400x1000.jpg" alt="Galerías y jardines" onerror="this.remove()"><figcaption class="cap"><h3>Galerías y jardines</h3><span>Exteriores</span></figcaption></figure>
+    <figure class="work ph rv" data-c="int"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/04/Cocinas_housing-13-min-1400x1000.jpg" alt="Cocinas" onerror="this.remove()"><figcaption class="cap"><h3>Cocinas</h3><span>Interiores</span></figcaption></figure>
+    <figure class="work w ph rv" data-c="int"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/04/Livings_Housing-16-min-1400x1000.jpg" alt="Livings" onerror="this.remove()"><figcaption class="cap"><h3>Livings</h3><span>Interiores</span></figcaption></figure>
+    <figure class="work ph rv" data-c="int" style="grid-column:span 6"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/04/banos_housing-5-min-1400x1000.jpg" alt="Baños" onerror="this.remove()"><figcaption class="cap"><h3>Baños</h3><span>Interiores</span></figcaption></figure>
+    <figure class="work ph rv" data-c="int" style="grid-column:span 6"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/04/Dormitorios_Housing-1-min-1400x1000.jpg" alt="Dormitorios" onerror="this.remove()"><figcaption class="cap"><h3>Dormitorios</h3><span>Interiores</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="estudio" style="padding-top:0"><div class="wrap">
+  <div class="head rv">
+    <div><p class="eyebrow">El estudio</p><h2>Las personas que van a estar <em>en tu obra</em>.</h2></div>
+    <p class="lead">Somos un equipo de profesionales que trabaja junto desde 2010. Lo armamos priorizando la capacidad y el profesionalismo, y también el compromiso y la honestidad.</p>
+  </div>
+  <div class="team">
+    <div class="person rv"><div class="ph"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/03/Christian-Mata-min.webp" alt="Christian Mata" onerror="this.remove()"></div><h3>Christian Mata</h3><p>Dirección General y Financiera</p></div>
+    <div class="person rv"><div class="ph"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/03/Nahuel-Sanchez-min.webp" alt="Arq. Nahuel Sanchez" onerror="this.remove()"></div><h3>Arq. Nahuel Sanchez</h3><p>Dirección General de Proyectos y Obras</p></div>
+    <div class="person rv"><div class="ph"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/03/Damian-Mata-min.webp" alt="Damián Mata" onerror="this.remove()"></div><h3>Damián Mata</h3><p>Dirección Administrativa</p></div>
+    <div class="person rv"><div class="ph"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/03/Gabriela-Marcel-min.webp" alt="Arq. Gabriela Marcel" onerror="this.remove()"></div><h3>Arq. Gabriela Marcel</h3><p>Project Manager · Dirección de obras</p></div>
+    <div class="person rv"><div class="ph"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/03/Luciana-Mata-min.webp" alt="Arq. Luciana Mata" onerror="this.remove()"></div><h3>Arq. Luciana Mata</h3><p>Project Manager · Dirección de obras</p></div>
+    <div class="person rv"><div class="ph"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/03/Sonia-Gonzalez-min.webp" alt="Sonia Gonzalez" onerror="this.remove()"></div><h3>Sonia Gonzalez</h3><p>Administración</p></div>
+    <div class="person rv"><div class="ph"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/03/Lucio-Genivesi-min.webp" alt="Lucio Genovesi" onerror="this.remove()"></div><h3>Lucio Genovesi</h3><p>Supervisión de obras</p></div>
+    <div class="person rv"><div class="ph"><img loading="lazy" src="https://housingconstrucciones.com/wp-content/uploads/2025/03/Osvaldo-Sanchez-min.webp" alt="Osvaldo Sanchez" onerror="this.remove()"></div><h3>Osvaldo Sanchez</h3><p>Supervisión de obras</p></div>
+  </div>
+</div></section>
+
+<section class="trust"><div class="wrap">
+  <div class="card rv"><div class="big">15+</div><h3>Años construyendo</h3><p>Diseñamos y construimos casas desde 2010, obra tras obra.</p></div>
+  <div class="card rv"><div class="big">1</div><h3>Un solo interlocutor</h3><p>Proyecto, trámites, construcción y dirección de obra resueltos por el mismo estudio.</p></div>
+  <div class="card rv"><div class="big">4,7</div><h3>Valoración en Google</h3><p>Puntaje de nuestra ficha de Google Maps, sobre 5.</p></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="rv" style="margin-bottom:44px"><p class="eyebrow">Preguntas frecuentes</p><h2>Antes de <em>empezar</em>.</h2></div>
+  <div class="faq rv">
+    <details open><summary>¿Se ocupan de los planos y los trámites municipales?</summary><p>Sí. Preparamos la documentación técnica y los planos municipales, y gestionamos los trámites ante los organismos competentes hasta la autorización de inicio de obra.</p></details>
+    <details><summary>¿Puedo contratar solo una parte del proceso?</summary><p>Sí. Ofrecemos diseño y proyecto, construcción, y dirección y administración de obra. Contanos en qué etapa estás y vemos cómo sumarnos.</p></details>
+    <details><summary>¿También hacen interiores y exteriores?</summary><p>Sí. Tenemos servicios de interiorismo y de paisajismo, para que la casa, sus interiores y el jardín se piensen juntos.</p></details>
+    <details><summary>¿Dónde nos reunimos?</summary><p>En nuestra oficina de Vista Bahía Office (planta baja), Boulevard del Mirador 110, Bahía Grande, Nordelta. Atendemos de lunes a viernes de 8:30 a 17:30.</p></details>
+  </div>
+</div></section>
+
+<section id="contacto" class="contact"><div class="wrap">
+  <div class="rv">
+    <p class="eyebrow">Contacto</p>
+    <h2>¿Tenés un proyecto <em>en mente</em>?</h2>
+    <p style="color:#C9C2B6;margin-top:20px;font-size:17px;max-width:46ch">Contanos qué querés construir y coordinamos una primera reunión en el estudio.</p>
+    <div class="info">
+      <div><span>Teléfono</span><a href="tel:+5491148736372">+54 9 11 4873-6372</a></div>
+      <div><span>Mail</span><a href="mailto:info@housingconstrucciones.com">info@housingconstrucciones.com</a></div>
+      <div><span>Oficina</span><p>Vista Bahía Office PB · Boulevard del Mirador 110, Bahía Grande, Nordelta, Tigre</p></div>
+    </div>
+  </div>
+  <form id="f" class="rv" novalidate>
+    <h3>Pedí tu reunión</h3>
+    <p>Completá estos datos y te contactamos.</p>
+    <div class="row">
+      <label>Nombre<input name="n" required autocomplete="name"></label>
+      <label>Teléfono<input name="t" required type="tel" autocomplete="tel"></label>
+    </div>
+    <div class="row">
+      <label>¿Qué necesitás?
+        <select name="s"><option>Proyecto y construcción completos</option><option>Diseño y proyecto</option><option>Construcción</option><option>Dirección y administración de obra</option><option>Interiorismo</option><option>Paisajismo</option></select></label>
+      <label>¿Ya tenés el lote?
+        <select name="l"><option>Sí</option><option>Todavía no</option></select></label>
+    </div>
+    <label>Barrio o zona<input name="b" placeholder="Ej.: El Golf, Nordelta"></label>
+    <label>Contanos tu proyecto<textarea name="m"></textarea></label>
+    <button class="btn" type="submit">Enviar consulta</button>
+    <div class="ok" id="ok" role="status"></div>
+  </form>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <span class="brand">HOUSING<small>CONSTRUCCIONES</small></span>
+  <span>Vista Bahía Office PB, Boulevard del Mirador 110, Nordelta · info@housingconstrucciones.com</span>
+  <span class="mark">Felipe Costa Webs</span>
+</div></footer>
+
+<a href="#contacto" class="btn float">Pedir una reunión</a>
+
+<script>
+// filtros de obras
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;
+  document.querySelectorAll('.work').forEach(w=>w.classList.toggle('hide',f!=='all'&&w.dataset.c!==f));
+}));
+// aparición al hacer scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// formulario (muestra)
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const d=new FormData(e.target),ok=document.getElementById('ok');
+  if(!d.get('n').trim()||!d.get('t').trim()){ok.textContent='Completá tu nombre y tu teléfono para que podamos contactarte.';ok.classList.add('show');return}
+  ok.textContent='Gracias, '+d.get('n').trim()+'. Esta es una página de muestra: en la versión publicada, la consulta llega al mail y al teléfono del estudio.';
+  ok.classList.add('show');
+});
+// el botón flotante se oculta al llegar a contacto
+const fl=document.querySelector('.float');let enC=false;
+const upd=()=>fl.classList.toggle('on',window.scrollY>window.innerHeight*.9&&!enC);
+new IntersectionObserver(es=>es.forEach(e=>{enC=e.isIntersecting;upd()})).observe(document.getElementById('contacto'));
+window.addEventListener('scroll',upd,{passive:true});
+</script>
+</body>
+</html>
