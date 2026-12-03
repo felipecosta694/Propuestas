@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Propuesta web · Proyectar Aberturas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--d:#0B1F3F;--d2:#12346A;--ac:#1E8BFF;--aci:#fff;--ink:#0E1626;--soft:#F2F6FC;--mute:#556274;--line:#DDE6F2;--rgb:11,31,63;--fh:"Barlow Condensed",Georgia,serif;--f:"Plus Jakarta Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{font-family:var(--f);background:#fff;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:64px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.w{max-width:1200px;margin:0 auto;padding:0 28px}
+.demo{background:#111;color:#fff;font-size:12px;font-weight:600;text-align:center;padding:6px 14px}.demo span{font-weight:400;opacity:.7}
+.top{background:var(--d);color:rgba(255,255,255,.82);font-size:13px;font-weight:500}
+.top .w{display:flex;justify-content:space-between;gap:16px;height:38px;align-items:center}
+.top b{color:#fff;font-weight:700}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:78px;gap:18px}
+.logo{display:flex;align-items:center;gap:12px;min-width:0}
+.logo .lt{font-family:var(--fh);font-size:22px;font-weight:700;line-height:1.05;letter-spacing:-.01em;color:var(--d)}
+.logo small{display:block;font-family:var(--f);font-size:10.5px;font-weight:700;letter-spacing:.2em;color:var(--mute);text-transform:uppercase;margin-top:3px}
+.lg{background:#0A0A0A;color:#fff;border-radius:10px;padding:8px 12px;font-family:Georgia,serif;font-size:17px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:7px;flex:0 0 auto}.lg::before{content:"";width:12px;height:16px;border:2px solid #fff;border-right-width:5px;border-radius:1px}.logo .lt{font-size:13px;font-family:var(--f);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}h1,h2{text-transform:none;letter-spacing:-.01em}h1{font-weight:800;font-size:clamp(46px,6vw,84px);line-height:.98}h2{font-weight:800;font-size:clamp(36px,4.4vw,58px);line-height:1}
+nav{display:flex;gap:26px;font-size:14.5px;font-weight:600;color:#3A3F45}
+nav a{position:relative;padding:6px 0}nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ac);transform:scaleX(0);transition:.25s}nav a:hover::after,nav a.on::after{transform:none}nav a.on{color:var(--ac)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--ac);color:var(--aci);font-weight:700;font-size:15px;padding:15px 28px;border-radius:999px;border:2px solid var(--ac);cursor:pointer;font-family:var(--f);transition:.2s;white-space:nowrap}
+.btn:hover{filter:brightness(1.07);transform:translateY(-2px);box-shadow:0 14px 28px -14px var(--ac)}
+.btn.o{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.5);color:#fff;backdrop-filter:blur(4px)}
+.btn.o:hover{background:#fff;color:var(--d);border-color:#fff;box-shadow:none}
+.btn.sm{padding:12px 22px;font-size:14px}
+.ph{background:linear-gradient(140deg,var(--d2),var(--d));overflow:hidden;position:relative}
+.hero{position:relative;color:#fff;background:var(--d);min-height:min(820px,calc(100vh - 116px));display:flex;align-items:center}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{animation:kz 18s ease-out both}@keyframes kz{from{transform:scale(1.08)}to{transform:none}}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(var(--rgb),.93) 0%,rgba(var(--rgb),.72) 45%,rgba(var(--rgb),.2) 100%),linear-gradient(0deg,rgba(var(--rgb),.55),transparent 45%)}
+.hero .w{position:relative;width:100%;padding-top:90px;padding-bottom:90px}
+.pill{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;border-radius:999px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ac)}
+h1{font-family:var(--fh);font-weight:700;font-size:clamp(40px,5.4vw,74px);line-height:1.04;letter-spacing:-.02em;max-width:16ch;margin:24px 0 22px}
+h1 em{font-style:normal;color:var(--ac)}
+.hero p.l{font-size:clamp(17px,1.5vw,20px);color:rgba(255,255,255,.84);max-width:54ch;margin-bottom:34px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:0;flex-wrap:wrap;margin-top:40px;font-size:14px;font-weight:600;color:rgba(255,255,255,.9)}
+.trust span{display:flex;align-items:center;gap:8px;padding:0 18px;border-left:1px solid rgba(255,255,255,.28)}.trust span:first-child{padding-left:0;border:0}
+.trust b{color:#FFC83D;letter-spacing:2px}
+section{padding:108px 0}
+.soft{background:var(--soft)}
+.eye{font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--ac)}
+h2{font-family:var(--fh);font-weight:700;font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-.02em;margin-top:12px;max-width:20ch;color:var(--d)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:52px;flex-wrap:wrap}
+.head p{color:var(--mute);font-size:17.5px;max-width:44ch}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sv{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.sv:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(var(--rgb),.5)}
+.svi{height:240px;overflow:hidden;background:var(--d)}.svi img{transition:transform .9s}.sv:hover .svi img{transform:scale(1.06)}
+.svb{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+.svb h3{font-family:var(--fh);font-weight:700;font-size:23px;letter-spacing:-.01em;color:var(--d);margin-bottom:14px}
+.svb ul{list-style:none;display:grid;gap:8px;margin-bottom:22px;color:var(--mute);font-size:15px}
+.svb li{display:flex;gap:10px}.svb li::before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--ac);margin-top:10px}
+.more{margin-top:auto;font-weight:700;font-size:14.5px;color:var(--ac)}
+.chips{margin-top:26px;border:1px solid var(--line);border-radius:18px;padding:20px 26px;display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:space-between;background:#fff}
+.chips span{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px;color:#3A3F45}
+.chips i{width:30px;height:30px;border-radius:9px;background:color-mix(in srgb,var(--ac) 14%,#fff);display:grid;place-items:center}
+.chips i::after{content:"";width:9px;height:9px;border-radius:2px;background:var(--ac)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:16px}
+.gal .ph{border-radius:18px}
+.gal .ph:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal .ph:nth-child(6){grid-column:span 2}
+.gal .ph img{transition:transform .8s}.gal .ph:hover img{transform:scale(1.06)}
+.gal .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(var(--rgb),.78),transparent 50%)}
+.lab{position:absolute;left:20px;bottom:16px;right:20px;z-index:2;color:#fff;font-weight:700;font-size:16px;line-height:1.3}
+.lab small{display:block;font-weight:500;font-size:13px;opacity:.8}
+.ctr{text-align:center;margin-top:40px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.stp{position:relative;padding:30px 26px 28px;border-radius:20px;background:#fff;border:1px solid var(--line);counter-increment:s}
+.stp::before{content:"0" counter(s);font-family:var(--fh);font-weight:700;font-size:44px;line-height:1;color:var(--ac)}
+.stp h3{font-weight:800;font-size:19px;margin:16px 0 6px;letter-spacing:-.01em;color:var(--d)}
+.stp p{color:var(--mute);font-size:15px}
+.rvg{display:grid;grid-template-columns:.75fr 1.25fr;gap:22px}
+.score{background:var(--d);color:#fff;border-radius:24px;padding:42px;display:flex;flex-direction:column;justify-content:space-between;min-height:340px}
+.score .big{font-family:var(--fh);font-weight:700;font-size:110px;line-height:.9}
+.score .st5{color:#FFC83D;font-size:22px;letter-spacing:4px;margin:12px 0}
+.score p{color:rgba(255,255,255,.75);font-weight:500}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.q{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.q:first-child{grid-column:1/-1}.q:first-child blockquote{font-size:clamp(21px,2.2vw,27px)}
+.q .st5{color:#FFC83D;letter-spacing:3px}
+.q blockquote{font-family:var(--fh);font-weight:600;font-size:18px;line-height:1.4;color:var(--d)}
+.q cite{font-style:normal;font-size:13.5px;color:var(--mute);font-weight:600}
+.ab{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.ab .ph{border-radius:24px;height:520px}
+.ab .badge{position:absolute;right:20px;bottom:20px;z-index:2;background:#fff;color:var(--d);border-radius:16px;padding:16px 20px;font-weight:700;font-size:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.ab .badge b{display:block;font-family:var(--fh);font-size:34px;line-height:1;color:var(--ac)}
+.ab p{color:var(--mute);font-size:17.5px;margin-top:20px;max-width:52ch}
+.ticks{list-style:none;margin-top:26px;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;font-weight:600;align-items:flex-start}
+.ticks li::before{content:"✓";flex:0 0 26px;height:26px;border-radius:50%;background:var(--ac);color:var(--aci);display:grid;place-items:center;font-size:13px;margin-top:1px}
+.faq{max-width:860px;margin:0 auto}
+.faq h2{margin:12px auto 44px;text-align:center}.faq .eye{display:block;text-align:center}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 26px;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-weight:700;font-size:17.5px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:0 0 30px;height:30px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:600;color:var(--ac)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 24px;max-width:66ch}
+.ct{background:var(--d);color:#fff}
+.ct .w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.ct h2{color:#fff}
+.ct .w>div>p{color:rgba(255,255,255,.75);margin-top:18px;font-size:17.5px;max-width:44ch}
+.inf{margin-top:34px}
+.inf div{padding:18px 0;border-top:1px solid rgba(255,255,255,.14)}
+.inf small{display:block;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55);font-weight:700;margin-bottom:2px}
+.inf a,.inf span{font-weight:700;font-size:19px}.inf a:hover{color:var(--ac)}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:40px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+form h3{font-family:var(--fh);font-weight:700;font-size:28px;color:var(--d);margin-bottom:6px}
+form>p{color:var(--mute);font-size:14.5px;margin-bottom:22px}
+label{display:block;font-size:13px;font-weight:700;margin-bottom:14px}
+input,select,textarea{width:100%;margin-top:6px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;font:500 15px var(--f);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);border-color:var(--ac)}
+textarea{min-height:84px;resize:vertical}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%}
+.ok{display:none;margin-top:14px;padding:14px 16px;background:var(--soft);border-radius:12px;font-size:14.5px}.ok.s{display:block}
+.mapa{padding:0!important;position:relative;line-height:0}
+.mapa iframe{width:100%;height:440px;border:0;display:block}
+.mapa a{position:absolute;left:28px;bottom:28px;line-height:1.2}
+footer{background:#0B0B0C;color:rgba(255,255,255,.6);font-size:13.5px;padding:30px 0}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}footer b{color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--d);color:#fff;box-shadow:0 -10px 30px -12px rgba(0,0,0,.45)}
+.bar .w{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.bar .t{font-size:14.5px;font-weight:500;color:rgba(255,255,255,.85)}.bar .t b{color:var(--ac);font-weight:700}
+.bar .r{display:flex;align-items:center;gap:18px}
+.bar .tel{font-weight:700;font-size:15px}
+.bar .wab{background:#25D366;border-color:#25D366;color:#fff}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero .bg img{animation:none}}
+@media (max-width:940px){section{padding:72px 0}nav,.top .hide{display:none}.hero{min-height:0}.hero .w{padding-top:64px;padding-bottom:64px}.hero .bg::after{background:linear-gradient(0deg,rgba(var(--rgb),.95),rgba(var(--rgb),.7))}.g3,.rvg,.ab,.ct .w,.qs{grid-template-columns:1fr}.ab{gap:32px}.ab .ph{height:320px}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.gal .ph:nth-child(6){grid-column:span 1}.steps{grid-template-columns:1fr 1fr}.score{min-height:0;gap:20px}.score .big{font-size:84px}.r2{grid-template-columns:1fr}form{padding:28px 22px}.head{margin-bottom:36px}.mapa iframe{height:320px}header .btn{padding:9px 14px;font-size:12.5px}header .w{padding:0 16px;gap:10px;height:68px}.logo .lt{font-size:18px}.logo small{display:none}.trust span{padding:4px 12px 4px 0;border:0}.chips{justify-content:flex-start}.bar .t,.bar .tel{display:none}.bar .r{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}.bar .r a{padding:12px;font-size:14px}}
+</style></head><body>
+<div class="demo">Propuesta de página web para Proyectar Aberturas <span>· muestra no oficial preparada por Felipe Costa Webs</span></div>
+<div class="top"><div class="w"><span>Belén de Escobar · Proyectos en barrios abiertos y cerrados</span><span class="hide">Asesoramiento sin cargo · <b>011 3025-0854</b></span></div></div>
+<header><div class="w"><a href="#top" class="logo"><span class="lg">Proyectar</span><span class="lt">Aberturas<small>Aluminio · PVC · Vidrio</small></span></a>
+<nav><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#proceso">Proceso</a><a href="#opiniones">Opiniones</a><a href="#nosotros">Nosotros</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+<a href="#contacto" class="btn sm">Pedir presupuesto</a></div></header>
+<section class="hero" id="top" style="padding:0"><div class="bg ph"><img data-p="h" alt="Proyectar Aberturas"></div><div class="w">
+<span class="pill">Escobar · Zona Norte</span><h1>Aberturas y cerramientos <em>de alta calidad</em> para tu casa.</h1><p class="l">Ventanas, puertas y cerramientos de vidrio en aluminio y PVC. Te asesoramos en la elección de tus aberturas para que evites errores, desde el proyecto hasta la colocación.</p>
+<div class="cta"><a href="#contacto" class="btn">Pedí tu presupuesto</a><a href="tel:+541130250854" class="btn o">Llamar 011 3025-0854</a></div>
+<div class="trust"><span><b>★★★★</b> 4,4 en Google</span><span>46 opiniones</span><span>Fábrica y showroom en Escobar</span><span>Barrios abiertos y cerrados</span></div></div></section>
+<section id="servicios"><div class="w"><div class="head rv"><div><span class="eye">Lo que hacemos</span><h2>Luz, aislación y diseño en cada abertura.</h2></div><p>Fabricamos e instalamos con equipo propio, en obras nuevas y en remodelaciones.</p></div><div class="g3"><article class="sv rv"><div class="svi"><img data-p="s1" loading="lazy" alt="Ventanas y aberturas"></div><div class="svb"><h3>Ventanas y aberturas</h3><ul><li>Aluminio y PVC</li><li>Doble vidriado hermético</li><li>Ventanales de piso a techo</li></ul><a href="#trabajos" class="more">Ver trabajos →</a></div></article><article class="sv rv"><div class="svi"><img data-p="s2" loading="lazy" alt="Cerramientos de vidrio"></div><div class="svb"><h3>Cerramientos de vidrio</h3><ul><li>Galerías y quinchos</li><li>Sistema Profilit</li><li>Más luz natural y privacidad</li></ul><a href="#trabajos" class="more">Ver trabajos →</a></div></article><article class="sv rv"><div class="svi"><img data-p="s3" loading="lazy" alt="Puertas"></div><div class="svb"><h3>Puertas</h3><ul><li>Puertas de entrada</li><li>Puertas interiores</li><li>Terminaciones símil madera</li></ul><a href="#trabajos" class="more">Ver trabajos →</a></div></article></div><div class="chips rv"><span><i></i>Pérgolas</span><span><i></i>Barandas de vidrio</span><span><i></i>Mamparas</span><span><i></i>Vidrio Profilit</span><span><i></i>Asesoramiento de obra</span></div></div></section>
+<section id="trabajos" class="soft"><div class="w"><div class="head rv"><div><span class="eye">Trabajos</span><h2>Obras terminadas en la zona.</h2></div><p>Algunos de los proyectos que instalamos en casas y barrios de Zona Norte.</p></div><div class="gal"><figure class="ph rv"><img data-p="g1" loading="lazy" alt="Casa con ventanales"><figcaption class="lab">Casa con ventanales<small>Aberturas de piso a techo</small></figcaption></figure><figure class="ph rv"><img data-p="g2" loading="lazy" alt="Cerramiento de galería"><figcaption class="lab">Cerramiento de galería<small>Vista abierta al jardín</small></figcaption></figure><figure class="ph rv"><img data-p="g3" loading="lazy" alt="Ventanal corrido"><figcaption class="lab">Ventanal corrido<small>Aluminio y vidrio</small></figcaption></figure><figure class="ph rv"><img data-p="g4" loading="lazy" alt="Puerta de entrada"><figcaption class="lab">Puerta de entrada<small>Terminación símil madera</small></figcaption></figure><figure class="ph rv"><img data-p="g5" loading="lazy" alt="Escalera con baranda"><figcaption class="lab">Escalera con baranda<small>Vidrio y aluminio</small></figcaption></figure><figure class="ph rv"><img data-p="g6" loading="lazy" alt="Instalación en obra"><figcaption class="lab">Instalación en obra<small>Equipo propio</small></figcaption></figure><figure class="ph rv"><img data-p="g7" loading="lazy" alt="Showroom"><figcaption class="lab">Showroom<small>Muestras de puertas y aberturas</small></figcaption></figure><figure class="ph rv"><img data-p="g8" loading="lazy" alt="Fabricación"><figcaption class="lab">Fabricación<small>Taller propio en Escobar</small></figcaption></figure></div><div class="ctr rv"><a href="#contacto" class="btn">Quiero un proyecto así →</a></div></div></section>
+<section id="proceso"><div class="w"><div class="head rv"><div><span class="eye">Proceso</span><h2>De tu proyecto a la colocación.</h2></div></div><div class="steps"><div class="stp rv"><h3>Nos contás tu obra</h3><p>Planos, medidas o fotos de lo que estás construyendo o remodelando.</p></div><div class="stp rv"><h3>Te asesoramos</h3><p>Elegimos juntos el sistema y el vidrio para evitar errores de inicio a fin.</p></div><div class="stp rv"><h3>Fabricamos</h3><p>Las aberturas se fabrican en nuestro taller de Escobar.</p></div><div class="stp rv"><h3>Instalamos</h3><p>Equipo propio de colocación, en barrios abiertos y cerrados.</p></div></div></div></section>
+<section id="opiniones" class="soft"><div class="w"><div class="head rv"><div><span class="eye">Opiniones</span><h2>Lo que dicen quienes ya nos eligieron.</h2></div></div>
+<div class="rvg"><div class="score rv"><div><div class="big">4,4</div><div class="st5">★★★★★</div></div><p>Promedio de 46 opiniones en Google.</p></div><div class="qs"><div class="q rv"><div class="st5">★★★★★</div><blockquote>“Mi experiencia fue excelente: la amabilidad en la atención, la organización del trabajo y el resultado final. Súper recomendable.”</blockquote><cite>Opinión en Google · Google</cite></div><div class="q rv"><div class="st5">★★★★★</div><blockquote>“Me hicieron una pérgola hace unos meses y quedó genial. Buen precio, buena atención y los chicos súper amables.”</blockquote><cite>Opinión en Google · Google</cite></div><div class="q rv"><div class="st5">★★★★★</div><blockquote>“Excelente atención y profesionalismo en los trabajos que realizan. Muy recomendables.”</blockquote><cite>Opinión en Google · Google</cite></div></div></div></div></section>
+<section id="nosotros"><div class="w ab"><div class="ph rv"><img data-p="ab" loading="lazy" alt="Proyectar Aberturas"><div class="badge"><b>Escobar</b>Fábrica, showroom y equipo propio</div></div>
+<div class="rv"><span class="eye">Nosotros</span><h2>Años de experiencia en aberturas y cerramientos.</h2><p>En Proyectar fabricamos e instalamos aberturas y cerramientos de alta calidad en aluminio, PVC y vidrio. Trabajamos en casas de barrios abiertos y cerrados de Zona Norte, acompañando a cada cliente desde la elección de las aberturas hasta la colocación.</p><ul class="ticks"><li>Asesoramiento en la elección de tus aberturas</li><li>Fabricación propia en Escobar</li><li>Colocación con equipo propio</li></ul></div></div></section>
+<section id="preguntas" class="soft"><div class="w faq"><span class="eye">Preguntas frecuentes</span><h2>Lo que más nos preguntan.</h2><details open><summary>¿Trabajan en barrios cerrados?</summary><p>Sí, hacemos proyectos en barrios abiertos y cerrados de Zona Norte.</p></details><details><summary>¿Me pueden asesorar si todavía estoy en obra?</summary><p>Sí. Si estás construyendo o remodelando, te asesoramos en la elección de las aberturas para que evites errores de inicio a fin.</p></details><details><summary>¿Puedo ver las aberturas antes de elegir?</summary><p>Sí, podés visitarnos en Gral. Lamadrid 955, Belén de Escobar.</p></details><details><summary>¿Cómo pido un presupuesto?</summary><p>Por WhatsApp o con el formulario. Si tenés planos o medidas, mandánoslos.</p></details></div></section>
+<section id="contacto" class="ct"><div class="w"><div class="rv"><span class="eye">Contacto</span><h2>Contanos qué estás construyendo.</h2><p>Mandanos planos, medidas o fotos y te respondemos con el presupuesto.</p><div class="inf"><div><small>Teléfono</small><a href="tel:+541130250854">011 3025-0854</a></div><div><small>WhatsApp</small><a href="https://wa.me/5491130250854?text=Hola%2C%20quiero%20pedir%20un%20presupuesto." target="_blank" rel="noopener">Escribinos por WhatsApp</a></div><div><small>Dirección</small><span>Gral. Lamadrid 955, Belén de Escobar</span></div><div><small>Horario</small><span>Lunes a viernes, 8 a 12 h y 13 a 18 h</span></div><div><small>Instagram</small><a href="https://www.instagram.com/aberturasproyectar/" target="_blank" rel="noopener">@aberturasproyectar</a></div></div></div>
+<form id="f" class="rv" novalidate><h3>Pedí tu presupuesto</h3><p>Completá estos datos y te contactamos.</p>
+<div class="r2"><label>Nombre<input name="n" autocomplete="name"></label><label>Teléfono<input name="t" type="tel" autocomplete="tel"></label></div>
+<label>Producto<select><option>Ventanas</option><option>Puertas</option><option>Cerramiento de vidrio</option><option>Pérgola</option><option>Obra completa</option><option>Otro</option></select></label><label>Mensaje<textarea placeholder="Barrio, tipo de obra y medidas aproximadas"></textarea></label>
+<button class="btn" type="submit">Enviar consulta</button><div class="ok" id="ok" role="status"></div></form></div></section>
+<section class="mapa" aria-label="Ubicación"><iframe title="Ubicación en Google Maps" loading="lazy" src="https://www.google.com/maps?q=Aberturas%20Proyectar%2C%20Gral.%20Lamadrid%20955%2C%20Bel%C3%A9n%20de%20Escobar&output=embed&hl=es"></iframe><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=Aberturas%20Proyectar%2C%20Gral.%20Lamadrid%20955%2C%20Bel%C3%A9n%20de%20Escobar" target="_blank" rel="noopener">Cómo llegar →</a></section>
+<footer><div class="w"><span><b>Proyectar Aberturas</b> · Gral. Lamadrid 955, Belén de Escobar · <a href="https://www.instagram.com/aberturasproyectar/" target="_blank" rel="noopener">Instagram</a></span><span>Felipe Costa Webs</span></div></footer>
+<div class="bar"><div class="w"><span class="t"><b>Asesoramiento</b> para elegir tus aberturas sin errores</span><span class="r"><a class="tel" href="tel:+541130250854">011 3025-0854</a><a class="btn sm wab" href="https://wa.me/5491130250854?text=Hola%2C%20quiero%20pedir%20un%20presupuesto." target="_blank" rel="noopener">WhatsApp</a><a class="btn sm" href="#contacto">Pedir presupuesto</a></span></div></div>
+<script>
+const B='https://lh3.googleusercontent.com/',P={"h": "gps-cs-s/ANWiy9Qy-g4gqusu8BhB5uDE6qU80mXjCBal8heo8CvIj4-yGf0UnXa_HXNjpaAtvHltWtaYN7fCEq-nf91MCpC5QtOn9_maBOuKGwoXWUOVqmH8tn-CuIEw9TXeELr795tyGCnw05va", "s1": "gps-cs-s/ANWiy9SBnyesKhPxpkriKrD6_2p2SUk671EpytffO6beuhzq8XZKDveOcGZgHpm9MoPYEcaJEZe4_Ofr_xX9T3IJfaztY5xFyFIpMNjHHPT7N2eS1RMi48up5YKcxL_p_PNK5RMLhoaw8I2QFMgs", "s2": "gps-cs-s/ANWiy9QynBiSD5WpM6YIT88C8ueRjRa0Rh00cMZsF5yywd3CzU_ecP9Qo0X8k-PaFyHry08giLepHBi4Dp1IbQL-Dn5KuQeOgaGWgb34Au9nLL3b5p-I2VkZT8RUC6WqAXS3U8AdyI29LN4wY84", "s3": "gps-cs-s/ANWiy9QvvFA-5xiE3G0V2iJobzdzFWUgmmBtOlSt7NSnm__gYNvgNGZrxF-iMCnsZzQyRRGhz7XukCHD4x4HyNcQ-OVVKTti1hRnyM8SldAnnsyykZCG2KVaboCYWMZ0DehBZy6p3qQc", "g1": "gps-cs-s/ANWiy9Q6US9l6DHsU4WBSxiUuXVfuazGYSdX2nFoavImJT2trOvKPC7CKDPfw0WIOUJ6ag09cwzmoJzMx9RppBB2G5IkQXjQFmP4BRlhAsrTd6LCY542OKpdQ94QX2l5m8pFPHneSmO1JlppKyMy", "g2": "gps-cs-s/ANWiy9QynBiSD5WpM6YIT88C8ueRjRa0Rh00cMZsF5yywd3CzU_ecP9Qo0X8k-PaFyHry08giLepHBi4Dp1IbQL-Dn5KuQeOgaGWgb34Au9nLL3b5p-I2VkZT8RUC6WqAXS3U8AdyI29LN4wY84", "g3": "gps-cs-s/ANWiy9SBnyesKhPxpkriKrD6_2p2SUk671EpytffO6beuhzq8XZKDveOcGZgHpm9MoPYEcaJEZe4_Ofr_xX9T3IJfaztY5xFyFIpMNjHHPT7N2eS1RMi48up5YKcxL_p_PNK5RMLhoaw8I2QFMgs", "g4": "gps-cs-s/ANWiy9QvvFA-5xiE3G0V2iJobzdzFWUgmmBtOlSt7NSnm__gYNvgNGZrxF-iMCnsZzQyRRGhz7XukCHD4x4HyNcQ-OVVKTti1hRnyM8SldAnnsyykZCG2KVaboCYWMZ0DehBZy6p3qQc", "g5": "gps-cs-s/ANWiy9SZ02D3NFTgN8RAnrOnM937sONjhqPdA9xw6OLcMql3C-1qVmgwDyzhqEE8QU5Qm6jOmX0QPQpsM8HDR1NZU0jnu_aN6GnlHUwnTDiwRkLsum1JeuHrXCJ57iwLFxzOzLNUcOPp", "g6": "gps-cs-s/ANWiy9QoCu0YOTRJlfUtdl7rSSlCfgQNzWCuoJ2JyGE7olM6SA6pjwdTFdx3DShA0Pg73idNbgMPpZpQCAN86GEMp3Vh-kCbFZ8Lhe-Z6qp4tW2tbnwqN9Hgbo6K9sqT8Sek4_NHrvRY", "g7": "gps-cs-s/ANWiy9Rqz1i1CYtxHVf-Qn68HULacpZmi8NzlIt5EPI8NBr7qeeHGkUa-GdY6PUWmaE4XaWfgg2uiW0ruXiuI5AE3pkExLd5ntJ6oOf0zbF8sSBpsosmcRMj0rUIMIk6D2jxMeP_bnRJAA", "g8": "gps-cs-s/ANWiy9RDZERszMiFsgt8FWfWu0THAAph3W3QBHc8s7g08SGc97ccZF0n1RrqaGUgXHxYS5g06P46yIF2JpzVQNJhvWextVZF4TLuezM4J_of1g2Ba1YbWUEykyANjXuRo1CtzqDrp3oQxg", "ab": "gps-cs-s/ANWiy9R_yEJPQqveFhe6baLioeVTCMhUMDtGWkFY2vvRg-R9BSpUkqW-C0Le4KAdsMrwSILZpRTY4O97d8pZwY1mZkhY9NsO9Mj8IsXzD_4Gueq6Gspu79v7MtyfbXUYLulURgJ_X-VGOQ"};
+document.querySelectorAll('img[data-p]').forEach(i=>{i.onerror=()=>i.remove();i.src=B+P[i.dataset.p]+'=w1600'});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const L=[...document.querySelectorAll('nav a')],S=L.map(a=>document.querySelector(a.getAttribute('href')));
+const spy=()=>{let k=-1;S.forEach((x,i)=>{if(x&&x.getBoundingClientRect().top<140)k=i});L.forEach((a,i)=>a.classList.toggle('on',i===k))};addEventListener('scroll',spy,{passive:true});spy();
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target),o=document.getElementById('ok');o.textContent=(d.get('n')||'').trim()&&(d.get('t')||'').trim()?'Gracias, '+d.get('n').trim()+'. Esta es una página de muestra: en la versión publicada, la consulta llega directo al negocio.':'Completá tu nombre y tu teléfono para que podamos contactarte.';o.classList.add('s')});
+</script></body></html>
