@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>SKIN. Estética</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Cosmiatría y estética en Adrogué. Elegí tu tratamiento y reservá tu turno online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--linen:#FBF8F4;--cream:#F4EFE9;--sand:#E9E0D5;--taupe:#8B7B6E;--mocha:#5E5048;--deep:#3B322C;--deeper:#2B2420;--ink:#2E2925;--soft:#6E6258;--gold:#C9A882;--goldl:#E9D8C3;--line:#E3D9CD;--ease:cubic-bezier(.2,.7,.2,1);--serif:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.65 "Jost","Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:500;letter-spacing:-.015em;line-height:1.08}
+h1 i,h2 i,h3 i{font-weight:400}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,18px)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe);margin-bottom:14px}
+.h2{font-size:clamp(34px,4.6vw,60px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:13px 26px;border-radius:999px;font-weight:500;font-size:16px;text-decoration:none;transition:transform .2s var(--ease),background .2s;text-align:center;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.book{background:var(--gold);color:var(--deeper);box-shadow:0 14px 30px -16px rgba(43,36,32,.8)}
+.btn.book:hover{background:var(--goldl)}
+.btn.dark{background:var(--deep);color:#fff}
+.btn.dark:hover{background:var(--mocha)}
+.btn.line{border:1.5px solid rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn.lined{border:1.5px solid var(--deep);color:var(--deep);background:transparent}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.js [data-r]{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js [data-r].in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js [data-r]{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:fixed;top:14px;left:max(2vw,10px);right:max(2vw,10px);z-index:50;display:flex;align-items:center;gap:18px;padding:10px 10px 10px 18px;border-radius:22px;transition:background .35s,box-shadow .35s;color:#fff}
+.bar.solid{background:rgba(43,36,32,.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 18px 40px -22px rgba(0,0,0,.6)}
+.brand{display:flex;flex-direction:column;text-decoration:none;flex:none;line-height:1}
+.brand b{font-family:var(--serif);font-weight:500;font-size:26px;letter-spacing:.12em}
+.brand small{font-size:10px;letter-spacing:.42em;margin-top:4px;padding-left:2px;opacity:.85}
+.links{display:flex;gap:2px;margin:0 auto}
+.links a{text-decoration:none;font-size:15px;padding:8px 12px;border-radius:999px;color:rgba(255,255,255,.86);white-space:nowrap}
+.links a:hover,.links a.on{background:rgba(255,255,255,.14);color:#fff}
+.bar .btn{min-height:46px;padding:10px 20px;font-size:15px}
+.burger{display:none;width:46px;height:46px;border-radius:14px;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;margin-left:auto}
+.burger svg{width:22px;height:22px;margin:auto;display:block}
+.menu{position:fixed;inset:0;z-index:45;background:rgba(43,36,32,.97);color:#fff;padding:100px max(6vw,22px) 40px;display:flex;flex-direction:column;gap:4px;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.menu.open{opacity:1;visibility:visible}
+.menu a{text-decoration:none;font-family:var(--serif);font-size:clamp(24px,6vw,34px);padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.menu .btn{margin-top:22px;font-family:inherit;font-size:17px;border:0}
+.mbar{display:none}
+@media(max-width:1100px){.links{display:none}.burger{display:block}.bar>.btn{display:none}
+ .mbar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:44;gap:8px;transform:translateY(130%);transition:transform .35s var(--ease)}
+ .mbar.show{transform:none}
+ .mbar .btn{flex:1;min-height:54px;box-shadow:0 12px 30px -8px rgba(0,0,0,.45)}
+ .mbar .wa{flex:none;width:54px;padding:0;background:#25d366;color:#fff}
+}
+@media(min-width:1101px){.menu{display:none}}
+</style>
+<header class="bar" id="bar">
+  <a class="brand" href="#inicio" aria-label="SKIN. Estética, inicio"><b>SKIN.</b><small>ESTÉTICA</small></a>
+  <nav class="links" aria-label="Secciones">
+    <a href="#elegir">¿Qué querés mejorar?</a>
+    <a href="#diagnostico">Diagnóstico</a>
+    <a href="#tratamientos">Tratamientos</a>
+    <a href="#andrea">Andrea</a>
+    <a href="#regalos">Regalá</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn book" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener">Reservá tu turno online</a>
+  <button class="burger" id="burger" type="button" aria-label="Abrir el menú" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+<nav class="menu" id="menu" aria-label="Menú">
+  <a href="#elegir">¿Qué querés mejorar?</a>
+  <a href="#diagnostico">Consulta diagnóstica</a>
+  <a href="#tratamientos">Todos los tratamientos</a>
+  <a href="#andrea">Andrea</a>
+  <a href="#regalos">Regalá una experiencia</a>
+  <a href="#preguntas">Preguntas frecuentes</a>
+  <a href="#contacto">Contacto</a>
+  <a class="btn book" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener">Reservá tu turno online</a>
+</nav>
+<div class="mbar" id="mbar">
+  <a class="btn book" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener">Reservá tu turno online</a>
+  <a class="btn wa" href="https://wa.me/5491136798069?text=Hola%20Andrea%21%20Quiero%20consultar%20por%20un%20turno." target="_blank" rel="noopener" aria-label="Escribime por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:26px;height:26px"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+</div>
+
+<main>
+<style>
+.hero{position:relative;min-height:100svh;background:radial-gradient(120% 90% at 85% 10%,#4a3f37 0%,var(--deeper) 62%);color:#fff;overflow:hidden;display:flex;align-items:center}
+.hero-photo{position:absolute;top:0;right:0;bottom:0;width:48%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.hero-photo img{width:100%;height:112%;object-fit:cover;object-position:50% 20%}
+.hero .wrap{position:relative;width:100%;padding-top:120px;padding-bottom:72px}
+.hero-text{max-width:min(640px,100%)}
+@media(min-width:900px){.hero-text{max-width:min(620px,48vw)}}
+.hero .eyebrow{color:var(--goldl)}
+.hero h1{font-size:clamp(40px,5.2vw,72px)}
+.hero h1 i{color:var(--goldl)}
+.hero .lead{font-size:clamp(17px,1.4vw,19px);color:rgba(255,255,255,.84);max-width:34em;margin:22px 0 30px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;font-size:15px;color:rgba(255,255,255,.8)}
+.trust span+span{padding-left:22px;border-left:1px solid rgba(255,255,255,.22)}
+.trust b{color:#fff;font-weight:500}
+.stars{color:#E8C27A;letter-spacing:2px}
+@media(max-width:899px){
+ .hero{display:block;min-height:0}
+ .hero-photo{position:relative;width:100%;height:58svh;min-height:360px;-webkit-mask-image:linear-gradient(180deg,#000 66%,transparent 100%);mask-image:linear-gradient(180deg,#000 66%,transparent 100%)}
+ .hero-photo img{height:100%;object-position:50% 18%}
+ .hero .wrap{padding-top:0;margin-top:-70px;padding-bottom:56px}
+ .trust span+span{padding-left:0;border-left:0}
+}
+</style>
+<section class="hero" id="inicio">
+  <div class="hero-photo"><img src="img/andrea.jpg" width="820" height="1093" alt="Andrea Flores en SKIN. Estética"></div>
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="eyebrow" data-r>Cosmiatría y estética en Adrogué</span>
+      <h1 data-r style="--d:.08s">Tu piel, con un plan <i>hecho para vos</i></h1>
+      <p class="lead" data-r style="--d:.16s">Estética regenerativa y longevidad cutánea, con aparatología propia. Contame qué querés mejorar y te muestro el tratamiento indicado, o empezá por una consulta diagnóstica.</p>
+      <div class="acts" data-r style="--d:.24s">
+        <a class="btn book" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener">Reservá tu turno online</a>
+        <a class="btn line" href="#elegir">¿No sabés qué elegir? Te ayudo</a>
+      </div>
+      <div class="trust" data-r style="--d:.32s">
+        <span><span class="stars">★★★★★</span> <b>5,0</b> en Google</span>
+        <span><b>Cordero 728</b>, Adrogué</span>
+        <span>Reservás online en <b>menos de 1 minuto</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pick{background:var(--linen);padding:clamp(70px,8vw,120px) 0}
+.pick .top{max-width:760px;margin-bottom:34px}
+.pick .top p{color:var(--soft);font-size:18px;margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chips button{font:inherit;font-size:16px;min-height:48px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chips button:hover{border-color:var(--taupe)}
+.chips button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:22px;align-items:stretch}
+.r-intro{background:var(--deep);color:#fff;border-radius:30px;padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.r-intro h3{font-size:clamp(28px,3vw,40px)}
+.r-intro p{color:rgba(255,255,255,.82);margin:12px 0 0}
+.r-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:8px}
+.rc h4{margin:0;font-family:var(--serif);font-weight:500;font-size:22px;line-height:1.15}
+.rc p{margin:0;color:var(--soft);font-size:15px;line-height:1.5}
+.rc .meta{margin-top:auto;padding-top:8px;font-size:14px;color:var(--taupe);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.rc .meta b{color:var(--ink);font-weight:600}
+@media(max-width:899px){.result{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.r-list{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pick" id="elegir">
+  <div class="wrap">
+    <div class="top">
+      <span class="eyebrow" data-r>Te ayudo a elegir</span>
+      <h2 class="h2" data-r style="--d:.08s">¿Qué querés <i>mejorar?</i></h2>
+      <p data-r style="--d:.16s">Tocá lo que más te preocupa y te muestro los tratamientos indicados. Si tenés dudas, empezá por la consulta diagnóstica: la definimos juntas.</p>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Lo que querés mejorar" data-r></div>
+    <div class="result" id="result" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.diag{background:var(--deeper);color:#fff;padding:clamp(70px,8vw,120px) 0}
+.diag .eyebrow{color:var(--goldl)}
+.diag-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
+.diag p.lead{color:rgba(255,255,255,.82);font-size:18px;margin:18px 0 0}
+.diag ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.diag li{display:flex;gap:12px;align-items:baseline;color:rgba(255,255,255,.86)}
+.diag li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--gold);transform:translateY(-2px)}
+.dcards{display:grid;gap:14px}
+.dc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:22px 24px}
+.dc h3{font-size:24px}
+.dc p{grid-column:1;margin:0;color:rgba(255,255,255,.75);font-size:15px}
+.dc .pr{grid-row:1/3;grid-column:2;text-align:right;font-family:var(--serif);font-size:28px;line-height:1.1}
+.dc .pr small{display:block;font-family:"Jost",sans-serif;font-size:13px;color:rgba(255,255,255,.65)}
+.dc.hl{border-color:var(--gold);background:rgba(201,168,130,.12)}
+@media(max-width:899px){.diag-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="diag" id="diagnostico">
+  <div class="wrap diag-grid">
+    <div>
+      <span class="eyebrow" data-r>Por dónde empezar</span>
+      <h2 class="h2" data-r style="--d:.08s">Tu primera cita es <i>la más importante</i></h2>
+      <p class="lead" data-r style="--d:.16s">En la consulta diagnóstica analizamos tu caso en profundidad y diseñamos un plan de cuidados y tratamientos 100% personalizado. Porque cada caso es único.</p>
+      <ul data-r style="--d:.22s">
+        <li>Tu tipo de piel, su estado y lo que querés lograr.</li>
+        <li>Tus hábitos: sol, descanso y rutina en casa.</li>
+        <li>Qué tratamiento conviene, cuántas sesiones y en qué orden.</li>
+      </ul>
+      <div class="acts" style="margin-top:30px" data-r><a class="btn book" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener">Reservá tu consulta online</a></div>
+    </div>
+    <div class="dcards">
+      <div class="dc" data-r><h3>Consulta diagnóstica facial</h3><p>Presencial · 30 minutos</p><div class="pr">$35.000<small>seña $17.500</small></div></div>
+      <div class="dc" data-r style="--d:.1s"><h3>Consulta diagnóstica corporal</h3><p>Presencial · 30 minutos</p><div class="pr">$35.000<small>seña $17.500</small></div></div>
+      <div class="dc hl" data-r style="--d:.2s"><h3>Diagnóstica + bioimpedancia</h3><p>Presencial · 1 hora. Suma la medición de tu composición corporal: grasa, músculo y agua.</p><div class="pr">$50.000<small>seña $25.000</small></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ticker{background:var(--mocha);color:#fff;padding:clamp(36px,5vw,64px) 0;overflow:hidden}
+.track{display:flex;width:max-content;animation:run 40s linear infinite}
+.stat{flex:none;padding:0 clamp(28px,4vw,56px);border-right:1px solid rgba(255,255,255,.25);text-align:center}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(36px,4.6vw,66px);font-weight:500;line-height:1.1}
+.stat span{font-size:clamp(15px,1.3vw,18px);color:rgba(255,255,255,.8)}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.track{flex-wrap:wrap;width:auto;justify-content:center;row-gap:24px}.track [aria-hidden]{display:none}}
+</style>
+<section class="ticker" aria-label="SKIN en números">
+  <div class="track">
+    <div class="stat"><b>60+</b><span>tratamientos y protocolos</span></div>
+    <div class="stat"><b>5,0 ★</b><span>en Google</span></div>
+    <div class="stat"><b>&lt; 1 min</b><span>para reservar online</span></div>
+    <div class="stat"><b>+2.200</b><span>nos siguen en Instagram</span></div>
+    <div class="stat" aria-hidden="true"><b>60+</b><span>tratamientos y protocolos</span></div>
+    <div class="stat" aria-hidden="true"><b>5,0 ★</b><span>en Google</span></div>
+    <div class="stat" aria-hidden="true"><b>&lt; 1 min</b><span>para reservar online</span></div>
+    <div class="stat" aria-hidden="true"><b>+2.200</b><span>nos siguen en Instagram</span></div>
+  </div>
+</section>
+
+<style>
+.cat{padding:clamp(70px,8vw,110px) 0;border-top:1px solid var(--line)}
+.cat:nth-of-type(even){background:var(--linen)}
+.cat-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin-bottom:36px}
+.cat-head h2{font-size:clamp(32px,4vw,52px);color:var(--deep)}
+.cat-head .what{color:var(--soft);font-size:17px;margin:16px 0 0}
+.cat-head .what b{color:var(--ink);font-weight:500}
+.cat-pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;height:clamp(240px,30vw,340px)}
+.cat-pics img{width:100%;height:100%;object-fit:cover;border-radius:24px;object-position:var(--pos,50% 35%)}
+.groups{display:grid;gap:26px}
+.grp h3{font-size:clamp(22px,2vw,28px);color:var(--deep);margin-bottom:6px}
+.grp>p{color:var(--soft);margin:0 0 14px;max-width:60em}
+.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.svc h4{margin:0;font-weight:600;font-size:16px;line-height:1.3}
+.svc p{margin:0;color:var(--soft);font-size:14.5px;line-height:1.5}
+.svc .meta{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--taupe)}
+.svc .meta b{color:var(--ink);font-weight:600;font-size:15px}
+.cat-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:30px;padding:22px 26px;border-radius:24px;background:var(--sand)}
+.cat-cta p{margin:0;font-family:var(--serif);font-size:clamp(19px,1.8vw,24px)}
+@media(max-width:1000px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:899px){.cat-head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.svcs{grid-template-columns:minmax(0,1fr)}}
+.price-note{font-size:14px;color:var(--soft);margin-top:14px}
+</style>
+<div id="tratamientos">
+<section class="cat" id="facial" style="background:var(--cream)">
+  <div class="wrap">
+    <div class="cat-head">
+      <div>
+        <span class="eyebrow" data-r>Tratamientos · 1 de 5</span>
+        <h2 data-r>Regeneración <i>facial</i></h2>
+        <p class="what" data-r>Para <b>manchas, textura, poros, opacidad, flaccidez y líneas de expresión</b>. Combinamos peelings, exosomas, radiofrecuencia y microneedling según lo que necesite tu piel, siempre respetando sus tiempos.</p>
+      </div>
+      <div class="cat-pics" data-r><img src="img/yellow-peel.jpg" alt="Andrea con el producto del Yellow Peel" style="--pos:30% 40%"><img src="img/exo-glow.jpg" alt="Protocolo Exo Glow con radiofrecuencia" style="--pos:40% 40%"></div>
+    </div>
+    <div class="groups" data-cat="facial"></div>
+    <p class="price-note">Valores publicados en la agenda online de SKIN en diciembre de 2026. Se confirman al reservar.</p>
+    <div class="cat-cta"><p>¿Encontraste tu tratamiento facial?</p><a class="btn dark" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener">Reservá tu turno online</a></div>
+  </div>
+</section>
+
+<section class="cat" id="hifu">
+  <div class="wrap">
+    <div class="cat-head">
+      <div>
+        <span class="eyebrow" data-r>Tratamientos · 2 de 5</span>
+        <h2 data-r>HIFU, <i>efecto tensor</i></h2>
+        <p class="what" data-r>El HIFU es <b>ultrasonido focalizado de alta intensidad</b>: llega a capas profundas de la piel sin cirugía y estimula la producción de colágeno. Se usa para <b>flaccidez facial y corporal</b> y para la <b>papada</b>.</p>
+      </div>
+      <div class="cat-pics" data-r><img src="img/glow-lift.jpg" alt="Andrea en la cabina de SKIN" style="--pos:50% 35%"><img src="img/espacio-cabina.jpg" alt="Cabina con aparatología" style="--pos:50% 45%"></div>
+    </div>
+    <div class="groups" data-cat="hifu"></div>
+    <div class="cat-cta"><p>Elegí la zona y reservá tu sesión de HIFU.</p><a class="btn dark" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener">Reservá tu turno online</a></div>
+  </div>
+</section>
+
+<section class="cat" id="corporal">
+  <div class="wrap">
+    <div class="cat-head">
+      <div>
+        <span class="eyebrow" data-r>Tratamientos · 3 de 5</span>
+        <h2 data-r>Cuerpo y <i>remodelación</i></h2>
+        <p class="what" data-r>Para <b>adiposidad localizada, celulitis, flaccidez corporal y tonificación</b>. Trabajamos con crioterapia, radiofrecuencia, HIMFU, criofrecuencia y estimulación muscular, solos o combinados en programas.</p>
+      </div>
+      <div class="cat-pics" data-r><img src="img/refreeze.jpg" alt="Andrea junto al equipo Refreeze" style="--pos:68% 40%"><img src="img/refreeze-2.jpg" alt="Aparatología corporal en SKIN" style="--pos:64% 40%"></div>
+    </div>
+    <div class="groups" data-cat="corporal"></div>
+    <div class="cat-cta"><p>¿No sabés qué programa te conviene? Empezá por la consulta corporal.</p><a class="btn dark" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener">Reservá tu turno online</a></div>
+  </div>
+</section>
+
+<section class="cat" id="capilar">
+  <div class="wrap">
+    <div class="cat-head">
+      <div>
+        <span class="eyebrow" data-r>Tratamientos · 4 de 5</span>
+        <h2 data-r>Cabello y <i>cejas</i></h2>
+        <p class="what" data-r>Protocolos <b>regenerativos</b> para fortalecer el cabello y revitalizar las cejas desde la raíz.</p>
+      </div>
+      <div class="cat-pics" data-r><img src="img/exo-peel.jpg" alt="Andrea en SKIN" style="--pos:50% 30%"><img src="img/espacio-estantes.jpg" alt="Productos en los estantes de SKIN" style="--pos:50% 30%"></div>
+    </div>
+    <div class="groups" data-cat="capilar"></div>
+  </div>
+</section>
+
+<section class="cat" id="bienestar">
+  <div class="wrap">
+    <div class="cat-head">
+      <div>
+        <span class="eyebrow" data-r>Tratamientos · 5 de 5</span>
+        <h2 data-r>Masajes y <i>bienestar</i></h2>
+        <p class="what" data-r>Un espacio para <b>soltar tensiones</b> y volver a vos, con masajes, kinesiología y terapias de bienestar.</p>
+      </div>
+      <div class="cat-pics" data-r><img src="img/cabina-calida.jpg" alt="Cabina con luz cálida" style="--pos:50% 50%"><img src="img/espacio-velas.jpg" alt="Rincón con flores y vela" style="--pos:50% 40%"></div>
+    </div>
+    <div class="groups" data-cat="bienestar"></div>
+    <div class="cat-cta"><p>Para kinesiología, Reiki o constelaciones, escribime y coordinamos.</p><a class="btn dark" href="https://wa.me/5491136798069?text=Hola%21%20Quiero%20consultar%20por%20bienestar." target="_blank" rel="noopener">Consultá por WhatsApp</a></div>
+  </div>
+</section>
+</div>
+
+<style>
+.band{background:var(--gold);color:var(--deeper);padding:clamp(44px,6vw,80px) 0}
+.band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.band h2{font-size:clamp(28px,3.6vw,46px)}
+.band p{margin:8px 0 0;font-size:18px}
+</style>
+<section class="band">
+  <div class="wrap">
+    <div><h2>Reservá en menos de <i>un minuto</i></h2><p>Elegís el tratamiento, el día y el horario. Sin llamadas y sin esperar respuesta.</p></div>
+    <a class="btn dark" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener">Reservá tu turno online</a>
+  </div>
+</section>
+
+<style>
+.team{padding:clamp(70px,8vw,120px) 0;background:var(--cream)}
+.t-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.t-photo{border-radius:36px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px -36px rgba(43,36,32,.7)}
+.t-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.t-grid h2{color:var(--deep)}
+.t-grid p{color:var(--soft);font-size:18px}
+.quote{margin:24px 0;border-left:3px solid var(--gold);padding:4px 0 4px 18px;font-family:var(--serif);font-size:clamp(20px,1.9vw,25px);font-style:italic;color:var(--ink);line-height:1.35}
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0 28px}
+.mini div{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 18px}
+.mini b{display:block;font-family:var(--serif);font-weight:500;font-size:20px}
+.mini span{font-size:14.5px;color:var(--soft)}
+@media(max-width:899px){.t-grid{grid-template-columns:minmax(0,1fr)}.t-photo{max-width:480px}}
+</style>
+<section class="team" id="andrea">
+  <div class="wrap t-grid">
+    <div class="t-photo" data-r><img src="img/andrea-2.jpg" alt="Andrea Flores, de SKIN. Estética"></div>
+    <div>
+      <span class="eyebrow" data-r>Quién te atiende</span>
+      <h2 class="h2" data-r style="--d:.08s">Hola, soy <i>Andrea Flores</i></h2>
+      <p data-r style="--d:.14s">Cosmetóloga, cosmiatra y esteticista corporal. Creé SKIN para acompañar los procesos naturales del cuerpo y de la piel, y lograr resultados visibles y duraderos.</p>
+      <blockquote class="quote" data-r>“De eso se trata SKIN: ofrecer resultados mientras disfrutás el camino a tu mejor versión.”</blockquote>
+      <div class="mini" data-r>
+        <div><b>Aparatología propia</b><span>HIFU, HIMFU, Refreeze, criofrecuencia, Body Up y más</span></div>
+        <div><b>Kinesiología</b><span>Con Manuela Gómez Trillo, Lic. en Kinesiología y Fisiatría</span></div>
+      </div>
+      <a class="btn book" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener">Reservá tu turno online</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--deep);color:#fff;padding:clamp(70px,8vw,110px) 0}
+.how .eyebrow{color:var(--goldl)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:36px 0 34px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:26px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--gold);color:var(--deeper);font-family:var(--serif);font-size:22px;margin-bottom:16px}
+.steps h3{font-size:24px;margin-bottom:8px}
+.steps p{margin:0;color:rgba(255,255,255,.78)}
+@media(max-width:899px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how" id="reservar">
+  <div class="wrap">
+    <span class="eyebrow" data-r>Cómo reservar</span>
+    <h2 class="h2" data-r style="--d:.08s">Tres pasos y <i>listo</i></h2>
+    <ol class="steps">
+      <li data-r><h3>Elegí tu tratamiento</h3><p>Desde la agenda online, o empezá por una consulta diagnóstica si no sabés cuál te conviene.</p></li>
+      <li data-r style="--d:.1s"><h3>Elegí día y horario</h3><p>Ves los turnos disponibles y confirmás tu reserva con una seña del 50%.</p></li>
+      <li data-r style="--d:.2s"><h3>Te espero en SKIN</h3><p>Cordero 728, Adrogué. Si necesitás algo antes, escribime por WhatsApp.</p></li>
+    </ol>
+    <a class="btn book" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener" data-r>Reservá tu turno online</a>
+  </div>
+</section>
+
+<style>
+.gifts{padding:clamp(70px,8vw,120px) 0;background:var(--linen)}
+.g-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:34px 0}
+.gift{border-radius:26px;padding:26px 24px;min-height:200px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;background:linear-gradient(140deg,var(--mocha),var(--deeper))}
+.gift:nth-child(2){background:linear-gradient(140deg,#8B7B6E,#5E5048)}
+.gift:nth-child(3){background:linear-gradient(140deg,#B89B7A,#6E5A4C)}
+.gift small{letter-spacing:.2em;font-size:11.5px;opacity:.8}
+.gift h3{font-size:clamp(24px,2.2vw,30px);margin:10px 0}
+.gift b{font-family:var(--serif);font-weight:500;font-size:28px}
+@media(max-width:899px){.g-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="gifts" id="regalos">
+  <div class="wrap">
+    <span class="eyebrow" data-r>Tarjetas de regalo</span>
+    <h2 class="h2" data-r style="--d:.08s;color:var(--deep)">Regalá una <i>experiencia</i></h2>
+    <p data-r style="color:var(--soft);font-size:18px;margin-top:14px;max-width:40em">Tarjetas digitales para cumpleaños, fechas especiales o solo porque sí. Se entregan al instante por email.</p>
+    <div class="g-grid">
+      <div class="gift" data-r><div><small>PREMIUM GIFT CARD</small><h3>Glow &amp; Lift Plus</h3></div><b>$79.000</b></div>
+      <div class="gift" data-r style="--d:.1s"><div><small>EXPERIENCE GIFT CARD</small><h3>Higiene facial express</h3></div><b>$55.000</b></div>
+      <div class="gift" data-r style="--d:.2s"><div><small>EXPERIENCE GIFT CARD</small><h3>Exo Glow</h3></div><b>$85.000</b></div>
+    </div>
+    <a class="btn dark" href="https://agora.red/skin.estetica/regalar" target="_blank" rel="noopener">Elegí tu tarjeta de regalo</a>
+  </div>
+</section>
+
+<style>
+.reviews{background:var(--cream);padding:clamp(70px,8vw,120px) 0}
+.rv{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.score b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(90px,10vw,140px);line-height:.95;color:var(--deep)}
+.score p{color:var(--soft);margin:10px 0 0}
+.qs{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px}
+.qs figure{margin:0;border-radius:30px;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.qs .q1{background:var(--deep);color:#fff}
+.qs .q2{background:#fff;border:1px solid var(--line)}
+.qs q{font-family:var(--serif);font-size:clamp(19px,1.8vw,24px);line-height:1.4}
+.qs figcaption{font-size:14px;opacity:.75}
+@media(max-width:899px){.rv,.qs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="reviews" id="opiniones">
+  <div class="wrap rv">
+    <div class="score" data-r><span class="eyebrow">Opiniones</span><b>5,0</b><span class="stars">★★★★★</span><p>Reseñas verificadas en Google</p></div>
+    <div class="qs">
+      <figure class="q1" data-r><q>Andrea es una excelente profesional que en la primera sesión te explica todos los procedimientos y tratamientos y te recomienda cuáles son los indicados con información detallada, que no es algo habitual en los centros de estética. Su consultorio tiene aparatología propia y su atención es personalizada, lo que hace que cada sesión sea muy agradable.</q><figcaption>Opinión de una paciente</figcaption></figure>
+      <figure class="q2" data-r style="--d:.12s"><q>Muchas gracias Andre, mi piel súper suave y luminosa, chocha.</q><figcaption>Paciente de Glow &amp; Lift</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--linen);padding:clamp(70px,8vw,110px) 0}
+.faq .list{max-width:860px;margin-top:30px}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;font-family:var(--serif);font-size:clamp(19px,1.8vw,23px);padding:16px 0;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:"Jost",sans-serif;font-size:26px;color:var(--taupe);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--soft);margin:0 0 18px;max-width:60em}
+</style>
+<section class="faq" id="preguntas">
+  <div class="wrap">
+    <span class="eyebrow" data-r>Preguntas frecuentes</span>
+    <h2 class="h2" data-r style="--d:.08s">Antes de <i>reservar</i></h2>
+    <div class="list">
+      <details><summary>¿Tengo que hacer primero la consulta diagnóstica?</summary><p>Si ya sabés qué tratamiento querés, podés reservarlo directo. Si tenés dudas, la consulta diagnóstica es el mejor punto de partida: analizamos tu caso y armamos un plan a medida.</p></details>
+      <details><summary>¿Cómo reservo y cómo pago?</summary><p>Reservás online desde la agenda de SKIN: elegís el tratamiento, el día y el horario, y confirmás con una seña del 50% del valor.</p></details>
+      <details><summary>¿Cuántas sesiones necesito?</summary><p>Depende de tu piel y de tu objetivo. Lo definimos en la consulta, junto con el orden de los tratamientos y los cuidados en casa.</p></details>
+      <details><summary>¿Qué cuidados tengo que tener después de un peeling?</summary><p>Protector solar todos los días: la piel recién renovada es más sensible al sol, y protegerla es lo que cuida el resultado. Te paso las indicaciones para tu caso.</p></details>
+      <details><summary>¿Puedo regalar un tratamiento?</summary><p>Sí. Hay tarjetas de regalo digitales que llegan al instante por email.</p></details>
+      <details><summary>¿Dónde están?</summary><p>En Cordero 728, Edificio Piazza Crissa, en el centro de Adrogué.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--deeper);color:#fff;padding:clamp(80px,9vw,130px) 0}
+.ct{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:start}
+.contact .eyebrow{color:var(--goldl)}
+.contact h2{font-size:clamp(40px,5vw,68px)}
+.contact .lead{color:rgba(255,255,255,.8);font-size:18px;margin:18px 0 28px}
+.ways{display:grid;gap:12px}
+.ways a{display:flex;align-items:center;justify-content:space-between;gap:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:18px 22px;text-decoration:none;transition:background .2s,transform .2s var(--ease)}
+.ways a:hover{background:rgba(255,255,255,.13);transform:translateY(-2px)}
+.ways a.main{background:var(--gold);color:var(--deeper);border-color:var(--gold)}
+.ways b{display:block;font-size:18px;font-weight:500}
+.ways small{font-size:14.5px;opacity:.75}
+.ways svg{width:28px;height:28px;flex:none}
+.place{background:var(--linen);color:var(--ink);border-radius:36px;overflow:hidden}
+.place img{width:100%;height:clamp(280px,40vh,420px);object-fit:cover;object-position:50% 45%}
+.place div{padding:26px 28px 30px}
+.place h3{font-size:30px;color:var(--deep);margin-bottom:10px}
+.place p{color:var(--soft)}
+@media(max-width:899px){.ct{grid-template-columns:minmax(0,1fr)}}
+footer{background:#1f1a17;color:rgba(255,255,255,.75);padding:30px 0 100px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+footer .brand{color:#fff}
+.float{position:fixed;right:18px;bottom:18px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
+.float svg{width:31px;height:31px}
+@media(max-width:1100px){.float{display:none}}
+</style>
+<section class="contact" id="contacto">
+  <div class="wrap ct">
+    <div>
+      <span class="eyebrow" data-r>Te espero</span>
+      <h2 data-r style="--d:.08s">Reservá tu <i>turno</i></h2>
+      <p class="lead" data-r style="--d:.16s">Reservá online en menos de un minuto, o escribime por WhatsApp y te ayudo a elegir.</p>
+      <div class="ways" data-r style="--d:.22s">
+        <a class="main" href="https://agora.red/skin.estetica/reservar" target="_blank" rel="noopener"><span><b>Reservá tu turno online</b><small>Tratamiento, día y horario</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></a>
+        <a href="https://wa.me/5491136798069?text=Hola%20Andrea%21%20Quiero%20consultar%20por%20un%20turno." target="_blank" rel="noopener"><span><b>WhatsApp</b><small>Andrea · 11 3679-8069</small></span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+        <a href="https://www.instagram.com/skinestetica.adrogue/" target="_blank" rel="noopener"><span><b>Instagram</b><small>@skinestetica.adrogue</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+    <div class="place" data-r style="--d:.12s">
+      <img src="img/espacio-escritorio.jpg" loading="lazy" alt="Espacio de consulta de SKIN en Adrogué">
+      <div>
+        <h3>Dónde estamos</h3>
+        <p>Cordero 728, Edificio Piazza Crissa, Adrogué, Provincia de Buenos Aires.</p>
+        <a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=Cordero%20728%2C%20Adrogu%C3%A9%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar en Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><b>SKIN.</b><small>ESTÉTICA</small></a>
+    <span>Cordero 728, Adrogué · <a href="https://www.instagram.com/skinestetica.adrogue/" target="_blank" rel="noopener">@skinestetica.adrogue</a></span>
+    <span>Sitio diseñado por PRISKA</span>
+  </div>
+</footer>
+<a class="float" href="https://wa.me/5491136798069?text=Hola%20Andrea%21%20Quiero%20consultar%20por%20un%20turno." target="_blank" rel="noopener" aria-label="Escribime por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+{
+const R='https://agora.red/skin.estetica/reservar';
+/* Catálogo: agenda online de SKIN (Agora), diciembre 2026. [nombre, duración, precio, descripción] */
+const CAT={
+facial:[
+ {g:'Peelings',d:'Renuevan la capa más superficial de la piel: mejoran manchas, textura, poros y marcas, y dejan una piel más uniforme.',s:[
+  ['Yellow Peel','1 h','65.000','Renovación celular para manchas, textura irregular, poros, marcas post acné y fotoenvejecimiento.'],
+  ['Yellow Peel reforzado','1 h','70.000','Una versión más intensa del Yellow Peel, para pieles que necesitan más renovación.'],
+  ['Peeling químico cosmiátrico','1 h','60.000','Exfoliación química controlada para renovar y mejorar la calidad de la piel.'],
+  ['Peeling de verano','1 h','60.000','Un peeling pensado para la temporada de sol.'],
+  ['Pre peeling','1 h','55.000','Prepara la piel antes de un peeling para que el resultado sea más parejo.'],
+  ['Peeling + higiene facial profunda','2 h','75.000','Limpieza profunda y peeling en una misma sesión.'],
+  ['Tratamiento despigmentante','1 h','65.000','Peeling facial con fórmulas premium para atenuar manchas.']]},
+ {g:'Exosomas',d:'Los exosomas son vesículas que actúan como mensajeros entre las células: estimulan la regeneración y la producción de colágeno y elastina.',s:[
+  ['Exo Glow','1 h','85.000','Radiofrecuencia + exosomas para firmeza y luminosidad.'],
+  ['Exo Peel','1 h 30 min','75.000','Peeling + exosomas: renueva y bioestimula. El pre peeling ideal.'],
+  ['Exo Peel despigmentante','2 h','75.000','Mejora la textura y unifica el tono.'],
+  ['Exo Skin Reset','1 h 30 min','300.000','Programa intensivo de 4 semanas para regenerar la piel.']]},
+ {g:'Flaccidez y líneas de expresión',d:'Tecnologías que tensan la piel y estimulan colágeno, sin cirugía.',s:[
+  ['Glow & Lift Experience','2 h','85.000','Para flaccidez y opacidad. Más que un tratamiento, una experiencia.'],
+  ['Lift Intense','1 h','60.000','Protocolo para flaccidez facial.'],
+  ['Lift Intense Plus','1 h 30 min','65.000','Para flaccidez y líneas de expresión.'],
+  ['Radiofrecuencia facial','1 h','45.000','Calor controlado que estimula colágeno y da firmeza.'],
+  ['Criofrecuencia facial','1 h','50.000','Frío y radiofrecuencia combinados: efecto tensor y mejor calidad de piel.'],
+  ['Fotobioestimulación LED facial','45 min','50.000','Luz LED que estimula la regeneración de la piel.']]},
+ {g:'Microneedling',d:'Microperforaciones controladas que estimulan la regeneración y potencian la absorción de activos premium.',s:[
+  ['Microneedling con activos premium','1 h','60.000','Textura, poros, marcas y luminosidad.'],
+  ['Fresh Eyes','1 h','50.000','Para la mirada: microneedling + principios activos premium.'],
+  ['Hidralips','1 h','50.000','Hidratación y revitalización de labios con microneedling.']]},
+ {g:'Higiene facial',d:'Limpieza para una piel sana, el punto de partida de cualquier tratamiento.',s:[
+  ['Higiene facial express','1 h','55.000','Limpieza sin extracciones.'],
+  ['Higiene facial profunda','2 h','65.000','Limpieza completa con extracciones.']]}
+],
+hifu:[
+ {g:'HIFU facial',d:'Para flaccidez facial y papada.',s:[
+  ['HIFU rostro','1 h','75.000','Efecto tensor en todo el rostro.'],
+  ['HIFU papada','1 h','50.000','Tensa y define la zona de la papada.'],
+  ['HIFU rostro + papada','1 h','95.000','Rostro completo más papada.'],
+  ['HIFU rostro + papada + cuello','1 h','110.000','Suma el cuello.'],
+  ['HIFU rostro + papada + cuello + escote','1 h','150.000','El protocolo facial más completo.']]},
+ {g:'HIFU corporal',d:'Para flaccidez corporal en la zona que elijas.',s:[
+  ['HIFU abdomen','1 h','100.000','Flaccidez en el abdomen.'],
+  ['HIFU abdomen + flancos','1 h','150.000','Abdomen completo y laterales.'],
+  ['HIFU glúteos + pliegue subglúteo','1 h','150.000','Tensa y define glúteos.'],
+  ['HIFU brazos','30 min','75.000','Flaccidez en brazos.'],
+  ['HIFU flancos / pliegues','45 min','75.000','Flancos, pliegue subescapular o subglúteo.'],
+  ['HIFU entrepierna','45 min','75.000','Cara interna del muslo.'],
+  ['HIFU pantalón de montar','45 min','75.000','Zona lateral del muslo.']]}
+],
+corporal:[
+ {g:'Programas y protocolos',d:'Combinaciones de tecnologías y técnica manual para remodelar el cuerpo.',s:[
+  ['Contour Body Pro','1 h 30 min','95.000','Reducí, tensá y tonificá: HIFU, criofrecuencia, drenaje y Body Up en un protocolo.'],
+  ['Contour Body (1 zona)','1 h','75.000','Reductor y tensor localizado.'],
+  ['Programa Cell Reset Pro','1 h','75.000','Programa anticelulitis de remodelación corporal avanzada.'],
+  ['Refreeze + mesoterapia virtual','1 h 30 min','75.000','Crioterapia, radiofrecuencia y vacuum para celulitis, flaccidez y adiposidad localizada.'],
+  ['Plan Abdomen 360','2 h','120.000','Un plan completo para el abdomen.'],
+  ['Lift Intense corporal','1 h','75.000','Para flaccidez corporal.'],
+  ['Glúteos Up','1 h','65.000','Tratamiento modelador y tonificador de glúteos.'],
+  ['Modelador con crio y termoterapia','1 h','75.000','Frío y calor combinados para modelar.']]},
+ {g:'HIMFU · reductor',d:'Ultrasonido focalizado orientado a reducir la adiposidad localizada.',s:[
+  ['HIMFU 1 zona','1 h','50.000','La zona que quieras reducir.'],
+  ['HIMFU abdomen y flancos','1 h','90.000','Abdomen y laterales.'],
+  ['HIMFU pantalón de montar + entrepierna','1 h','90.000','Muslos, cara lateral e interna.']]},
+ {g:'Criofrecuencia',d:'Frío y radiofrecuencia: efecto tensor y reductor, para flaccidez, adiposidad y calidad de piel.',s:[
+  ['Criofrecuencia 1 zona','1 h','50.000','La zona que elijas.'],
+  ['Criofrecuencia abdomen + flancos','1 h','90.000','Abdomen y laterales.'],
+  ['Criofrecuencia entrepierna + pantalón de montar','1 h','90.000','Muslos completos.']]},
+ {g:'Body Up · tonificación muscular',d:'Estimulación muscular para tonificar sin esfuerzo.',s:[
+  ['Body Up 1 zona','30 min','25.000','Tonificación de una zona.'],
+  ['Body Up 2 zonas','30 min','45.000','Dos zonas en la misma sesión.']]},
+ {g:'Higiene, despigmentación y LED corporal',d:'Cuidado de la piel del cuerpo.',s:[
+  ['Higiene y exfoliación de espalda','1 h','55.000','Limpieza profunda de la espalda.'],
+  ['Higiene y exfoliación de glúteos','1 h','50.000','Piel más lisa y uniforme.'],
+  ['Higiene y exfoliación de brazos','1 h','50.000','Textura más suave.'],
+  ['Despigmentante axilas o entrepierna','45 min','65.000','Unifica el tono de la zona.'],
+  ['Despigmentante espalda','1 h','75.000','Unifica el tono de la espalda.'],
+  ['Fotobioestimulación LED corporal','45 min','60.000','Luz LED para regenerar la piel del cuerpo.']]}
+],
+capilar:[
+ {g:'Regeneración capilar y de cejas',d:'Protocolos regenerativos que trabajan desde la raíz.',s:[
+  ['Exo Hair','1 h','65.000','Tratamiento capilar regenerativo con exosomas.'],
+  ['Brow Revival','1 h','55.000','Bioestimulación regenerativa de cejas.']]}
+],
+bienestar:[
+ {g:'Masajes',d:'Para soltar tensiones y relajarte.',s:[
+  ['Masaje facial relajante','45 min','60.000','Un momento para vos.'],
+  ['Masaje deportivo','45 min','90.000','Descarga y recuperación muscular.']]},
+ {g:'Kinesiología y terapias',d:'Se coordinan por WhatsApp.',s:[
+  ['Kinesiología','Consultar','','Con Manuela Gómez Trillo: terapia descontracturante, masoterapia deportiva y drenaje linfático manual.'],
+  ['Reiki','Consultar','','Para armonizar tu energía, soltar el estrés y recuperar tu equilibrio.'],
+  ['Constelaciones familiares','Consultar','','Liberá lo que te pesa y ordená tu sistema familiar.']]}
+]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const price=p=>p?'$'+p:'Consultar';
+document.querySelectorAll('.groups').forEach(el=>{
+  el.innerHTML=CAT[el.dataset.cat].map(G=>'<div class="grp"><h3>'+esc(G.g)+'</h3><p>'+esc(G.d)+'</p><div class="svcs">'+G.s.map(s=>'<div class="svc"><h4>'+esc(s[0])+'</h4><p>'+esc(s[3])+'</p><div class="meta"><span>'+esc(s[1])+'</span><b>'+esc(price(s[2]))+'</b></div></div>').join('')+'</div></div>').join('');
+});
+/* Selector por necesidad */
+const find=n=>{for(const k in CAT)for(const G of CAT[k])for(const s of G.s)if(s[0]===n)return s};
+const NEEDS=[
+ ['Manchas y tono','Las manchas tienen distintos orígenes: sol, cambios hormonales o marcas de acné. Cada una se trata distinto.',['Yellow Peel','Exo Peel despigmentante','Tratamiento despigmentante','Peeling químico cosmiátrico']],
+ ['Textura y poros','Renovar la capa superficial de la piel la deja más lisa y pareja.',['Exo Peel','Microneedling con activos premium','Yellow Peel','Higiene facial profunda']],
+ ['Flaccidez facial','Estimular colágeno devuelve firmeza, sin cirugía.',['HIFU rostro','Glow & Lift Experience','Lift Intense Plus','Criofrecuencia facial']],
+ ['Papada','El HIFU trabaja en profundidad para tensar y definir la zona.',['HIFU papada','HIFU rostro + papada','HIFU rostro + papada + cuello']],
+ ['Piel apagada','Luminosidad e hidratación para una piel que se vea descansada.',['Exo Glow','Glow & Lift Experience','Fotobioestimulación LED facial','Higiene facial express']],
+ ['Adiposidad localizada','Tecnologías reductoras para la zona que te preocupa.',['HIMFU 1 zona','Contour Body Pro','Criofrecuencia abdomen + flancos','Plan Abdomen 360']],
+ ['Celulitis','Protocolos que combinan frío, calor y vacuum para mejorar la calidad del tejido.',['Refreeze + mesoterapia virtual','Programa Cell Reset Pro','Modelador con crio y termoterapia']],
+ ['Flaccidez corporal','Tensar y reafirmar abdomen, brazos, glúteos o piernas.',['HIFU abdomen','Lift Intense corporal','HIFU brazos','HIFU glúteos + pliegue subglúteo']],
+ ['Tonificar','Estimulación muscular para tonificar sin esfuerzo.',['Body Up 1 zona','Body Up 2 zonas','Glúteos Up']],
+ ['Cabello y cejas','Regeneración desde la raíz.',['Exo Hair','Brow Revival']],
+ ['Relajarme','Un momento para vos.',['Masaje facial relajante','Masaje deportivo','Kinesiología']]
+];
+const chips=document.getElementById('chips'),res=document.getElementById('result');
+chips.innerHTML=NEEDS.map((n,i)=>'<button type="button" aria-pressed="false" data-i="'+i+'">'+esc(n[0])+'</button>').join('');
+function pick(i){
+  const n=NEEDS[i];
+  chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.i===i)));
+  res.innerHTML='<div class="r-intro"><div><span class="eyebrow" style="color:var(--goldl)">Para '+esc(n[0].toLowerCase())+'</span><h3>Esto te puede servir</h3><p>'+esc(n[1])+' Si no estás segura, empezá por la consulta diagnóstica.</p></div><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn book" href="'+R+'" target="_blank" rel="noopener">Reservá tu turno online</a></div></div><div class="r-list">'+n[2].map(name=>{const s=find(name);return s?'<div class="rc"><h4>'+esc(s[0])+'</h4><p>'+esc(s[3])+'</p><div class="meta"><span>'+esc(s[1])+'</span><b>'+esc(price(s[2]))+'</b></div></div>':''}).join('')+'</div>';
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});
+pick(0);
+/* UI */
+document.documentElement.classList.add('js');
+const bar=document.getElementById('bar'),mbar=document.getElementById('mbar');
+const onScroll=()=>{bar.classList.toggle('solid',scrollY>40);mbar.classList.toggle('show',scrollY>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+const setMenu=o=>{menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',String(o));document.body.style.overflow=o?'hidden':''};
+burger.addEventListener('click',()=>setMenu(!menu.classList.contains('open')));
+menu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('[data-r]').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
