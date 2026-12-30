@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8">
+<title>GF Automotores, web de muestra</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Web de muestra preparada por PRISKA para GF Automotores.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+<style>
+:root{--ink:#0a0a0b;--mut:#5a5b60;--line:#e4e4e6;--soft:#f5f5f6;--red:#d81b29;--g:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:400 17px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1{font-size:clamp(38px,5.4vw,68px);line-height:1.02;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.08;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:22px;line-height:1.2;font-weight:600}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(56px,7vw,96px) max(var(--g),calc((100vw - 1240px)/2))}
+.lead{color:var(--mut);max-width:58ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border:1.5px solid var(--red);border-radius:8px;background:var(--red);color:#fff;font:600 17px/1 Outfit,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#b81320;border-color:#b81320}
+.btn.alt{background:#fff;border-color:var(--ink);color:var(--ink)}.btn.alt:hover{background:var(--ink);color:#fff}
+.btn svg{width:20px;height:20px;flex:none}
+.tbc{display:inline-block;border:1px dashed #a9a9ae;border-radius:5px;padding:1px 8px;font-size:14px;color:var(--mut)}
+
+.aviso{background:var(--ink);color:#fff;font-size:14px;line-height:1.4;text-align:center;padding:9px var(--g)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:clamp(14px,2.2vw,30px);padding:10px max(var(--g),calc((100vw - 1240px)/2))}
+header img{width:128px}
+nav{display:flex;gap:clamp(12px,1.9vw,28px);margin-left:auto}
+nav a{white-space:nowrap;text-decoration:none;font-weight:500;font-size:16px;padding:10px 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--red)}
+header .btn{min-height:44px;padding:0 18px;font-size:16px}
+#menu{display:none;margin-left:auto;width:46px;height:46px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;padding:0 11px}
+#menu i{display:block;height:2px;background:var(--ink);margin:5px 0}
+
+.hero{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);align-items:stretch;min-height:min(620px,78vh)}
+.hero>div{align-self:center;padding:48px clamp(24px,4vw,64px) 48px max(var(--g),calc((100vw - 1240px)/2))}
+.hero>img{width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+.hero .lead{font-size:19px;max-width:36ch;margin-top:20px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--ink);color:#fff;padding:26px max(var(--g),calc((100vw - 1240px)/2));gap:22px}
+.facts b{display:block;font-size:21px;font-weight:600;line-height:1.25}.facts span{color:#b9b9be;font-size:15px}
+
+.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:22px;margin-bottom:30px}
+.tools{display:flex;flex-wrap:wrap;gap:12px}
+label{display:grid;gap:5px;font-size:15px;font-weight:500}
+select,input{font:400 16px/1.2 Outfit,sans-serif;color:var(--ink);background:#fff;border:1px solid #b9b9be;border-radius:8px;height:46px;padding:0 12px;width:100%}
+.tools select{width:auto;min-width:176px}
+.cars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px}
+.car{display:block;align-self:start;text-align:left;border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;width:100%}
+.car div{overflow:hidden;border-radius:10px;aspect-ratio:4/3;background:var(--soft)}
+.car img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.car:hover img{transform:scale(1.035)}
+.car h3{margin-top:16px}.car p{color:var(--mut);font-size:16px;margin-top:4px}
+.car strong{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:10px;font-size:24px;font-weight:700;letter-spacing:-.01em}
+.car strong span{font-size:16px;font-weight:600;letter-spacing:0;color:var(--red);white-space:nowrap}
+.nota{margin-top:30px;color:var(--mut);font-size:15px}
+
+.serv{background:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.three article{background:#fff;border-radius:12px;padding:30px 28px;display:flex;flex-direction:column}
+.three svg{width:52px;height:52px;color:var(--red);margin-bottom:20px}
+.three p{color:var(--mut);margin:10px 0 22px}
+.three a{margin-top:auto;font-weight:600;color:var(--red);text-underline-offset:4px;padding:10px 0}
+
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,6vw,88px);align-items:start}
+.list{list-style:none;border-top:1px solid var(--line)}
+.list li{padding:17px 0;border-bottom:1px solid var(--line)}.list b{font-weight:600;font-size:19px;display:block}.list span{color:var(--mut)}
+.dark{background:var(--ink);color:#fff}.dark .lead{color:#c4c4c9}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;color:var(--ink);border-radius:12px;padding:clamp(22px,3vw,34px)}
+form .w{grid-column:1/-1}form small{grid-column:1/-1;color:var(--mut);font-size:14px;line-height:1.4}
+
+.ig{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
+.ig a{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line)}.ig img{width:100%;aspect-ratio:1}
+.contact{background:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin:36px 0 32px}
+.cols h3{margin-bottom:8px}.cols p{overflow-wrap:anywhere}.cols p+p{margin-top:6px}
+#mapa{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);min-height:210px;display:grid;place-items:center;text-align:center;padding:30px 20px}
+#mapa svg{width:46px;height:46px;color:var(--red);margin:0 auto 10px;display:block}#mapa .btn{margin-top:18px}
+#mapa.on{padding:0;display:block}#mapa iframe{border:0;width:100%;height:380px;display:block}
+footer{background:var(--ink);color:#c4c4c9;padding:44px max(var(--g),calc((100vw - 1240px)/2)) 100px;display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;font-size:16px}
+footer img{width:150px}footer div{display:flex;flex-wrap:wrap;gap:6px 22px}footer a{color:#fff;text-decoration:none;padding:8px 0}footer a:hover{text-decoration:underline}footer p{flex-basis:100%;font-size:14px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:4;width:60px;height:60px;border-radius:50%;background:#1faa53;color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.22)}.wa svg{width:31px;height:31px}
+
+dialog{border:0;padding:0;width:min(1080px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:14px;color:var(--ink);background:#fff;overflow:auto}
+dialog::backdrop{background:rgba(10,10,11,.72)}
+.x{position:sticky;top:10px;float:right;margin:10px 10px -56px 0;z-index:3;width:46px;height:46px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25);font:400 26px/1 Outfit,sans-serif;cursor:pointer;color:var(--ink)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--ink);scrollbar-width:none}.gal::-webkit-scrollbar{display:none}
+.gal img{flex:0 0 100%;scroll-snap-align:center;height:min(58vh,560px);object-fit:contain}
+.pg{display:flex;align-items:center;gap:10px;padding:12px clamp(18px,3vw,36px) 0}.pg button{width:46px;height:46px;border:1px solid #b9b9be;border-radius:8px;background:#fff;font:500 20px/1 Outfit,sans-serif;cursor:pointer;color:var(--ink)}.pg span{color:var(--mut);font-size:15px}
+.fic{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,52px);padding:20px clamp(18px,3vw,36px) 36px}
+.fic h2{font-size:clamp(28px,3.2vw,38px)}.fic .pr{font-size:32px;font-weight:700;margin:6px 0 4px}.fic h3{font-size:18px;margin:24px 0 6px}
+.fic ul{padding-left:20px;color:#333438}.fic li{margin:4px 0}
+.fic dl{display:grid;grid-template-columns:auto 1fr;gap:0;border-top:1px solid var(--line);margin-bottom:22px}.fic dt,.fic dd{padding:10px 0;border-bottom:1px solid var(--line)}.fic dt{color:var(--mut)}.fic dd{text-align:right;font-weight:500}
+.fic .btn{width:100%;margin-top:10px}.fic small{display:block;color:var(--mut);font-size:14px;line-height:1.4;margin-top:14px}
+@media(max-width:1160px){nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:6px var(--g) 14px;display:none}nav.on{display:flex}nav a{padding:13px 0;border-bottom:1px solid var(--line)}#menu{display:block}}
+@media(max-width:980px){.cars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.three,.split,.cols,.fic{grid-template-columns:minmax(0,1fr)}.facts,.ig{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.hero>img{aspect-ratio:4/3;height:auto;order:-1}.hero>div{padding:30px var(--g) 40px}header .btn{display:none}.gal img{height:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.cars{grid-template-columns:minmax(0,1fr)}.tools,.tools label{width:100%}.tools select{width:100%}form{grid-template-columns:minmax(0,1fr)}.row .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="w" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M3.2 20.8l1.3-4.6A9 9 0 1 1 8 19.6z"/><path fill="currentColor" d="M9 7.4c.3-.5.8-.5 1.1-.1l.9 1.6c.2.3.1.6-.1.9l-.6.8c.7 1.4 1.7 2.3 3.1 3l.9-.8c.2-.2.6-.3.9-.1l1.5.9c.4.3.4.7.2 1.1-.6 1.100-1.700 1.500-2.800 1.200-3-.8-5.200-3-5.900-5.800-.2-1 .2-2 .8-2.700z"/></symbol></svg>
+
+<p class="aviso">Web de muestra hecha por PRISKA para GF Automotores. Los 6 autos, sus fotos y sus precios son de ejemplo: no están a la venta.</p>
+<header><a href="#inicio" aria-label="GF Automotores, inicio"><img src="img/logo.png" alt="GF Automotores" width="440" height="190"></a>
+<button id="menu" aria-label="Abrir el menú" aria-expanded="false"><i></i><i></i><i></i></button>
+<nav id="nav"><a href="#inicio">Inicio</a><a href="#autos">Nuestros autos</a><a href="#servicios">Servicios</a><a href="#gestoria">Gestoría</a><a href="#cotizar">Cotizá tu usado</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
+<a class="btn" data-wa="Hola, GF Automotores. Quería hacerles una consulta."><svg><use href="#w"/></svg>WhatsApp</a></header>
+
+<main>
+<section class="hero" id="inicio"><div><h1>Tu próximo auto, sin vueltas</h1><p class="lead">Comprá, vendé o cambiá tu auto en Lanús, con los papeles resueltos por nosotros.</p>
+<div class="row"><a class="btn" href="#autos">Ver los autos</a><a class="btn alt" href="#cotizar">Cotizá tu usado</a></div></div>
+<img src="img/hero.jpg" alt="Ford Ranger Raptor negra con el cartel de GF Automotores en lugar de la patente" width="1700" height="1275"></section>
+<div class="facts"><p><b>20 años de trayectoria</b><span>En compra y venta de usados</span></p><p><b>Gestoría propia</b><span>Con mandataria matriculada</span></p><p><b>Tomamos tu usado</b><span>Como parte de pago</span></p><p><b>Financiación</b><span>Cuotas a tu medida</span></p></div>
+
+<section class="band" id="autos"><div class="top"><div><h2>Nuestros autos</h2><p class="lead">Tocá un auto para ver todas sus fotos y la ficha completa.</p></div>
+<div class="tools"><label for="tipo">Tipo<select id="tipo"><option value="">Todos</option><option>Hatchback</option><option>Sedán</option><option value="SUV o pick-up">SUV o pick-up</option></select></label>
+<label for="orden">Ordenar por<select id="orden"><option value="">Destacados</option><option value="p">Menor precio</option><option value="-p">Mayor precio</option><option value="k">Menos kilómetros</option><option value="-y">Más nuevos</option></select></label></div></div>
+<div class="cars" id="cars" aria-live="polite"></div>
+<p class="nota">Autos de ejemplo, tomados de otra agencia para mostrar el diseño. Acá van a ir los de GF.</p></section>
+
+<section class="band serv" id="servicios"><h2>Elegí cómo querés hacerlo</h2><div class="three">
+<article><svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20h33l-8-9M44 32H11l8 9"/></svg><h3>Cambiá tu auto</h3><p>Traé el tuyo y lo tomamos como parte de pago. Pagás la diferencia y salís con otro.</p><a data-wa="Hola, GF Automotores. Quiero entregar mi auto como parte de pago.">Consultar por una permuta</a></article>
+<article><svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 33v-6l5-3 5-9h18l7 9 5 2v7h-5M17 33h19M6 33h2"/><circle cx="12.500" cy="34" r="4.500"/><circle cx="40" cy="34" r="4.500"/><path d="M12 24h28"/></svg><h3>Vendenos tu auto</h3><p>Mandanos los datos y unas fotos. Te pasamos un valor rápido y justo, sin publicar ni recibir gente en tu casa.</p><a data-wa="Hola, GF Automotores. Quiero venderles mi auto.">Ofrecer mi auto</a></article>
+<article><svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="35" r="9"/><path d="M23.500 28.500L43 9M36 16l6 6M30 22l4 4"/></svg><h3>Dejalo en consignación</h3><p>Vendemos tu auto por vos: lo publicamos, atendemos a los interesados y hacemos la gestoría de la venta.</p><a data-wa="Hola, GF Automotores. Quiero dejar mi auto en consignación.">Consultar por consignación</a></article></div></section>
+
+<section class="band" id="gestoria"><div class="split"><div><h2>De los papeles nos ocupamos nosotros</h2><p class="lead">Un auto se elige con los ojos y se compra con los papeles. Los revisamos antes, y el trámite lo hace nuestra gestoría.</p><div class="row"><a class="btn alt" data-wa="Hola, GF Automotores. Tengo una consulta sobre un trámite.">Consultar un trámite</a></div></div>
+<ul class="list"><li><b>Transferencias</b><span>Para que el auto quede a tu nombre.</span></li><li><b>Informes de dominio y deuda</b><span>Para saber quién es el titular y si hay algo pendiente.</span></li><li><b>Cambio de dominio</b><span>Con el trámite acompañado de punta a punta.</span></li><li><b>Duplicados de cédula</b><span>Si la perdiste o se arruinó.</span></li></ul></div></section>
+
+<section class="band dark" id="cotizar"><div class="split"><div><h2>¿Cuánto vale tu usado?</h2><p class="lead">Completá estos datos y te armamos el mensaje para WhatsApp. Sumale cuatro fotos: frente, costado, atrás y tablero.</p></div>
+<form id="cot"><label class="w" for="modelo">Marca y modelo<input id="modelo" name="modelo" autocomplete="off" placeholder="Ej.: Volkswagen Gol Trend"></label><label for="anio">Año<input id="anio" inputmode="numeric" maxlength="4" placeholder="Ej.: 2017"></label><label for="kms">Kilómetros<input id="kms" inputmode="numeric" maxlength="9" placeholder="Ej.: 98.000"></label>
+<label class="w" for="para">Qué querés hacer<select id="para"><option>Entregarlo como parte de pago</option><option>Venderlo</option><option>Dejarlo en consignación</option></select></label>
+<a class="btn w" id="envio"><svg><use href="#w"/></svg>Pedir cotización</a><small>Se abre WhatsApp con el mensaje escrito. Lo mandás vos.</small></form></div></section>
+
+<section class="band" id="nosotros"><div class="split"><div><h2>Una agencia que te habla claro</h2></div><div><p>Hace 20 años que compramos y vendemos autos. En ese tiempo aprendimos que lo que más pesa no es el auto: es saber a quién se lo estás comprando.</p><p style="margin-top:16px">Por eso trabajamos sin vueltas. Te decimos lo que el auto tiene y lo que hay que hacerle, tomamos tu usado y nos ocupamos de los papeles. Vos venís, lo ves tranquilo y decidís.</p></div></div>
+<div class="top" style="margin:64px 0 0"><h2 style="font-size:28px">Seguinos en Instagram</h2><a class="btn alt" href="https://www.instagram.com/gfautomotorees/" target="_blank" rel="noopener">@gfautomotorees</a></div>
+<div class="ig" id="ig"></div></section>
+
+<section class="band contact" id="contacto"><h2>Vení a verlos</h2><div class="cols">
+<div><h3>Dirección</h3><p>Lanús, Buenos Aires</p><p><span class="tbc">Calle y altura a confirmar</span></p></div>
+<div><h3>Horarios</h3><p>Lunes a sábado</p><p><span class="tbc">Horario a confirmar</span></p></div>
+<div><h3>Contacto</h3><p><a data-wa="Hola, GF Automotores. Quería hacerles una consulta.">WhatsApp 11 2154-2210</a></p><p><a href="mailto:gfrane.automotores@gmail.com">gfrane.automotores@gmail.com</a></p></div></div>
+<div id="mapa"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21.500s7-6.300 7-11.500a7 7 0 1 0-14 0c0 5.200 7 11.500 7 11.500z"/><circle cx="12" cy="10" r="2.600"/></svg><h3>Estamos en Lanús</h3><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Lan%C3%BAs%2C%20Buenos%20Aires" target="_blank" rel="noopener">Abrir en Google Maps</a></div></div></section>
+</main>
+<footer><img src="img/logo-blanco.png" alt="GF Automotores" width="440" height="190"><div><a href="#autos">Nuestros autos</a><a href="#servicios">Servicios</a><a href="#gestoria">Gestoría</a><a href="#cotizar">Cotizá tu usado</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></div><p>GF Automotores, Lanús, Buenos Aires. Diseño de muestra de PRISKA, con autos de ejemplo.</p></footer>
+<a class="wa" aria-label="Escribinos por WhatsApp" data-wa="Hola, GF Automotores. Quería hacerles una consulta."><svg><use href="#w"/></svg></a>
+<dialog id="ficha" aria-labelledby="ft"></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i), WA='https://wa.me/5491121542210?text=', link=(a,m)=>{a.href=WA+encodeURIComponent(m);a.target='_blank';a.rel='noopener'};
+const n=x=>x.toLocaleString('es-AR');
+// Para cargar un auto nuevo: copiar un bloque, cambiar los datos y sumar sus fotos en /img
+const autos=[
+{id:'raptor',f:11,m:'Ford Ranger Raptor',v:'2.0 biturbo 4x4 automática',y:2019,k:100510,p:49800000,t:'SUV o pick-up',c:'Diésel',j:'Automática de 10 marchas',mo:'2.0 biturbo',
+ e:['Distribución hecha a los 98.221 km','Service de caja a los 89.000 km','4 cubiertas nuevas'],q:['Tracción 4x4','Cámara trasera con guías','Arranque por botón','Barra y cobertor en la caja']},
+{id:'208',f:10,m:'Peugeot 208 Allure',v:'1.6 Tiptronic',y:2019,k:93853,p:16500000,t:'Hatchback',c:'Nafta',j:'Automática de 6 marchas',mo:'1.6 de 115 CV',
+ e:['Distribución al día','Uso particular'],q:['5 puertas','Llantas de aleación']},
+{id:'corolla',f:2,m:'Toyota Corolla GR-Sport',v:'2.0 CVT',y:2025,k:38362,p:49500000,t:'Sedán',c:'Nafta',j:'Automática CVT',mo:'2.0',
+ e:['Primera mano'],q:['Asistencias a la conducción Toyota Safety Sense','Terminación deportiva GR-Sport']},
+{id:'rav4',f:2,m:'Toyota RAV4 TX',v:'2.0 4x2',y:2018,k:59438,p:37700000,t:'SUV o pick-up',c:'Nafta',mo:'2.0',
+ e:['Primera mano'],q:['Tracción simple','Llantas de aleación']},
+{id:'cruze',f:2,m:'Chevrolet Cruze Premier',v:'1.4 turbo automático, 5 puertas',y:2020,k:121995,p:24800000,t:'Hatchback',c:'Nafta',j:'Automática',mo:'1.4 turbo',
+ e:['Primera mano'],q:['5 puertas','Llantas de aleación']},
+{id:'virtus',f:2,m:'Volkswagen Virtus Trendline',v:'1.6 MSI manual',y:2020,k:79803,p:20700000,t:'Sedán',c:'Nafta',j:'Manual de 5 marchas',mo:'1.6 MSI de 110 CV',
+ e:['Primera mano','Correa cambiada a los 60.200 km','4 cubiertas nuevas'],q:['4 puertas']}];
+const pinta=()=>{const t=$('tipo').value,o=$('orden').value,L=autos.filter(a=>!t||a.t===t);
+ if(o){const s=o[0]==='-'?-1:1,k=o.replace('-','');L.sort((a,b)=>s*(a[k]-b[k]))}
+ $('cars').innerHTML=L.map(a=>`<button class="car" data-id="${a.id}"><div><img src="img/${a.id}-1.jpg" alt="${a.m} ${a.y}, de frente" loading="lazy"></div><h3>${a.m}</h3><p>${a.v}</p><p>${a.y}, ${n(a.k)} km</p><strong>$${n(a.p)}<span>Ver ficha</span></strong></button>`).join('')};
+const D=$('ficha');
+const abre=a=>{const fila=[['Año',a.y],['Kilómetros',n(a.k)],['Motor',a.mo],['Combustible',a.c],['Caja',a.j],['Tipo',a.t]].filter(x=>x[1]);
+ D.innerHTML=`<button class="x" aria-label="Cerrar la ficha">×</button><div class="gal" tabindex="0" aria-label="Fotos">${Array.from({length:a.f},(_,i)=>`<img src="img/${a.id}-${i+1}.jpg" alt="${a.m}, foto ${i+1} de ${a.f}"${i>1?' loading="lazy"':''}>`).join('')}</div>
+ <div class="pg"><button aria-label="Foto anterior">‹</button><button aria-label="Foto siguiente">›</button><span>Foto 1 de ${a.f}</span></div>
+ <div class="fic"><div><h2 id="ft">${a.m} ${a.y}</h2><p class="lead" style="margin-top:6px">${a.v}</p><p class="pr">$${n(a.p)}</p>
+ <h3>Estado y mantenimiento</h3><ul>${a.e.map(x=>`<li>${x}</li>`).join('')}</ul><h3>Equipamiento</h3><ul>${a.q.map(x=>`<li>${x}</li>`).join('')}</ul><h3>Papeles</h3><ul><li>La transferencia la hace nuestra gestoría</li><li>Tomamos tu usado como parte de pago</li></ul></div>
+ <div><dl>${fila.map(x=>`<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl><a class="btn"><svg><use href="#w"/></svg>Consultar por este auto</a><a class="btn alt" href="#cotizar">Entregar mi usado</a><small>Auto y precio de ejemplo, no está a la venta.</small></div></div>`;
+ const g=D.querySelector('.gal'),[ant,sig]=D.querySelectorAll('.pg button'),s=D.querySelector('.pg span'),ir=d=>g.scrollTo({left:((Math.round(g.scrollLeft/g.clientWidth)+d+a.f)%a.f)*g.clientWidth,behavior:'smooth'});
+ g.onscroll=()=>s.textContent=`Foto ${Math.round(g.scrollLeft/g.clientWidth)+1} de ${a.f}`;ant.onclick=()=>ir(-1);sig.onclick=()=>ir(1);
+ D.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();ir(e.key==='ArrowLeft'?-1:1)}};
+ D.querySelector('.x').onclick=()=>D.close();const[b1,b2]=D.querySelectorAll('.fic .btn');link(b1,`Hola, GF Automotores. Me interesa el ${a.m} ${a.y} que vi en la web.`);b2.onclick=()=>D.close();
+ D.showModal();D.scrollTop=0};
+$('cars').onclick=e=>{const b=e.target.closest('.car');if(b)abre(autos.find(a=>a.id===b.dataset.id))};
+D.onclick=e=>{if(e.target===D)D.close()};
+$('tipo').onchange=$('orden').onchange=pinta;pinta();
+document.querySelectorAll('[data-wa]').forEach(a=>link(a,a.dataset.wa));
+const cot=()=>{const m=$('modelo').value.trim(),y=$('anio').value.trim(),k=$('kms').value.trim();link($('envio'),`Hola, GF Automotores. Quiero cotizar mi auto${m?': '+m:''}${y?', año '+y:''}${k?', '+k+' km':''}. Quiero ${$('para').value.toLowerCase()}. Les mando fotos.`)};
+$('cot').oninput=cot;$('cot').onsubmit=e=>{e.preventDefault();cot();$('envio').click()};cot();
+$('ig').innerHTML=['Logo de GF y sus servicios','De los papeles nos ocupamos nosotros','Todo para tu auto, en un solo lugar','Somos GF Automotores'].map((t,i)=>`<a href="https://www.instagram.com/gfautomotorees/" target="_blank" rel="noopener"><img src="img/ig-${i+1}.jpg" alt="Publicación: ${t}" loading="lazy"></a>`).join('');
+const menu=x=>{$('nav').classList.toggle('on',x);$('menu').setAttribute('aria-expanded',$('nav').classList.contains('on'))};
+$('menu').onclick=()=>menu();$('nav').onclick=()=>menu(false);
+// En la web publicada (fuera de la vista previa) se muestra el mapa de Google
+if(location.protocol==='file:'||/github\.io$|gfautomotores/.test(location.hostname)){$('mapa').className='on';$('mapa').innerHTML='<iframe title="Mapa de Lanús" loading="lazy" src="https://www.google.com/maps?q=Lan%C3%BAs%2C%20Buenos%20Aires&output=embed"></iframe>'}
+}
+</script>
+</body></html>
