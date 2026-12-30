@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8">
+<title>VIP Detail BSAS, web de muestra</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Tratamientos cerámicos, pulido y limpieza interior en Villa Crespo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Mont;src:url(montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--ink:#0c0d0f;--mut:#565a61;--line:#dfe1e5;--soft:#f3f4f6;--g:max(16px,5vw,calc((100vw - 1240px)/2))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:450 16.5px/1.6 Mont,Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+h1{font-size:clamp(36px,4.7vw,62px);line-height:1.04;font-weight:750;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(29px,3.3vw,42px);line-height:1.1;font-weight:750;letter-spacing:-.025em;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid #6d7480;outline-offset:3px}
+.band{padding:clamp(56px,7vw,100px) var(--g)}
+.lead{color:var(--mut);max-width:58ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border:1.5px solid var(--ink);border-radius:999px;background:var(--ink);color:#fff;font:650 16px/1.1 Mont,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#32353b}
+.btn.alt{background:none;color:inherit;border-color:currentColor}.btn.alt:hover{background:rgba(128,132,140,.16)}
+.btn svg{width:20px;height:20px;flex:none}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.aviso{background:var(--ink);color:#fff;font-size:13.5px;line-height:1.4;text-align:center;padding:9px var(--g)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:clamp(14px,2vw,28px);padding:9px var(--g)}
+header img{width:58px;height:58px}
+nav{display:flex;gap:clamp(12px,1.7vw,26px);margin-left:auto}
+nav a{white-space:nowrap;text-decoration:none;font-weight:600;font-size:15px;padding:10px 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--ink)}
+header .btn{min-height:44px;padding:0 18px;font-size:15px}
+#menu{display:none;margin-left:auto;width:46px;height:46px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;padding:0 11px}
+#menu i{display:block;height:2px;background:var(--ink);margin:5px 0}
+.hero{display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);min-height:min(640px,80vh)}
+.hero>div{align-self:center;padding:48px clamp(24px,4vw,60px) 48px var(--g)}
+.hero>img{width:100%;height:100%;object-fit:cover;object-position:16% 60%}
+@media(max-width:1100px){.hero>img{object-position:5% 60%}}
+.hero .lead{font-size:18px;max-width:38ch;margin-top:20px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--ink);color:#fff;padding:26px var(--g);gap:22px}
+.facts b{display:block;font-size:19px;font-weight:700;line-height:1.3}.facts span{color:#b7bbc3;font-size:14.5px}
+
+#lista{margin-top:36px;border-top:2px solid var(--ink)}
+.s{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr) auto auto;gap:14px 32px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.s p{color:var(--mut);font-size:15.5px;line-height:1.5}
+.s strong{font-size:24px;font-weight:750;letter-spacing:-.02em;white-space:nowrap;text-align:right}.s strong small{display:block;font-size:13.5px;font-weight:500;letter-spacing:0;color:var(--mut)}
+.s .btn{min-height:46px;padding:0 20px;font-size:15px}
+.nota{margin-top:22px;color:var(--mut);font-size:15px;max-width:80ch}
+
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,6vw,88px);align-items:start}
+.dark{background:var(--ink);color:#fff}.dark .lead{color:#b7bbc3}
+.bar{margin-top:22px}.bar p{display:flex;justify-content:space-between;gap:12px;font-weight:650}.bar p span{font-weight:500;color:#b7bbc3}
+.bar i{display:block;height:12px;border-radius:6px;background:#26292e;margin-top:8px;overflow:hidden}.bar i:before{content:"";display:block;height:100%;width:var(--w);background:#fff;border-radius:6px;box-shadow:0 0 18px #cfe0ff}
+.si{list-style:none;margin-top:26px;border-top:1px solid #33363c}.si li{padding:16px 0 16px 38px;border-bottom:1px solid #33363c;position:relative}
+.si b{display:block}.si span{color:#b7bbc3;font-size:15.5px}
+.si svg{position:absolute;left:2px;top:20px;width:20px;height:20px}
+
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.t{border:0;background:none;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer;align-self:start}
+.t div{overflow:hidden;border-radius:14px;aspect-ratio:4/5;background:var(--soft)}
+.t img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.t:hover img{transform:scale(1.035)}
+.t h3{margin-top:14px}.t p{color:var(--mut);font-size:15px;line-height:1.45;margin-top:3px}
+.t:first-child{grid-column:span 2;grid-row:span 2;align-self:stretch;display:flex;flex-direction:column}.t:first-child div{flex:1 1 auto;aspect-ratio:auto;position:relative;min-height:300px;width:100%}.t:first-child img{position:absolute;inset:0;object-position:50% 70%}
+
+.soft{background:var(--soft)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;border-radius:18px;padding:clamp(22px,3vw,34px)}
+label{display:grid;gap:6px;font-size:15px;font-weight:600}
+select,input[type=text]{font:450 16px/1.2 Mont,sans-serif;color:var(--ink);background:#fff;border:1px solid #aeb2ba;border-radius:10px;height:48px;padding:0 12px;width:100%}
+form .w{grid-column:1/-1}form small{grid-column:1/-1;color:var(--mut);font-size:14px;line-height:1.45}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:9px}legend{font-size:15px;font-weight:600;padding:0;margin-bottom:8px}
+.chip{position:relative;display:block}.chip input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}
+.chip span{display:flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #aeb2ba;border-radius:999px;font-size:15px;font-weight:550}
+.chip input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}.chip input:focus-visible+span{outline:3px solid #6d7480;outline-offset:3px}
+
+.ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:36px}
+blockquote{font-size:17px;line-height:1.6;margin-top:12px}.ops figcaption{margin-top:14px;font-weight:650}.ops figcaption span{display:block;font-weight:450;font-size:14.5px;color:var(--mut)}
+.st{letter-spacing:3px;font-size:19px}
+details{border-bottom:1px solid var(--line)}details:first-of-type{border-top:2px solid var(--ink)}
+summary{cursor:pointer;padding:19px 40px 19px 0;font-weight:650;font-size:17.5px;line-height:1.35;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:6px;top:12px;font-size:28px;font-weight:400}details[open] summary:after{content:"–"}
+details p{padding:0 40px 20px 0;color:var(--mut)}
+.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}
+.ig{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}.ig a{display:block;border-radius:12px;overflow:hidden}.ig img{width:100%;aspect-ratio:1;object-fit:cover}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin:34px 0}.cols h3{margin-bottom:8px}.cols p{overflow-wrap:anywhere}
+#mapa{border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);min-height:210px;display:grid;place-items:center;text-align:center;padding:30px 20px}#mapa .btn{margin-top:16px}
+#mapa.on{padding:0;display:block}#mapa iframe{border:0;width:100%;height:390px;display:block}
+footer{background:var(--ink);color:#b7bbc3;padding:44px var(--g) 100px;display:flex;flex-wrap:wrap;gap:20px 34px;align-items:center;font-size:15.5px}
+footer img{width:96px;height:96px}footer div{display:flex;flex-wrap:wrap;gap:4px 22px}footer a{color:#fff;text-decoration:none;padding:10px 0}footer a:hover{text-decoration:underline}footer p{flex-basis:100%;font-size:14px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:4;width:60px;height:60px;border-radius:50%;background:#1faa53;color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.24)}.wa svg{width:31px;height:31px}
+
+dialog{border:0;padding:0;width:min(960px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:18px;color:var(--ink);background:#fff;overflow:auto}
+dialog::backdrop{background:rgba(8,9,11,.78)}
+.x{position:sticky;top:10px;float:right;margin:10px 10px -56px 0;z-index:3;width:46px;height:46px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.28);font:400 26px/1 Mont,sans-serif;cursor:pointer;color:var(--ink)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--ink);scrollbar-width:none}.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 100%;scroll-snap-align:center;position:relative}.gal img{width:100%;height:min(64vh,640px);object-fit:contain}
+.gal figcaption{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:999px;padding:5px 15px;font-weight:650;font-size:14.5px}
+.pg{display:flex;align-items:center;gap:10px;padding:14px clamp(18px,3vw,34px) 0}.pg button{width:46px;height:46px;border:1px solid #aeb2ba;border-radius:50%;background:#fff;font:500 20px/1 Mont,sans-serif;cursor:pointer;color:var(--ink)}.pg span{color:var(--mut);font-size:15px}
+.fic{padding:18px clamp(18px,3vw,34px) 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}.fic div{flex:1 1 320px}
+@media(max-width:1180px){nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:6px var(--g) 14px;display:none}nav.on{display:flex}nav a{padding:13px 0;border-bottom:1px solid var(--line)}#menu{display:block}}
+@media(max-width:980px){.s{grid-template-columns:minmax(0,1fr) auto}.s p{grid-column:1/-1;order:3}.s .btn{grid-column:1/-1;order:4;justify-self:start}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.t:first-child{grid-row:auto}.t:first-child div{flex:none;aspect-ratio:1}}
+@media(max-width:820px){.split,.cols,.ops{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.hero>img{aspect-ratio:4/3;height:auto;order:-1}.hero>div{padding:30px var(--g) 40px}header .btn{display:none}.ig{grid-template-columns:repeat(2,minmax(0,1fr))}.gal img{height:auto;aspect-ratio:4/5;object-fit:cover}}
+@media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}.hero .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="w" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M3.2 20.8l1.3-4.6A9 9 0 1 1 8 19.6z"/><path fill="currentColor" d="M9 7.4c.3-.5.8-.5 1.1-.1l.9 1.6c.2.3.1.6-.1.9l-.6.8c.7 1.4 1.700 2.300 3.100 3l.9-.8c.2-.2.6-.3.9-.1l1.500.9c.4.3.4.7.2 1.100-.6 1.100-1.700 1.500-2.800 1.200-3-.8-5.200-3-5.900-5.800-.2-1 .2-2 .8-2.700z"/></symbol>
+<symbol id="ok" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M2.500 10.500l5 5 10-12"/></symbol><symbol id="no" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M4 4l12 12M16 4L4 16"/></symbol></svg>
+
+<p class="aviso">Web de muestra hecha por PRISKA para VIP Detail BSAS, con fotos, precios y opiniones de su web y su Instagram.</p>
+<header><a href="#inicio" aria-label="VIP Detail BSAS, inicio"><img src="img/logo.png" alt="VIP Detail BSAS, estética vehicular" width="320" height="320"></a>
+<button id="menu" aria-label="Abrir el menú" aria-expanded="false"><i></i><i></i><i></i></button>
+<nav id="nav"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#ceramico">Cerámico</a><a href="#trabajos">Trabajos</a><a href="#presupuesto">Presupuesto</a><a href="#opiniones">Opiniones</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+<a class="btn" data-wa="Hola, VIP Detail. Quería hacerles una consulta."><svg><use href="#w"/></svg>WhatsApp</a></header>
+
+<main>
+<section class="hero" id="inicio"><div><h1>Tu auto, cuidado al detalle</h1><p class="lead">Tratamientos cerámicos, pulido y limpieza interior en Villa Crespo. Contanos qué auto tenés y te pasamos el valor.</p>
+<div class="row"><a class="btn" href="#presupuesto">Pedir presupuesto</a><a class="btn alt" href="#trabajos">Ver trabajos</a></div></div>
+<img src="img/hero.jpg" alt="Porsche 911 gris en el taller de VIP Detail, con el cartel iluminado en la pared" width="1205" height="898"></section>
+<div class="facts"><p><b>+500 autos atendidos</b><span>En nuestro taller de Dorrego 850</span></p><p><b>Lunes a viernes</b><span>De 10 a 18, con turno</span></p><p><b>Seña de $40.000</b><span>Por transferencia o en el taller</span></p><p><b>Hasta 3 cuotas</b><span>Con tarjeta por Mercado Pago, con recargo</span></p></div>
+
+<section class="band" id="servicios"><h2>Servicios y precios</h2><p class="lead">El valor final depende del tamaño del auto y de cómo está. Lo cerramos antes de empezar.</p>
+<div id="lista"></div><p class="nota">El tiempo de trabajo depende del servicio y del estado del vehículo. ¿Tenés una empresa con varios autos? Escribinos y lo vemos aparte.</p></section>
+
+<section class="band dark" id="ceramico"><div class="split"><div><h2>¿Qué hace un tratamiento cerámico?</h2><p class="lead">Es una capa que se endurece sobre la pintura. Primero lavamos, descontaminamos y corregimos las marcas. Recién después se aplica, a mano y por partes.</p>
+<div class="bar"><p>Cera<span>2 a 3 meses</span></p><i style="--w:5%"></i></div><div class="bar"><p>Sellador<span>6 a 12 meses</span></p><i style="--w:20%"></i></div><div class="bar"><p>Cerámico<span>2 a 5 años</span></p><i style="--w:100%"></i></div>
+<p class="lead" style="font-size:14.5px;margin-top:20px">Duración según el producto y cómo se lava el auto. Fuente: GYEON USA, 2026.</p></div>
+<ul class="si"><li><svg><use href="#ok"/></svg><b>Más brillo</b><span>Un reflejo profundo y parejo.</span></li><li><svg><use href="#ok"/></svg><b>Más fácil de lavar</b><span>La suciedad se pega menos.</span></li><li><svg><use href="#ok"/></svg><b>Ayuda contra el sol</b><span>Protege el barniz de los rayos UV.</span></li><li><svg><use href="#no"/></svg><b>No frena un piedrazo</b><span>Para impactos existe el PPF, que es una lámina.</span></li><li><svg><use href="#no"/></svg><b>No tapa las rayas que ya están</b><span>Por eso primero se corrige la pintura.</span></li></ul></div></section>
+
+<section class="band" id="trabajos"><h2>Trabajos que salieron del taller</h2><p class="lead">Tocá un auto para ver cómo llegó, qué le hicimos y cómo quedó.</p><div class="grid" id="grid"></div></section>
+
+<section class="band soft" id="presupuesto"><div class="split"><div><h2>Pedí tu presupuesto en un minuto</h2><p class="lead">Completá los datos y te armamos el mensaje para WhatsApp. Si podés, sumale una foto de frente y otra de lo que más te preocupa.</p></div>
+<form id="cot"><label class="w" for="modelo">Marca y modelo<input type="text" id="modelo" autocomplete="off" placeholder="Ej.: Toyota Corolla"></label><label for="anio">Año<input type="text" id="anio" inputmode="numeric" maxlength="4" placeholder="Ej.: 2021"></label>
+<label for="tam">Tamaño<select id="tam"><option>Chico</option><option selected>Mediano</option><option>SUV</option><option>Pick-up</option></select></label>
+<fieldset class="w" id="serv"><legend>Qué necesitás</legend></fieldset>
+<a class="btn w" id="envio"><svg><use href="#w"/></svg>Pedir presupuesto</a><small>Se abre WhatsApp con el mensaje escrito. Lo mandás vos.</small></form></div></section>
+
+<section class="band" id="opiniones"><div class="top"><h2>Lo que dicen los clientes</h2><a class="btn alt" href="https://maps.app.goo.gl/7Kp3S4RGAcdV1sLV9" target="_blank" rel="noopener">Ver en Google</a></div>
+<div class="ops"><figure><p class="st" aria-label="5 estrellas">★★★★★</p><blockquote>Un gran hallazgo! Hice un tratamiento acrílico y dejaron el auto genial. Buenos profesionales, responsables y muy dedicados. 100% recomendables</blockquote><figcaption>Fernando Fischer<span>Reseña de Google</span></figcaption></figure>
+<figure><p class="st" aria-label="5 estrellas">★★★★★</p><blockquote>Hicieron un excelente trabajo en mi auto, cumplieron en tiempo y forma, quedó como nuevo. Recomendable.</blockquote><figcaption>Gonza Mastricola<span>Reseña de Google</span></figcaption></figure>
+<figure><p class="st" aria-label="5 estrellas">★★★★★</p><blockquote>Excelente servicio, mí auto lo necesitaba. La limpieza de los interiores fue profunda y quedó muy bien, la carrocería y las ruedas, perfecto. Súper recomendable.</blockquote><figcaption>Marcela Caretto<span>Reseña de Google</span></figcaption></figure></div></section>
+
+<section class="band soft" id="preguntas"><div class="split"><div><h2>Preguntas frecuentes</h2><p class="lead">Si la tuya no está, escribinos.</p><div class="row"><a class="btn alt" data-wa="Hola, VIP Detail. Tengo una pregunta.">Hacer una pregunta</a></div></div>
+<div><details open><summary>¿Cómo reservo un turno?</summary><p>Con una seña de $40.000, por transferencia o en el taller. Coordinamos el día por WhatsApp.</p></details><details><summary>¿Un 0 km necesita cerámico?</summary><p>No es obligatorio. Conviene porque la pintura está sana y suele necesitar menos corrección.</p></details><details><summary>¿Cuándo lo puedo lavar después del cerámico?</summary><p>Depende del producto. SONAX pide 7 días sin lavar para el CC PRO, y GYEON pide 14 para el Mohs EVO. Al entregarte el auto te decimos cuál es tu caso.</p></details><details><summary>¿Lo puedo llevar a un lavadero?</summary><p>Mejor a mano, con shampoo neutro. Los cepillos arrastran la mugre de otros autos y marcan la pintura.</p></details><details><summary>¿El lavado a vapor puede dañar el motor?</summary><p>Se hace sin dañar sensores ni componentes eléctricos, y saca la grasa y la suciedad acumulada.</p></details></div></div></section>
+
+<section class="band"><div class="top"><h2>Seguinos en Instagram</h2><a class="btn alt" href="https://www.instagram.com/vipdetailbsas/" target="_blank" rel="noopener">@vipdetailbsas</a></div><div class="ig" id="ig"></div></section>
+
+<section class="band soft" id="contacto"><h2>Vení al taller</h2><div class="cols">
+<div><h3>Dirección</h3><p>Av. Dorrego 850<br>Villa Crespo, Buenos Aires</p></div><div><h3>Horarios</h3><p>Lunes a viernes, de 10 a 18<br>Sábados y domingos, cerrado</p></div>
+<div><h3>Contacto</h3><p><a data-wa="Hola, VIP Detail. Quería hacerles una consulta.">WhatsApp 11 2402-2952</a><br><a href="mailto:vipdetailbsas@gmail.com">vipdetailbsas@gmail.com</a></p></div></div>
+<div id="mapa"><div><h3>Estamos en Dorrego 850, Villa Crespo</h3><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Dorrego%20850%2C%20Buenos%20Aires" target="_blank" rel="noopener">Abrir en Google Maps</a></div></div></section>
+</main>
+<footer><img src="img/logo.png" alt="VIP Detail BSAS" width="320" height="320"><div><a href="#servicios">Servicios</a><a href="#ceramico">Cerámico</a><a href="#trabajos">Trabajos</a><a href="#presupuesto">Presupuesto</a><a href="#opiniones">Opiniones</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></div><p>VIP Detail BSAS, Av. Dorrego 850, Villa Crespo. Diseño de muestra de PRISKA.</p></footer>
+<a class="wa" aria-label="Escribinos por WhatsApp" data-wa="Hola, VIP Detail. Quería hacerles una consulta."><svg><use href="#w"/></svg></a>
+<dialog id="ficha" aria-labelledby="ft"></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i), WA='https://wa.me/541124022952?text=', link=(a,m)=>{a.href=WA+encodeURIComponent(m);a.target='_blank';a.rel='noopener'};
+// Servicios y precios: se cambian acá
+const servicios=[
+['Tratamiento cerámico','Lavado completo, limpieza y desinfección del interior, y tratamiento cerámico.','$530.000'],
+['Abrillantado profesional','Lavado completo, limpieza y desinfección del interior, y corrección, pulido y abrillantado de la carrocería.','$400.000'],
+['Lavado y limpieza interior','Carrocería, llantas y vidrios. Adentro: techo, butacas, paneles, pisos, alfombras y tapizados, con eliminación de olores.','$300.000'],
+['Pulido de ópticas','Lijado progresivo, pulido y protección UV. Recuperan transparencia y se ve mejor de noche.','$60.000','el par'],
+['Lavado de motor a vapor','Saca grasa y suciedad acumulada sin dañar sensores ni componentes eléctricos.','$60.000']];
+$('lista').innerHTML=servicios.map(s=>`<div class="s"><h3>${s[0]}</h3><p>${s[1]}</p><strong><small>Desde</small>${s[2]}${s[3]?`<small>${s[3]}</small>`:''}</strong><a class="btn alt" data-wa="Hola, VIP Detail. Quiero consultar por ${s[0].toLowerCase()}.">Consultar</a></div>`).join('');
+// Trabajos: para sumar uno, copiar un bloque y agregar sus fotos en /img
+const trabajos=[
+{id:'kia',m:'Kia 0 km',d:'Tratamiento cerámico desde el primer día',f:['Terminado','De frente','Preparación','A mano, hasta la parrilla','Faros y paragolpes','La parte de atrás','Ópticas traseras','Llantas']},
+{id:'jeep',m:'Jeep Renegade',d:'Interior, sacabollos y cerámico',f:['Pulido','Antes','Antes','Limpieza interior','Sacabollos','Después','Interior terminado']},
+{id:'bmw',m:'BMW Serie 3',d:'Lavado y pulido exterior',f:['Después','Antes']},
+{id:'bronco',m:'Ford Bronco Sport',d:'Tratamiento cerámico',f:['Terminado']},
+{id:'interior',m:'Ford Focus',d:'Interior desarmado y limpio',f:['Después','Antes']}];
+$('grid').innerHTML=trabajos.map(a=>`<button class="t" data-id="${a.id}"><div><img src="img/${a.id}-1.jpg" alt="${a.m}: ${a.d}" loading="lazy"></div><span><h3>${a.m}</h3><p>${a.d}</p></span></button>`).join('');
+const D=$('ficha');
+const abre=a=>{const n=a.f.length;
+ D.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="gal" tabindex="0" aria-label="Fotos">${a.f.map((t,i)=>`<figure><img src="img/${a.id}-${i+1}.jpg" alt="${a.m}, ${t}"${i>1?' loading="lazy"':''}><figcaption>${t}</figcaption></figure>`).join('')}</div>${n>1?`<div class="pg"><button aria-label="Foto anterior">‹</button><button aria-label="Foto siguiente">›</button><span>Foto 1 de ${n}</span></div>`:''}<div class="fic"><div><h2 id="ft">${a.m}</h2><p class="lead" style="margin-top:6px">${a.d}</p></div><a class="btn"><svg><use href="#w"/></svg>Quiero algo así</a></div>`;
+ const g=D.querySelector('.gal'),ir=d=>g.scrollTo({left:((Math.round(g.scrollLeft/g.clientWidth)+d+n)%n)*g.clientWidth,behavior:'smooth'});
+ if(n>1){const[p,s]=D.querySelectorAll('.pg button'),c=D.querySelector('.pg span');g.onscroll=()=>c.textContent=`Foto ${Math.round(g.scrollLeft/g.clientWidth)+1} de ${n}`;p.onclick=()=>ir(-1);s.onclick=()=>ir(1)}
+ D.onkeydown=e=>{if(n>1&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){e.preventDefault();ir(e.key==='ArrowLeft'?-1:1)}};
+ D.querySelector('.x').onclick=()=>D.close();link(D.querySelector('.fic .btn'),`Hola, VIP Detail. Vi el ${a.m} en la web y quiero algo así para mi auto.`);D.showModal();D.scrollTop=0};
+$('grid').onclick=e=>{const b=e.target.closest('.t');if(b)abre(trabajos.find(a=>a.id===b.dataset.id))};
+D.onclick=e=>{if(e.target===D)D.close()};
+$('serv').insertAdjacentHTML('beforeend',['Cerámico','Abrillantado','Limpieza interior','Ópticas','Motor','Sacabollos','No sé, quiero que me asesoren'].map((t,i)=>`<label class="chip"><input type="checkbox" id="s${i}" value="${t}"><span>${t}</span></label>`).join(''));
+const cot=()=>{const m=$('modelo').value.trim(),y=$('anio').value.trim(),s=[...document.querySelectorAll('.chip input:checked')].map(x=>x.value),q=s.filter(x=>!x.startsWith('No sé')).map(x=>x.toLowerCase());
+ link($('envio'),`Hola, VIP Detail. Quiero un presupuesto${m?' para mi '+m:''}${y?', año '+y:''} (tamaño: ${$('tam').value.toLowerCase()}).${q.length?' Necesito: '+q.join(', ')+'.':''}${s.length>q.length?' Quiero que me asesoren.':''}`)};
+$('cot').oninput=cot;$('cot').onsubmit=e=>{e.preventDefault();cot();$('envio').click()};cot();
+$('ig').innerHTML=[['kia-5','Kia 0 km en el taller'],['jeep-1','Pulido de un Jeep'],['bronco-1','Ford Bronco Sport terminada'],['kia-4','Cerámico aplicado a mano']].map(x=>`<a href="https://www.instagram.com/vipdetailbsas/" target="_blank" rel="noopener"><img src="img/${x[0]}.jpg" alt="${x[1]}" loading="lazy"></a>`).join('');
+document.querySelectorAll('[data-wa]').forEach(a=>link(a,a.dataset.wa));
+const menu=x=>{$('nav').classList.toggle('on',x);$('menu').setAttribute('aria-expanded',$('nav').classList.contains('on'))};
+$('menu').onclick=()=>menu();$('nav').onclick=()=>menu(false);
+document.addEventListener('click',e=>{if(!e.target.closest('header'))menu(false)});
+// En la web publicada (fuera de la vista previa) se muestra el mapa de Google
+if(location.protocol==='file:'||/github\.io$|vipdetail/.test(location.hostname)){$('mapa').className='on';$('mapa').innerHTML='<iframe title="Mapa: Av. Dorrego 850, Villa Crespo" loading="lazy" src="https://www.google.com/maps?q=Av.%20Dorrego%20850%2C%20Buenos%20Aires&output=embed"></iframe>'}
+}
+</script>
+</body></html>
