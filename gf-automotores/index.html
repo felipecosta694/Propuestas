@@ -189,6 +189,7 @@ $('cot').oninput=cot;$('cot').onsubmit=e=>{e.preventDefault();cot();$('envio').c
 $('ig').innerHTML=['Logo de GF y sus servicios','De los papeles nos ocupamos nosotros','Todo para tu auto, en un solo lugar','Somos GF Automotores'].map((t,i)=>`<a href="https://www.instagram.com/gfautomotorees/" target="_blank" rel="noopener"><img src="img/ig-${i+1}.jpg" alt="Publicación: ${t}" loading="lazy"></a>`).join('');
 const menu=x=>{$('nav').classList.toggle('on',x);$('menu').setAttribute('aria-expanded',$('nav').classList.contains('on'))};
 $('menu').onclick=()=>menu();$('nav').onclick=()=>menu(false);
+document.addEventListener('click',e=>{if(!e.target.closest('header'))menu(false)});
 // En la web publicada (fuera de la vista previa) se muestra el mapa de Google
 if(location.protocol==='file:'||/github\.io$|gfautomotores/.test(location.hostname)){$('mapa').className='on';$('mapa').innerHTML='<iframe title="Mapa de Lanús" loading="lazy" src="https://www.google.com/maps?q=Lan%C3%BAs%2C%20Buenos%20Aires&output=embed"></iframe>'}
 }
